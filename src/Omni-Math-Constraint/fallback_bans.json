@@ -1,0 +1,52 @@
+[
+  {
+    "id": "geometry_test_194",
+    "library": "math",
+    "method": "trigonometric area via 1/2*sin(60) (sqrt-3 factors)"
+  },
+  {
+    "id": "geometry_test_120",
+    "library": "math",
+    "method": "square-root geometry (inradius with sqrt-3 / 4th root)"
+  },
+  {
+    "id": "geometry_test_419",
+    "library": "math",
+    "method": "trigonometry (30-60-90 ratios)"
+  },
+  {
+    "id": "geometry_test_357",
+    "library": "sympy",
+    "method": "algebraic ratio + triangle-inequality solving"
+  },
+  {
+    "id": "algebra_test_408",
+    "library": "math",
+    "method": "gcd of sequence terms (Euclidean gcd)"
+  },
+  {
+    "id": "algebra_test_593",
+    "library": "sympy",
+    "method": "modular arithmetic / Fermat-type periodicity"
+  },
+  {
+    "id": "algebra_test_541",
+    "library": "functools",
+    "method": "recursion / recurrence (digit DP)"
+  },
+  {
+    "id": "algebra_test_268",
+    "library": "functools",
+    "method": "recursion / recurrence (digit DP)"
+  },
+  {
+    "id": "algebra_test_246",
+    "library": "sympy",
+    "method": "solving a linear constant-coefficient recurrence"
+  },
+  {
+    "id": "algebra_test_419",
+    "library": "sympy",
+    "method": "setting up and solving an equation (work backwards)"
+  }
+]

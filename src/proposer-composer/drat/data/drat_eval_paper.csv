@@ -1,0 +1,61 @@
+id,a1,a2,a3,a4,n_targets,source,bank
+0,heart,engine,marketplace,equation,10,paper_scientific,scientific
+1,immune system,fire,organization,theorem,10,paper_scientific,scientific
+2,evolution,friction,election,polynomial,10,paper_scientific,scientific
+3,genome,lattice,algorithm,court,10,paper_scientific,scientific
+4,heartbeat,wave,oscillator,function,10,paper_scientific,scientific
+5,neuron,particle,graph,ritual,10,paper_scientific,scientific
+6,lung,turbulence,turbine,matrix,10,paper_scientific,scientific
+7,immune system,friction,supply chain,axiom,10,paper_scientific,scientific
+8,cell,crystal,factory,treaty,10,paper_scientific,scientific
+9,genome,contract,proof,pipeline,10,paper_scientific,scientific
+10,evolution,marketplace,algorithm,motor,10,paper_scientific,scientific
+11,ecosystem,neighborhood,graph,pressure,10,paper_scientific,scientific
+12,immune system,marketplace,supply chain,distribution,10,paper_scientific,scientific
+13,ant colony,organization,factory,vertex,10,paper_scientific,scientific
+14,heart,parliament,machine,set,10,paper_scientific,scientific
+15,genome,algorithm,factory,festival,10,paper_scientific,scientific
+16,heartbeat,oscillator,pipeline,topology,10,paper_scientific,scientific
+17,neuron,graph,circuit,senate,10,paper_scientific,scientific
+18,phase transition,revolution,function,heartbeat,10,paper_scientific,scientific
+19,entropy,hierarchy,information,cable,10,paper_scientific,scientific
+20,gravity,hierarchy,lattice,rocket,10,paper_scientific,scientific
+21,turbulence,traffic,pipeline,integral,10,paper_scientific,scientific
+22,heat,marketplace,refrigerator,organ,10,paper_scientific,scientific
+23,gravity,hierarchy,machine,embryo,10,paper_scientific,scientific
+24,entropy,information,circuit,virus,10,paper_scientific,scientific
+25,wave,function,antenna,rumor,10,paper_scientific,scientific
+26,lattice,matrix,blueprint,ecosystem,10,paper_scientific,scientific
+27,democracy,voting algorithm,pipeline,hive,10,paper_scientific,scientific
+28,contract,proof,blueprint,leaf,10,paper_scientific,scientific
+29,rumor,broadcast,transmission,parasite,10,paper_scientific,scientific
+30,constitution,bark,whale,neighborhood,10,paper_conceptnet,conceptnet
+31,branch,blood,embryo,refrigerator,10,paper_conceptnet,conceptnet
+32,dream,knife,rabbit,tribe,10,paper_conceptnet,conceptnet
+33,canyon,vein,hope,enzyme,10,paper_conceptnet,conceptnet
+34,bee,robot,festival,axiom,10,paper_conceptnet,conceptnet
+35,rumor,wind,pipeline,petal,10,paper_conceptnet,conceptnet
+36,rice,particle,alliance,ecosystem,10,paper_conceptnet,conceptnet
+37,decay,fern,vein,wind,10,paper_conceptnet,conceptnet
+38,information,decay,wind,hammer,10,paper_conceptnet,conceptnet
+39,scale,antenna,gravity,wine,10,paper_conceptnet,conceptnet
+40,scale,artery,pollen,supply chain,10,paper_conceptnet,conceptnet
+41,spoon,lens,hammer,forest,10,paper_conceptnet,conceptnet
+42,battery,glacier,dawn,joint,10,paper_conceptnet,conceptnet
+43,neighborhood,constitution,hope,joint,10,paper_conceptnet,conceptnet
+44,moss,neuron,crystal,metric,10,paper_conceptnet,conceptnet
+45,thread,ritual,dam,eagle,10,paper_conceptnet,conceptnet
+46,crystal,blood,feather,function,10,paper_conceptnet,conceptnet
+47,tea,broadcast,desert,microscope,10,paper_conceptnet,conceptnet
+48,circuit,election,vacuum,ice,10,paper_conceptnet,conceptnet
+49,gas,embryo,village,lung,10,paper_conceptnet,conceptnet
+50,atom,fog,whale,hammer,10,paper_conceptnet,conceptnet
+51,ant,hope,voting algorithm,information,10,paper_conceptnet,conceptnet
+52,ant colony,moss,topology,thunder,10,paper_conceptnet,conceptnet
+53,wine,bread,graph,feather,10,paper_conceptnet,conceptnet
+54,telegram,cell,marketplace,hormone,10,paper_conceptnet,conceptnet
+55,crystal,mountain,immune system,salmon,10,paper_conceptnet,conceptnet
+56,wave,supply chain,chaos,engine,10,paper_conceptnet,conceptnet
+57,silence,function,hope,leaf,10,paper_conceptnet,conceptnet
+58,cavern,bacterium,forest,memory,10,paper_conceptnet,conceptnet
+59,theorem,fog,chaos,transmission,10,paper_conceptnet,conceptnet

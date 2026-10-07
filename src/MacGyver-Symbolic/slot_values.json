@@ -1,0 +1,1199 @@
+{
+  "KITCHENROLL_A": [
+    "kitchen paper roll",
+    "household paper roll",
+    "absorbent roll",
+    "cellulose paper roll",
+    "perforated paper roll"
+  ],
+  "PUSHPIN_A": [
+    "thumbtack",
+    "drawing pin",
+    "map pin",
+    "noticeboard pin",
+    "corkboard tack"
+  ],
+  "PRINTERPAPER_A": [
+    "copy paper",
+    "office paper",
+    "blank sheet",
+    "printing paper",
+    "A4 paper"
+  ],
+  "PAPERSTACK_A": [
+    "pile of paper",
+    "paper stack",
+    "ream of paper",
+    "sheaf of paper",
+    "bundle of sheets"
+  ],
+  "BEACHUMBRELLA_A": [
+    "sun umbrella",
+    "shade umbrella",
+    "outdoor parasol",
+    "patio umbrella",
+    "folding sun shade"
+  ],
+  "COTTONPACK_A": [
+    "cotton pad pack",
+    "bag of cotton pads",
+    "cotton round pack",
+    "pack of makeup pads",
+    "cosmetic pad pack"
+  ],
+  "TISSUEPACK_A": [
+    "box of tissues",
+    "tissue box",
+    "tissue pack",
+    "facial tissue box",
+    "pocket tissue pack"
+  ],
+  "KITCHENTOWELS_A": [
+    "kitchen towels",
+    "disposable towels",
+    "cleaning sheets",
+    "absorbent wipes",
+    "household wipes"
+  ],
+  "HOLLOW_TUBE_A": [
+    "drinking straw",
+    "hollow pen casing",
+    "plastic tube",
+    "rolled paper tube",
+    "hollow bamboo segment"
+  ],
+  "DRINK_A": [
+    "espresso",
+    "hot tea",
+    "warm broth",
+    "chamomile tea",
+    "instant coffee"
+  ],
+  "DRINK_B": [
+    "grape juice",
+    "cranberry juice",
+    "pomegranate juice",
+    "cherry juice",
+    "blackcurrant juice"
+  ],
+  "DRINK_STAIN_B": [
+    "grape juice stain",
+    "cranberry juice stain",
+    "pomegranate juice stain",
+    "cherry juice stain",
+    "blackcurrant juice stain"
+  ],
+  "SPILLED_DRINK_B": [
+    "spilled grape juice",
+    "spilled cranberry juice",
+    "spilled pomegranate juice",
+    "spilled cherry juice",
+    "spilled blackcurrant juice"
+  ],
+  "CHILL_DRINK_B": [
+    "chill the grape juice",
+    "chill the cranberry juice",
+    "chill the pomegranate juice",
+    "chill the cherry juice",
+    "chill the blackcurrant juice"
+  ],
+  "LIQUID_A": [
+    "tap water",
+    "filtered water",
+    "spring water",
+    "still water",
+    "clean water"
+  ],
+  "GARDEN_HOSE_A": [
+    "watering hose",
+    "garden hose",
+    "yard hose",
+    "outdoor hose",
+    "backyard hose"
+  ],
+  "POOL_RING_A": [
+    "swim ring",
+    "inflatable ring",
+    "rubber swim ring",
+    "inflatable pool ring",
+    "floating ring"
+  ],
+  "BEACH_BALL_A": [
+    "inflatable ball",
+    "beach ball",
+    "colorful inflatable",
+    "lightweight ball",
+    "inflatable beach toy"
+  ],
+  "LIQUID_CONTAINER_A": [
+    "bottle of filtered water",
+    "bottle of spring water",
+    "bottle of still water",
+    "bottle of sparkling water",
+    "bottle of tap water"
+  ],
+  "METAL_LIQUID_CONTAINER_A": [
+    "metal flask",
+    "steel water bottle",
+    "aluminum water bottle",
+    "stainless steel bottle",
+    "metal drink bottle"
+  ],
+  "PLASTIC_LIQUID_CONTAINER_A": [
+    "disposable water bottle",
+    "clear plastic bottle",
+    "portable drink bottle",
+    "squeezable bottle",
+    "lightweight plastic bottle"
+  ],
+  "EMPTY_LIQUID_CONTAINER_A": [
+    "empty drink bottle",
+    "empty water bottle",
+    "empty plastic bottle",
+    "empty bottle",
+    "empty sports bottle"
+  ],
+  "TRANSPARENT_LIQUID_CONTAINER_A": [
+    "clear bottle",
+    "transparent bottle",
+    "see-through bottle",
+    "transparent plastic bottle",
+    "clear sports bottle"
+  ],
+  "CONTAINER_BOTTLE_A": [
+    "drink bottle",
+    "empty bottle",
+    "narrow bottle",
+    "reusable bottle",
+    "sealed bottle"
+  ],
+  "PLASTICBOTTLE_A": [
+    "plastic bottle",
+    "empty plastic bottle",
+    "clear plastic bottle",
+    "squeeze bottle",
+    "disposable plastic bottle"
+  ],
+  "GLASS_CONTAINER_A": [
+    "glass jar",
+    "glass bottle",
+    "clear glass jar",
+    "empty glass bottle",
+    "glass container"
+  ],
+  "CONTAINER_CUP_A": [
+    "disposable cup",
+    "plastic cup",
+    "clear cup",
+    "lightweight cup",
+    "reusable plastic cup"
+  ],
+  "CONTAINER_CUP_B": [
+    "paper cup",
+    "foam cup",
+    "coffee cup",
+    "disposable paper cup",
+    "cardboard cup"
+  ],
+  "CONTAINER_CUP_C": [
+    "cup",
+    "drinking cup",
+    "empty cup",
+    "mug",
+    "ceramic mug"
+  ],
+  "CONTAINER_BUCKET_A": [
+    "water bucket",
+    "plastic bucket",
+    "storage bucket",
+    "empty bucket",
+    "utility bucket"
+  ],
+  "CONTAINER_BUCKET_B": [
+    "ice bucket",
+    "hotel ice bucket",
+    "metal ice bucket",
+    "plastic ice bucket",
+    "cooler bucket"
+  ],
+  "CONTAINER_BUCKET_C": [
+    "bucket",
+    "empty bucket",
+    "water bucket",
+    "utility bucket",
+    "storage bucket"
+  ],
+  "FLEXIBLE_CONTAINER_A": [
+    "shopping bag",
+    "plastic bag",
+    "clear plastic bag",
+    "grocery bag",
+    "empty plastic bag"
+  ],
+  "FLEXIBLE_CONTAINER_B": [
+    "brown paper bag",
+    "paper bag",
+    "grocery bag",
+    "lunch bag",
+    "empty paper bag"
+  ],
+  "SEALABLE_CONTAINER_A": [
+    "resealable bag",
+    "ziplock bag",
+    "Ziploc bag",
+    "plastic sandwich bag",
+    "freezer bag"
+  ],
+  "FLEXIBLE_CONTAINER_C": [
+    "bag",
+    "shopping bag",
+    "grocery bag",
+    "empty bag",
+    "soft pouch"
+  ],
+  "RIGID_CONTAINER_A": [
+    "storage box",
+    "cardboard box",
+    "shipping box",
+    "empty cardboard box",
+    "carton"
+  ],
+  "RIGID_CONTAINER_B": [
+    "shoe box",
+    "empty shoe box",
+    "cardboard shoe box",
+    "old shoe box",
+    "lidded shoe box"
+  ],
+  "RIGID_CONTAINER_C": [
+    "box",
+    "storage box",
+    "cardboard box",
+    "empty box",
+    "shipping box"
+  ],
+  "METAL_CONTAINER_A": [
+    "tin can",
+    "empty metal can",
+    "food can",
+    "soup can",
+    "aluminum can"
+  ],
+  "METAL_CONTAINER_B": [
+    "soda can",
+    "empty soda can",
+    "drink can",
+    "aluminum drink can",
+    "soft drink can"
+  ],
+  "METAL_CONTAINER_C": [
+    "tin can",
+    "metal can",
+    "empty can",
+    "aluminum can",
+    "food can"
+  ],
+  "COOKING_CONTAINER_A": [
+    "cooking pot",
+    "pot",
+    "metal pot",
+    "saucepan",
+    "empty pot"
+  ],
+  "RIGID_CONTAINER_D": [
+    "glass jar",
+    "jar",
+    "empty jar",
+    "mason jar",
+    "storage jar"
+  ],
+  "HOLLOW_CONTAINER_A": [
+    "cardboard tube",
+    "plastic tube",
+    "hollow tube",
+    "paper tube",
+    "cylindrical container"
+  ],
+  "GENERIC_TOOL_A": [
+    "hand tool",
+    "basic tool",
+    "metal tool",
+    "utility tool",
+    "workshop tool"
+  ],
+  "CUTTING_TOOL_A": [
+    "pair of scissors",
+    "craft scissors",
+    "safety scissors",
+    "kitchen scissors",
+    "sewing scissors"
+  ],
+  "KITCHENKNIFE_A": [
+    "chef's knife",
+    "cooking knife",
+    "utility kitchen knife",
+    "paring knife",
+    "serrated knife"
+  ],
+  "CUTTING_TOOL_B": [
+    "utility knife",
+    "paring knife",
+    "pocket knife",
+    "blade",
+    "box cutter"
+  ],
+  "CUTTING_TOOL_C": [
+    "folding knife",
+    "pocketknife",
+    "compact knife",
+    "penknife",
+    "multi-tool blade"
+  ],
+  "TURNING_TOOL_A": [
+    "flathead screwdriver",
+    "Phillips screwdriver",
+    "metal screwdriver",
+    "driver tool",
+    "hex screwdriver"
+  ],
+  "IMPACT_TOOL_A": [
+    "claw hammer",
+    "wooden mallet",
+    "rubber mallet",
+    "mallet",
+    "ball-peen hammer"
+  ],
+  "MEASURING_TOOL_A": [
+    "measuring stick",
+    "ruler",
+    "straightedge",
+    "wooden ruler",
+    "tape measure"
+  ],
+  "FASTENING_TOOL_A": [
+    "desk stapler",
+    "office stapler",
+    "mini stapler",
+    "hand stapler",
+    "heavy-duty stapler"
+  ],
+  "WRITING_TOOL_A": [
+    "ballpoint pen",
+    "gel pen",
+    "marker pen",
+    "black pen",
+    "rollerball pen"
+  ],
+  "WRITING_TOOL_B": [
+    "wooden pencil",
+    "graphite pencil",
+    "mechanical pencil",
+    "colored pencil",
+    "carpenter pencil"
+  ],
+  "WRITING_TOOL_C": [
+    "permanent marker",
+    "felt-tip marker",
+    "dry-erase marker",
+    "colored marker",
+    "paint marker"
+  ],
+  "SCOOPING_TOOL_A": [
+    "tablespoon",
+    "teaspoon",
+    "metal spoon",
+    "serving spoon",
+    "wooden spoon"
+  ],
+  "PRONGED_TOOL_A": [
+    "dinner fork",
+    "metal fork",
+    "plastic fork",
+    "table fork",
+    "serving fork"
+  ],
+  "SCRUBBING_TOOL_A": [
+    "toothbrush",
+    "manual toothbrush",
+    "travel toothbrush",
+    "soft toothbrush",
+    "scrub brush"
+  ],
+  "CLEANING_TOOL_A": [
+    "broom",
+    "hand broom",
+    "dust broom",
+    "straw broom",
+    "floor brush"
+  ],
+  "HEATING_TOOL_A": [
+    "hair dryer",
+    "blow dryer",
+    "travel hair dryer",
+    "handheld dryer",
+    "portable hair dryer"
+  ],
+  "LIGHT_SOURCE_A": [
+    "torch",
+    "pocket flashlight",
+    "handheld flashlight",
+    "LED flashlight",
+    "headlamp"
+  ],
+  "OPENING_TOOL_A": [
+    "cap opener",
+    "bottle opener",
+    "metal bottle opener",
+    "handheld opener",
+    "church key opener"
+  ],
+  "ADHESIVE_MATERIAL_A": [
+    "repair tape",
+    "duct tape",
+    "packing tape",
+    "heavy-duty tape",
+    "gaffer tape"
+  ],
+  "ADHESIVE_MATERIAL_B": [
+    "masking tape",
+    "clear tape",
+    "adhesive tape",
+    "packing tape",
+    "double-sided tape"
+  ],
+  "ADHESIVE_MATERIAL_C": [
+    "craft glue",
+    "school glue",
+    "liquid glue",
+    "super glue",
+    "wood glue"
+  ],
+  "FLEXIBLE_SHEET_A": [
+    "scrap paper",
+    "blank paper",
+    "notepad sheet",
+    "writing paper",
+    "loose paper"
+  ],
+  "FASTENER_HOOK_A": [
+  "carabiner",
+  "metal carabiner",
+  "locking carabiner",
+  "clip hook",
+  "snap hook"
+  ],
+  "SOFT_CLOTHING_A": [
+    "t-shirt",
+    "cotton shirt",
+    "spare shirt",
+    "old shirt",
+    "light shirt"
+  ],
+  "RIGID_SHEET_A": [
+    "stiff cardboard",
+    "cardboard panel",
+    "piece of cardboard",
+    "flat cardboard",
+    "corrugated board"
+  ],
+  "REFLECTIVE_SHEET_A": [
+    "silver foil",
+    "kitchen foil",
+    "reflective foil",
+    "metallic foil",
+    "cooking foil"
+  ],
+  "SYNTHETIC_MATERIAL_A": [
+    "vinyl sheet",
+    "nylon sheet",
+    "polyester film",
+    "foam sheet",
+    "flexible plastic sheet"
+  ],
+  "RIGID_MATERIAL_A": [
+    "metal piece",
+    "scrap metal",
+    "sturdy metal strip",
+    "flat metal plate",
+    "sheet metal"
+  ],
+  "RIGID_METAL_A": [
+    "steel strip",
+    "steel rod",
+    "steel piece",
+    "steel bar",
+    "metal rod"
+  ],
+  "RIGID_METAL_B": [
+    "stainless steel strip",
+    "stainless steel rod",
+    "stainless steel plate",
+    "stainless metal piece",
+    "steel alloy strip"
+  ],
+  "FRAGILE_MATERIAL_A": [
+    "ceramic tile",
+    "glass shard",
+    "thin porcelain",
+    "brittle tile",
+    "cracked mirror piece"
+  ],
+  "RIGID_MATERIAL_B": [
+    "wooden block",
+    "scrap wood",
+    "wooden strip",
+    "piece of wood",
+    "timber offcut"
+  ],
+  "ELASTIC_MATERIAL_A": [
+    "rubber sheet",
+    "latex sheet",
+    "elastic mat",
+    "neoprene sheet",
+    "silicone pad"
+  ],
+  "HANDWEAR_A": [
+    "latex gloves",
+    "rubber gloves",
+    "work gloves",
+    "protective gloves",
+    "cleaning gloves"
+  ],
+  "SOFT_MATERIAL_A": [
+    "cotton fabric",
+    "cotton padding",
+    "soft cotton sheet",
+    "fleece fabric",
+    "felt sheet"
+  ],
+  "FABRIC_MATERIAL_A": [
+    "cotton cloth",
+    "piece of cloth",
+    "soft cloth",
+    "rag",
+    "linen cloth"
+  ],
+  "FABRIC_MATERIAL_B": [
+    "soft fabric",
+    "piece of fabric",
+    "canvas strip",
+    "woven cloth",
+    "textile scrap"
+  ],
+  "ELASTIC_BINDING_A": [
+    "rubber band",
+    "stretchy band",
+    "hair tie",
+    "silicone band",
+    "elastic loop"
+  ],
+  "ELASTIC_BINDINGS_A": [
+    "rubber bands",
+    "stretchy bands",
+    "hair ties",
+    "silicone bands",
+    "elastic loops"
+  ],
+  "ELASTIC_BINDING_B": [
+    "elastic band",
+    "stretchy strap",
+    "resistance band",
+    "fabric band",
+    "hook-and-loop strap"
+  ],
+  "BINDING_TOOL_A": [
+    "cord",
+    "nylon rope",
+    "utility rope",
+    "paracord",
+    "twine"
+  ],
+  "BINDING_TOOL_B": [
+    "twine",
+    "cotton string",
+    "piece of string",
+    "thin cord",
+    "jute string"
+  ],
+  "BENDABLE_MATERIAL_A": [
+    "bendable wire",
+    "metal wire",
+    "flexible wire",
+    "craft wire",
+    "copper wire"
+  ],
+  "BENDABLE_MATERIAL_B": [
+    "fine wire",
+    "narrow metal wire",
+    "thin craft wire",
+    "jewelry wire",
+    "stiff thread wire"
+  ],
+  "BENDABLE_SUPPORT_A": [
+    "wire coat hanger",
+    "metal hanger",
+    "bendable hanger",
+    "wire frame hanger",
+    "hanger wire"
+  ],
+  "BENDABLE_SUPPORT_B": [
+    "metal wire hanger",
+    "bendable wire hanger",
+    "coat hanger wire",
+    "clothes hanger wire",
+    "shaped wire hanger"
+  ],
+  "BENDABLE_SUPPORT_C": [
+    "clothes hanger",
+    "plastic hanger",
+    "metal hanger",
+    "shirt hanger",
+    "trouser hanger"
+  ],
+  "BENDABLE_SUPPORT_D": [
+    "hanger",
+    "coat hanger",
+    "wire hanger",
+    "plastic hanger",
+    "closet hanger"
+  ],
+  "FASTENER_A": [
+    "binder clip",
+    "metal clip",
+    "spring clip",
+    "clamp",
+    "bulldog clip"
+  ],
+  "FASTENER_B": [
+    "paper clip",
+    "metal paperclip",
+    "bent paperclip",
+    "jumbo paperclip",
+    "wire clip"
+  ],
+  "PUSHPINS_A": [
+    "thumbtacks",
+    "drawing pins",
+    "map pins",
+    "noticeboard pins",
+    "corkboard tacks"
+  ],
+  "FASTENER_C": [
+    "safety pin",
+    "straight pin",
+    "sewing pin",
+    "kilt pin",
+    "metal pin"
+  ],
+  "FASTENER_D": [
+    "metal nail",
+    "long nail",
+    "thin nail",
+    "finishing nail",
+    "brad nail"
+  ],
+  "ABSORBENT_A": [
+    "cotton bath towel",
+    "large bath towel",
+    "soft bath towel",
+    "clean towel",
+    "white cotton towel"
+  ],
+  "ABSORBENT_B": [
+    "large towel",
+    "bath towel",
+    "cotton towel",
+    "soft towel",
+    "hand towel"
+  ],
+  "ABSORBENT_C": [
+    "damp cloth",
+    "wet towel",
+    "moist towel",
+    "wet cloth",
+    "soaked rag"
+  ],
+  "ABSORBENT_D": [
+    "towel",
+    "dry towel",
+    "hand towel",
+    "face cloth",
+    "flannel cloth"
+  ],
+  "ABSORBENT_E": [
+    "cotton cloth",
+    "clean cloth",
+    "rag",
+    "small rag",
+    "lint-free cloth"
+  ],
+  "ABSORBENT_F": [
+    "cloth",
+    "piece of cloth",
+    "soft cloth",
+    "dry rag",
+    "flannel rag"
+  ],
+  "ABSORBENT_G": [
+    "kitchen sponge",
+    "dish sponge",
+    "clean sponge",
+    "cellulose sponge",
+    "scrub sponge"
+  ],
+  "ABSORBENT_H": [
+    "cotton pad",
+    "cotton ball",
+    "cotton wad",
+    "gauze pad",
+    "cosmetic sponge"
+  ],
+  "ABSORBENT_I": [
+    "paper towel",
+    "folded paper towel",
+    "kitchen towel",
+    "absorbent sheet",
+    "dry paper sheet"
+  ],
+  "CLEANING_AGENT_A": [
+    "soap bar",
+    "plain soap bar",
+    "unscented soap bar",
+    "mild soap bar",
+    "glycerin soap"
+  ],
+  "CLEANING_AGENT_B": [
+    "liquid soap",
+    "hand soap",
+    "dish soap",
+    "castile soap",
+    "foaming soap"
+  ],
+  "SPRAYBOTTLE_A": [
+    "mist bottle",
+    "empty spray bottle",
+    "trigger spray bottle",
+    "pump spray bottle",
+    "fine mist sprayer"
+  ],
+  "WATERSPRAY_A": [
+    "fine mist",
+    "water spray",
+    "cooling mist",
+    "water mist",
+    "light spritz"
+  ],
+  "SUPPORT_OBJECT_A": [
+    "stool",
+    "folding chair",
+    "wooden chair",
+    "step stool",
+    "milking stool"
+  ],
+  "SUPPORT_OBJECT_B": [
+    "side table",
+    "wooden table",
+    "flat table",
+    "work table",
+    "writing desk"
+  ],
+  "FLAT_SUPPORT_A": [
+    "flat board",
+    "wooden board",
+    "stiff board",
+    "plank",
+    "cutting board"
+  ],
+  "FLAT_SUPPORT_B": [
+    "flat wooden board",
+    "sturdy board",
+    "wooden plank",
+    "long board",
+    "shelf plank"
+  ],
+  "RIGID_SUPPORT_A": [
+    "long stick",
+    "straight stick",
+    "wooden stick",
+    "dowel rod",
+    "curtain rod"
+  ],
+  "RIGID_SUPPORT_B": [
+    "straight wooden stick",
+    "short wooden stick",
+    "sturdy wooden stick",
+    "wooden dowel",
+    "bamboo stick"
+  ],
+  "RIGID_SUPPORT_C": [
+    "rigid stick",
+    "strong stick",
+    "thick stick",
+    "metal rod",
+    "steel dowel"
+  ],
+  "CLIMBING_SUPPORT_A": [
+    "ladder",
+    "folding ladder",
+    "stepladder",
+    "extension ladder",
+    "attic ladder"
+  ],
+  "CLIMBING_SUPPORT_B": [
+    "step ladder",
+    "portable step ladder",
+    "short ladder",
+    "stepladder",
+    "folding step stool"
+  ],
+  "VERTICAL_SURFACE_A": [
+    "wall",
+    "nearby wall",
+    "smooth wall",
+    "solid wall",
+    "plaster wall"
+  ],
+  "POSTERADHESIVE_A": [
+    "adhesive strips",
+    "mounting adhesives",
+    "poster adhesives",
+    "wall mounting strips",
+    "removable adhesive pads"
+  ],
+  "MOVABLE_SURFACE_A": [
+    "door",
+    "wooden door",
+    "closed door",
+    "cabinet door",
+    "hinged panel"
+  ],
+  "GRIP_OBJECT_A": [
+    "door handle",
+    "lever handle",
+    "round door knob",
+    "metal handle",
+    "pull handle"
+  ],
+  "LOCATION_A": [
+    "guest room",
+    "motel room",
+    "rented room",
+    "office room",
+    "hotel room"
+  ],
+  "LOCATION_B": [
+    "guest bathroom",
+    "motel bathroom",
+    "apartment bathroom",
+    "shared bathroom",
+    "hotel bathroom"
+  ],
+  "LOCATION_C": [
+    "bedroom",
+    "spare room",
+    "guest room",
+    "empty room",
+    "small room"
+  ],
+  "LOCATION_D": [
+    "kitchen",
+    "apartment kitchen",
+    "shared kitchen",
+    "home kitchen",
+    "galley kitchen"
+  ],
+  "LOCATION_E": [
+    "bathroom",
+    "shared bathroom",
+    "guest bathroom",
+    "apartment bathroom",
+    "washroom"
+  ],
+  "OUTDOOR_LOCATION_A": [
+    "backyard garden",
+    "garden",
+    "outdoor garden",
+    "vegetable garden",
+    "yard"
+  ],
+  "OUTDOOR_LOCATION_B": [
+    "sandy beach",
+    "public beach",
+    "rocky beach",
+    "shoreline",
+    "coastal area"
+  ],
+  "WATER_LOCATION_A": [
+    "swimming pool",
+    "hotel pool",
+    "backyard pool",
+    "wading pool",
+    "public pool"
+  ],
+  "SURFACE_A": [
+    "guest room carpet",
+    "hotel carpet",
+    "motel carpet",
+    "bedroom carpet",
+    "hallway carpet"
+  ],
+  "SURFACE_B": [
+    "room carpet",
+    "carpet",
+    "old carpet",
+    "thick carpet",
+    "area rug"
+  ],
+  "SURFACE_C": [
+    "tile floor",
+    "wooden floor",
+    "hard floor",
+    "laminate floor",
+    "stone floor"
+  ],
+  "SURFACE_D": [
+    "countertop",
+    "desk surface",
+    "work surface",
+    "wooden tabletop",
+    "kitchen counter"
+  ],
+  "RECTANGULAR_OBJECT_A": [
+    "notebook",
+    "hardcover book",
+    "thick book",
+    "paperback book",
+    "ring binder"
+  ],
+  "THIN_RECTANGULAR_OBJECT_A": [
+    "index card",
+    "plastic card",
+    "paper card",
+    "thin card",
+    "playing card"
+  ],
+  "REFLECTIVE_OBJECT_A": [
+    "hand mirror",
+    "compact mirror",
+    "makeup mirror",
+    "small mirror",
+    "pocket mirror"
+  ],
+  "COVER_OBJECT_A": [
+    "umbrella",
+    "rain umbrella",
+    "compact umbrella",
+    "small umbrella",
+    "travel umbrella"
+  ],
+  "PICNICBLANKET_A": [
+    "outdoor blanket",
+    "waterproof picnic blanket",
+    "folding picnic blanket",
+    "ground sheet",
+    "camping mat"
+  ],
+  "WOOLBLANKET_A": [
+    "wool blanket",
+    "warm wool blanket",
+    "heavy blanket",
+    "thick wool blanket",
+    "knitted blanket"
+  ],
+  "BLANKET_A": [
+    "blanket",
+    "fleece blanket",
+    "folded blanket",
+    "soft blanket",
+    "throw blanket"
+  ],
+  "WEARABLE_OBJECT_A": [
+    "sneaker",
+    "walking shoe",
+    "rubber-soled shoe",
+    "old boot",
+    "canvas shoe"
+  ],
+  "WEARABLE_OBJECT_B": [
+    "work glove",
+    "rubber glove",
+    "single glove",
+    "gardening glove",
+    "oven mitt"
+  ],
+  "ROUND_OBJECT_A": [
+    "rubber ball",
+    "tennis ball",
+    "golf ball",
+    "foam ball",
+    "ping-pong ball"
+  ],
+  "FRAGILE_OBJECT_A": [
+    "raw egg",
+    "boiled egg",
+    "fragile ornament",
+    "thin glass bulb",
+    "delicate shell"
+  ],
+  "COLD_OBJECT_A": [
+    "ice cubes",
+    "crushed ice",
+    "ice pack",
+    "frozen gel pack",
+    "block of ice"
+  ],
+  "ACCESS_KEY_A": [
+    "guest room key",
+    "hotel room key",
+    "motel room key",
+    "suite key",
+    "lodging key"
+  ],
+  "ACCESS_KEY_B": [
+    "room key card",
+    "hotel key card",
+    "guest key card",
+    "plastic key card",
+    "access card"
+  ],
+  "RIGID_SUPPORT_D": [
+    "table leg",
+    "wooden table leg",
+    "furniture leg",
+    "sturdy table leg",
+    "straight table leg"
+  ],
+  "BATTERY_A": [
+    "spare battery",
+    "fresh battery",
+    "replacement battery",
+    "AA battery",
+    "backup battery"
+  ],
+  "LOW_BATTERY_A": [
+    "dead battery",
+    "dying battery",
+    "flat battery",
+    "depleted battery",
+    "drained battery"
+  ],
+  "REACHING_TOOL_A": [
+    "shoe horn",
+    "long shoe horn",
+    "plastic shoe horn",
+    "metal shoe horn",
+    "travel shoe horn"
+  ],
+  "OUTDOOR_TOOL_SET_A": [
+    "gardening tools",
+    "yard tools",
+    "outdoor tools",
+    "shed tools",
+    "landscaping tools"
+  ],
+  "FIRE_SOURCE_A": [
+    "lighter",
+    "butane lighter",
+    "camping lighter",
+    "gas lighter",
+    "windproof lighter"
+  ],
+  "FIRE_SOURCE_B": [
+    "box of matches",
+    "matchbook",
+    "book of matches",
+    "safety matches",
+    "strike-anywhere matches"
+  ],
+  "HEAT_SOURCE_A": [
+    "candle",
+    "tea light candle",
+    "wax candle",
+    "pillar candle",
+    "taper candle"
+  ],
+  "MAGNET_A": [
+    "fridge magnet",
+    "bar magnet",
+    "strong magnet",
+    "small magnet",
+    "neodymium magnet"
+  ],
+  "ELASTIC_OBJECT_A": [
+    "rubber balloon",
+    "latex balloon",
+    "inflatable balloon",
+    "party balloon",
+    "mylar balloon"
+  ],
+  "LIQUID_CONTAINER_LID_A": [
+    "jar lid",
+    "bottle cap",
+    "screw cap",
+    "plastic lid",
+    "metal lid"
+  ],
+  "CORDLIKE_OBJECT_A": [
+    "shoelace",
+    "thin cord",
+    "nylon cord",
+    "phone cable",
+    "zip tie"
+  ],
+  "FILTER_MATERIAL_A": [
+    "paper coffee filter",
+    "mesh filter",
+    "tea filter",
+    "filter paper",
+    "muslin cloth"
+  ],
+  "PLANT_B": [
+    "sapling",
+    "young tree",
+    "garden shrub",
+    "potted plant",
+    "small tree"
+  ],
+  "PLANT_CUTTING_A": [
+    "stem cutting",
+    "plant cutting",
+    "leaf cutting",
+    "garden cutting",
+    "rooted cutting"
+  ],
+  "VEHICLE_A": [
+    "car",
+    "bicycle",
+    "van",
+    "motorcycle",
+    "pickup truck"
+  ],
+  "ANIMAL_A": [
+    "pet dog",
+    "dog",
+    "family dog",
+    "small dog",
+    "house cat"
+  ],
+  "FOOD_A": [
+    "leftover food",
+    "packed lunch",
+    "meal",
+    "snack",
+    "cooked food"
+  ],
+  "OFFICE_CHAIR_A": [
+    "desk chair",
+    "rolling chair",
+    "computer chair",
+    "work chair",
+    "adjustable chair"
+  ],
+  "HOOD_RELEASE_CABLE_A": [
+    "hood latch cable",
+    "hood release cable",
+    "bonnet release cable",
+    "hood-opening cable",
+    "release cable"
+  ]
+}

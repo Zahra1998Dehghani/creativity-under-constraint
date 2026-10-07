@@ -1,0 +1,3995 @@
+{
+  "FAMILY_KEYWORDS": {
+    "alignment": [
+      "align",
+      "locate",
+      "position",
+      "guide",
+      "indexing",
+      "registration",
+      "center",
+      "angle",
+      "reference",
+      "steady"
+    ],
+    "pressing": [
+      "press",
+      "roll",
+      "compact",
+      "flatten",
+      "tamp",
+      "compress",
+      "crease",
+      "seat",
+      "smooth"
+    ],
+    "binding": [
+      "bind",
+      "secure",
+      "tie",
+      "clamp",
+      "fasten",
+      "retain",
+      "lashing",
+      "anchor",
+      "hold together",
+      "strap"
+    ],
+    "residue_removal": [
+      "scrape",
+      "wipe",
+      "residue",
+      "squeegee",
+      "film",
+      "clean",
+      "dust",
+      "mud",
+      "buildup"
+    ],
+    "protection": [
+      "protect",
+      "buffer",
+      "cushion",
+      "shield",
+      "impact",
+      "scratch",
+      "scuff",
+      "abrasion",
+      "cover",
+      "barrier"
+    ],
+    "support_and_bracing": [
+      "support",
+      "brace",
+      "splint",
+      "prop",
+      "stabilize",
+      "shim",
+      "spacer",
+      "level",
+      "immobilize",
+      "rigidize"
+    ],
+    "leverage_and_prying": [
+      "pry",
+      "leverage",
+      "nudge",
+      "shift",
+      "separate",
+      "loosen",
+      "peel",
+      "lift",
+      "wedge"
+    ],
+    "fluid_flow_and_sealing": [
+      "pour",
+      "decant",
+      "seal",
+      "leak",
+      "gasket",
+      "drain",
+      "strain",
+      "funnel",
+      "liquid",
+      "rinse",
+      "cap"
+    ],
+    "grip_and_handling": [
+      "grip",
+      "grasp",
+      "handle",
+      "twist",
+      "traction",
+      "pinch",
+      "turn",
+      "hold",
+      "finger"
+    ],
+    "cutting_and_severing": [
+      "cut",
+      "cutting",
+      "trim",
+      "sever",
+      "tear",
+      "tearing",
+      "saw",
+      "sawing",
+      "slice"
+    ],
+    "measurement_and_reference": [
+      "measure",
+      "measuring",
+      "gauge",
+      "reference",
+      "scale",
+      "volume",
+      "length",
+      "orientation",
+      "template",
+      "stencil"
+    ],
+    "rotation_and_actuation": [
+      "rotate",
+      "rotary",
+      "shaft",
+      "turn",
+      "twist",
+      "actuator",
+      "actuate",
+      "trigger",
+      "reset",
+      "push actuator",
+      "quick-release",
+      "release sleeve",
+      "pivot",
+      "hinge axis",
+      "stepping surface",
+      "foot-operated"
+    ],
+    "elevating_and_standing": [
+      "platform",
+      "stand",
+      "elevated",
+      "off the floor",
+      "place items",
+      "raise",
+      "lift items"
+    ],
+    "imprinting_and_embossing": [
+      "imprint",
+      "emboss",
+      "pattern",
+      "stamp",
+      "press pattern",
+      "soft material"
+    ],
+    "airflow_and_fanning": [
+      "fan",
+      "waft",
+      "push air",
+      "air toward",
+      "airflow",
+      "ventilate"
+    ],
+    "water_shedding": [
+      "shed water",
+      "beading",
+      "runoff",
+      "reducing wetting",
+      "water-repellent",
+      "hydrophobic"
+    ],
+    "magnetic_retrieval": [
+      "ferromagnetic",
+      "magnetic",
+      "magnet",
+      "pick up",
+      "retrieve",
+      "small metal items"
+    ],
+    "electronic_input_and_signaling": [
+      "touch-activated",
+      "touch-sensitive",
+      "input surface",
+      "tapping",
+      "swiping",
+      "selecting options",
+      "commands",
+      "electronic device",
+      "audible alert",
+      "tactile alert",
+      "notify"
+    ],
+    "reinforcement_and_shape_retention": [
+      "reinforcing hoop",
+      "keeps",
+      "opening",
+      "perimeter",
+      "round",
+      "collapsing",
+      "deforming",
+      "shape retention"
+    ],
+    "scooping_and_transfer": [
+      "scoop",
+      "transfer",
+      "loose granular",
+      "particulate",
+      "small particulate",
+      "granular material"
+    ],
+    "conductive_contact": [
+      "conductive",
+      "contact band",
+      "wrap",
+      "cylindrical object",
+      "mains electricity",
+      "wall outlet",
+      "energize",
+      "power cord"
+    ],
+    "visual_inspection": [
+      "visually diagnose",
+      "inspect",
+      "inspection",
+      "fuse",
+      "intact",
+      "blown",
+      "continuity status"
+    ],
+    "debris_collection": [
+      "gather",
+      "debris",
+      "leaves",
+      "yard",
+      "pile",
+      "pull",
+      "consolidate",
+      "collect",
+      "sweep",
+      "combing",
+      "dragging"
+    ],
+    "thermal_or_electrical": [
+      "heat",
+      "hot",
+      "thermal",
+      "warm",
+      "cool",
+      "cooling",
+      "re-warm",
+      "rewarm",
+      "soften",
+      "humid",
+      "microclimate",
+      "evaporative cooling",
+      "gas expansion",
+      "mains electricity",
+      "electrical",
+      "power",
+      "energize",
+      "insulate"
+    ],
+    "illumination": [
+      "illuminate",
+      "illumination",
+      "light",
+      "lighting",
+      "reflector",
+      "redirect light",
+      "spread light",
+      "visibility",
+      "emit light",
+      "torch",
+      "flash"
+    ],
+    "hanging_and_suspension": [
+      "hang",
+      "suspend",
+      "bail loop",
+      "hook",
+      "overhead",
+      "dangle",
+      "sling"
+    ],
+    "mixing_and_combining": [
+      "mix",
+      "toss",
+      "combine",
+      "stir",
+      "blend",
+      "fold",
+      "incorporate",
+      "evenly"
+    ],
+    "containment_and_carrying": [
+      "carry",
+      "contain",
+      "tray",
+      "corral",
+      "loose items",
+      "prevent scattering",
+      "temporary tray",
+      "shallow carrier",
+      "compartmentalize",
+      "organizer",
+      "loose material",
+      "small loose",
+      "bundled",
+      "dispense"
+    ],
+    "labeling_and_marking": [
+      "label",
+      "mark",
+      "marking",
+      "identification",
+      "identify",
+      "writable",
+      "readable",
+      "visible label",
+      "marker",
+      "recognizing",
+      "durable label"
+    ],
+    "surface_writing": [
+      "backing surface",
+      "writing",
+      "sketching",
+      "tracing",
+      "write",
+      "backing",
+      "portable backing"
+    ],
+    "slip_sheet_and_separation": [
+      "separator",
+      "slip sheet",
+      "reduce contact",
+      "direct contact",
+      "two surfaces",
+      "interleave"
+    ],
+    "anti_slip_stabilization": [
+      "anti-slip",
+      "anti slip",
+      "vibration-damping",
+      "vibration damping",
+      "stabilization",
+      "reduce sliding",
+      "creep",
+      "absorb vibration",
+      "bumper",
+      "friction contact",
+      "anti-slip foot"
+    ],
+    "mounting_and_attachment": [
+      "mounting base",
+      "attachment interface",
+      "compatible hardware",
+      "threaded connector",
+      "adapter",
+      "threaded component",
+      "retention clip",
+      "securing",
+      "slipping"
+    ],
+    "sled_and_transfer": [
+      "sled",
+      "push tray",
+      "moving small loads",
+      "flat surface",
+      "rigid tray",
+      "sliding tray",
+      "metering",
+      "release one",
+      "flexible item"
+    ]
+  },
+  "SAFE_SIGNATURES": [
+    "adapter_connector",
+    "battery_cell",
+    "battery_lead",
+    "body_skin",
+    "book_or_box_stack",
+    "bottle_container",
+    "cardboard_panel",
+    "cart_or_wheeled_object",
+    "container_lid",
+    "container_rigid",
+    "device_cover",
+    "door_large",
+    "electrical_cable",
+    "electrical_clip",
+    "electronics_device",
+    "fabric_textile",
+    "fan_or_air_device",
+    "flat_surface",
+    "food_liquid",
+    "foot_region",
+    "glass_lab_tube",
+    "granular_material",
+    "hinge_leaf",
+    "hole_or_drain_opening",
+    "hook_like",
+    "hot_food_or_drink",
+    "human_person",
+    "keyboard_device",
+    "lab_liquid",
+    "leg_region",
+    "marker_or_gauge_object",
+    "mobile_device",
+    "non_electrical_cord",
+    "paper_clip_like",
+    "paper_note_label",
+    "paper_stack",
+    "pillow_or_soft_pad",
+    "plant_stem",
+    "plastic_tube",
+    "printer_or_office_device",
+    "rod_dowel",
+    "rolled_flexible_bundle",
+    "rotary_shaft_spindle",
+    "sensor_device",
+    "shoulder_region",
+    "single_paper_sheet",
+    "sink_or_plumbing_fixture",
+    "small_cap",
+    "small_hinged_flap",
+    "small_pin",
+    "small_pot_or_planter",
+    "small_vessel",
+    "soft_body_tissue",
+    "soft_moldable_material",
+    "stone_or_paver",
+    "storage_container",
+    "straight_metal_rod",
+    "strap_band_tie",
+    "tag_label_small",
+    "thin_wire_cable",
+    "threaded_rod_fastener",
+    "toolbox_or_case",
+    "utensil_or_kitchen_tool",
+    "wet_debris_smear",
+    "yard_debris",
+    "zipper_loop",
+    "broom_sweeper",
+    "seat_chair",
+    "computer_monitor",
+    "shelving_unit",
+    "backpack_bag",
+    "watering_can",
+    "foam_roller",
+    "window_blinds",
+    "wall_clock",
+    "rug_mat",
+    "small_side_table",
+    "music_stand",
+    "metronome",
+    "pencil_case",
+    "light_fixture",
+    "computer_mouse",
+    "soap_bottle",
+    "storage_rack",
+    "seed_starter_pellet",
+    "book_notebook",
+    "bed_furniture",
+    "wall_mirror",
+    "calendar_planner",
+    "houseplant",
+    "bathroom_fixture",
+    "squeeze_tube",
+    "light_source",
+    "writing_implement",
+    "paint_brush",
+    "ruler_straightedge",
+    "eyewear",
+    "screwdriver_driver",
+    "kitchen_utensil",
+    "gym_weight",
+    "wrench_hand_tool",
+    "printer_device",
+    "audio_device",
+    "tv_remote"
+  ],
+  "SIGNATURE_TO_KIND": {
+    "rod_dowel": "rod",
+    "straight_metal_rod": "rod",
+    "threaded_rod_fastener": "rod",
+    "small_pin": "rod",
+    "rotary_shaft_spindle": "shaft",
+    "electrical_cable": "cable",
+    "thin_wire_cable": "cable",
+    "non_electrical_cord": "cable",
+    "battery_cell": "electronics",
+    "battery_lead": "electronics",
+    "plastic_tube": "container",
+    "glass_lab_tube": "container",
+    "toolbox_or_case": "container",
+    "small_pot_or_planter": "container",
+    "single_paper_sheet": "paper",
+    "paper_stack": "paper",
+    "paper_note_label": "paper",
+    "human_person": "person",
+    "lab_liquid": "liquid",
+    "food_liquid": "liquid",
+    "hot_food_or_drink": "liquid",
+    "cardboard_panel": "paper",
+    "tag_label_small": "paper",
+    "yard_debris": "plant",
+    "plant_stem": "plant",
+    "fabric_textile": "fabric",
+    "pillow_or_soft_pad": "fabric",
+    "rolled_flexible_bundle": "fabric",
+    "strap_band_tie": "cable",
+    "printer_or_office_device": "electronics",
+    "adapter_connector": "electronics",
+    "fan_or_air_device": "electronics",
+    "flat_surface": "surface",
+    "stone_or_paver": "surface",
+    "door_large": "furniture",
+    "small_hinged_flap": "furniture",
+    "hinge_leaf": "furniture",
+    "granular_material": "powder",
+    "wet_debris_smear": "powder",
+    "soft_moldable_material": "powder",
+    "container_lid": "container",
+    "small_cap": "container",
+    "device_cover": "container",
+    "utensil_or_kitchen_tool": "tool",
+    "marker_or_gauge_object": "tool",
+    "cart_or_wheeled_object": "tool",
+    "sink_or_plumbing_fixture": "tool",
+    "hole_or_drain_opening": "tool",
+    "small_vessel": "container",
+    "storage_container": "container",
+    "bottle_container": "container",
+    "mobile_device": "electronics",
+    "keyboard_device": "electronics",
+    "sensor_device": "electronics",
+    "foot_region": "body_part",
+    "leg_region": "body_part",
+    "shoulder_region": "body_part",
+    "body_skin": "body_part",
+    "paper_clip_like": "tool",
+    "hook_like": "tool",
+    "zipper_loop": "tool",
+    "electrical_clip": "tool",
+    "book_or_box_stack": "container",
+    "light_source": "electronics",
+    "writing_implement": "tool",
+    "paint_brush": "tool",
+    "ruler_straightedge": "tool",
+    "eyewear": "tool",
+    "screwdriver_driver": "tool",
+    "kitchen_utensil": "tool",
+    "gym_weight": "tool",
+    "wrench_hand_tool": "tool",
+    "printer_device": "electronics",
+    "audio_device": "electronics",
+    "tv_remote": "electronics"
+  },
+  "SYNONYM_SETS": {
+    "rod_dowel": [
+      [
+        "wooden dowel",
+        "timber dowel",
+        "hardwood dowel",
+        "birch dowel",
+        "oak dowel"
+      ],
+      [
+        "wooden skewer",
+        "bamboo skewer",
+        "cooking skewer",
+        "satay skewer",
+        "barbecue skewer"
+      ],
+      [
+        "bamboo garden stake",
+        "bamboo cane",
+        "bamboo plant support",
+        "bamboo rod",
+        "bamboo garden cane"
+      ],
+      [
+        "tent pole segment",
+        "tent pole piece",
+        "fiberglass tent pole",
+        "aluminum tent pole",
+        "camp pole section"
+      ],
+      [
+        "wooden chopstick",
+        "lacquered chopstick",
+        "pair of chopsticks",
+        "eating chopstick",
+        "disposable chopstick"
+      ],
+      [
+        "plastic dowel",
+        "nylon dowel",
+        "acrylic dowel rod",
+        "polypropylene dowel",
+        "PVC dowel rod"
+      ],
+      [
+        "fiberglass rod",
+        "glass fiber rod",
+        "GRP rod",
+        "composite rod",
+        "fiberglass support rod"
+      ]
+    ],
+    "straight_metal_rod": [
+      [
+        "steel rod",
+        "mild steel bar",
+        "steel round bar",
+        "cold-rolled steel rod",
+        "steel billet"
+      ],
+      [
+        "wire rod",
+        "metal wire rod",
+        "drawn wire",
+        "steel wire",
+        "metal wire"
+      ],
+      [
+        "cut nail",
+        "masonry nail",
+        "brad nail",
+        "finish nail",
+        "wire nail"
+      ],
+      [
+        "carbon fiber rod",
+        "carbon tube",
+        "graphite rod",
+        "carbon composite rod",
+        "CFRP rod"
+      ],
+      [
+        "antenna rod",
+        "radio antenna mast",
+        "whip antenna",
+        "telescoping antenna",
+        "extendable aerial"
+      ]
+    ],
+    "threaded_rod_fastener": [
+      [
+        "machine screw",
+        "pan head screw",
+        "countersunk screw",
+        "fillister head screw",
+        "binding head screw"
+      ],
+      [
+        "bolt",
+        "cap screw",
+        "socket head screw",
+        "hex head bolt",
+        "flanged bolt"
+      ],
+      [
+        "wood screw",
+        "self-tapping screw",
+        "sheet metal screw",
+        "drywall screw",
+        "chipboard screw"
+      ],
+      [
+        "carriage bolt",
+        "coach bolt",
+        "round-head coach screw",
+        "plow bolt",
+        "mushroom head bolt"
+      ],
+      [
+        "thumbscrew",
+        "wing nut screw",
+        "knurled-head screw",
+        "hand screw",
+        "finger screw"
+      ],
+      [
+        "threaded rod",
+        "stud bolt",
+        "double-ended stud",
+        "anchor bolt",
+        "foundation bolt"
+      ]
+    ],
+    "plastic_tube": [
+      [
+        "plastic tube",
+        "vinyl tube",
+        "PVC tube",
+        "acrylic tube",
+        "nylon tube"
+      ],
+      [
+        "flexible silicone tube",
+        "silicone hose",
+        "latex tube",
+        "rubber hose",
+        "elastomer tube"
+      ],
+      [
+        "drinking straw",
+        "cocktail straw",
+        "bubble tea straw",
+        "milkshake straw",
+        "reusable straw"
+      ],
+      [
+        "pipette tip",
+        "micropipette tip",
+        "disposable pipette tip",
+        "filter pipette tip",
+        "gel loading tip"
+      ],
+      [
+        "drain tube",
+        "sump tube",
+        "overflow tube",
+        "drainage pipe",
+        "waste pipe"
+      ]
+    ],
+    "glass_lab_tube": [
+      [
+        "glass tube",
+        "borosilicate tube",
+        "pyrex tube",
+        "quartz tube",
+        "fused silica tube"
+      ],
+      [
+        "test tube",
+        "culture tube",
+        "reaction tube",
+        "sample tube",
+        "centrifuge tube"
+      ],
+      [
+        "glass vial",
+        "serum vial",
+        "crimp-top vial",
+        "screw-top vial",
+        "sample vial"
+      ],
+      [
+        "glass capillary tube",
+        "capillary tube",
+        "melting point tube",
+        "hematocrit tube",
+        "micro capillary tube"
+      ],
+      [
+        "glass condenser tube",
+        "distillation tube",
+        "reflux tube",
+        "liebig condenser tube",
+        "cold finger tube"
+      ]
+    ],
+    "small_pin": [
+      [
+        "sewing pin",
+        "dressmaker pin",
+        "straight pin",
+        "dressmaking pin",
+        "silk pin"
+      ],
+      [
+        "snap pin",
+        "split pin",
+        "cotter pin",
+        "R-clip pin",
+        "linch pin"
+      ],
+      [
+        "push pin",
+        "thumbtack",
+        "drawing pin",
+        "map pin",
+        "bulletin board pin"
+      ],
+      [
+        "bobby pin",
+        "hair grip",
+        "metal hair pin",
+        "kirby grip",
+        "hair clip pin"
+      ],
+      [
+        "test jumper pin",
+        "jumper pin",
+        "header pin",
+        "bridge pin",
+        "shorting pin"
+      ]
+    ],
+    "rotary_shaft_spindle": [
+      [
+        "rotary switch shaft",
+        "selector knob shaft",
+        "rotary encoder shaft",
+        "mode selector shaft",
+        "rotary control shaft"
+      ],
+      [
+        "drive spindle",
+        "spindle shaft",
+        "lathe spindle",
+        "axle spindle",
+        "motor spindle"
+      ],
+      [
+        "violin peg",
+        "friction peg",
+        "wooden tuning peg",
+        "ebony peg",
+        "boxwood peg"
+      ],
+      [
+        "machine head",
+        "tuning machine",
+        "guitar tuner",
+        "string winder peg",
+        "tuning gear"
+      ],
+      [
+        "potentiometer shaft",
+        "rheostat shaft",
+        "variable resistor shaft",
+        "encoder shaft",
+        "trim pot shaft"
+      ],
+      [
+        "valve stem",
+        "gate valve stem",
+        "ball valve shaft",
+        "needle valve stem",
+        "globe valve spindle"
+      ]
+    ],
+    "yard_debris": [
+      [
+        "grass clippings",
+        "lawn clippings",
+        "cut grass",
+        "mown grass",
+        "freshly cut grass"
+      ],
+      [
+        "dry leaves",
+        "fallen leaves",
+        "dead leaves",
+        "leaf litter",
+        "leaf debris"
+      ],
+      [
+        "pine needles",
+        "conifer needles",
+        "spruce needles",
+        "fir needles",
+        "needle litter"
+      ],
+      [
+        "twigs",
+        "branchlets",
+        "small branches",
+        "deadwood sticks",
+        "broken branches"
+      ],
+      [
+        "seed pods",
+        "seed cases",
+        "seed capsules",
+        "seed husks",
+        "seedheads"
+      ],
+      [
+        "bark chips",
+        "bark mulch",
+        "wood chips",
+        "shredded bark",
+        "arborist chips"
+      ],
+      [
+        "acorn caps",
+        "acorn cupules",
+        "acorn cups",
+        "oak cupules",
+        "acorn tops"
+      ],
+      [
+        "flower petals",
+        "blossoms",
+        "florets",
+        "flower heads",
+        "floral petals"
+      ]
+    ],
+    "single_paper_sheet": [
+      [
+        "sheet of paper",
+        "piece of paper",
+        "leaf of paper",
+        "folio",
+        "foolscap"
+      ],
+      [
+        "tracing paper",
+        "vellum",
+        "drafting paper",
+        "layout paper",
+        "parchment paper"
+      ],
+      [
+        "cardstock",
+        "card paper",
+        "Bristol board",
+        "pasteboard",
+        "cover stock"
+      ],
+      [
+        "laminated card",
+        "laminated sheet",
+        "sealed card",
+        "plastic-coated card",
+        "encapsulated card"
+      ],
+      [
+        "index card",
+        "filing card",
+        "record card",
+        "cue card",
+        "note card"
+      ]
+    ],
+    "paper_stack": [
+      [
+        "stack of papers",
+        "pile of papers",
+        "sheaf of papers",
+        "ream of paper",
+        "wad of paper"
+      ],
+      [
+        "printer paper",
+        "copier paper",
+        "office paper",
+        "bond paper",
+        "multipurpose paper"
+      ],
+      [
+        "loose documents",
+        "loose papers",
+        "loose sheets",
+        "loose paperwork",
+        "loose pages"
+      ],
+      [
+        "index cards",
+        "filing cards",
+        "record cards",
+        "cue cards",
+        "flash cards"
+      ],
+      [
+        "sticky notes",
+        "post-it notes",
+        "self-stick notes",
+        "adhesive notes",
+        "repositionable notes"
+      ]
+    ],
+    "paper_note_label": [
+      [
+        "paper note",
+        "handwritten note",
+        "jotter note",
+        "written slip",
+        "hand note"
+      ],
+      [
+        "sticky note",
+        "post-it note",
+        "adhesive note",
+        "self-stick note",
+        "removable note"
+      ],
+      [
+        "folded note",
+        "folded slip",
+        "folded chit",
+        "folded message",
+        "folded paper message"
+      ],
+      [
+        "memo slip",
+        "note slip",
+        "paper slip",
+        "chit",
+        "message slip"
+      ]
+    ],
+    "tag_label_small": [
+      [
+        "adhesive label",
+        "peel-and-stick label",
+        "self-adhesive label",
+        "stick-on label",
+        "pressure-sensitive label"
+      ],
+      [
+        "paper label",
+        "printed label",
+        "kraft label",
+        "stock label",
+        "blank label"
+      ],
+      [
+        "freezer label",
+        "adhesive freezer sticker",
+        "cold-temperature label",
+        "freezer sticker",
+        "cryogenic label"
+      ],
+      [
+        "cardstock tag",
+        "card tag",
+        "hang tag",
+        "swing tag",
+        "price tag"
+      ],
+      [
+        "address label",
+        "mailing label",
+        "self-adhesive address label",
+        "peel-and-stick address label",
+        "shipping label"
+      ],
+      [
+        "name badge label",
+        "name badge sticker",
+        "name tag sticker",
+        "visitor badge label",
+        "identity label"
+      ]
+    ],
+    "cardboard_panel": [
+      [
+        "cardboard",
+        "carton board",
+        "paperboard",
+        "boxboard",
+        "grey board"
+      ],
+      [
+        "poster board",
+        "display board",
+        "show card",
+        "presentation board",
+        "signage board"
+      ],
+      [
+        "corrugated cardboard",
+        "fluted board",
+        "corrugated fiberboard",
+        "wavy board",
+        "double-wall board"
+      ],
+      [
+        "foam board",
+        "foamcore",
+        "foam-core panel",
+        "polystyrene board",
+        "expanded foam board"
+      ],
+      [
+        "mat board",
+        "mount board",
+        "picture mount",
+        "window mat",
+        "framing mat"
+      ],
+      [
+        "chipboard",
+        "greyboard",
+        "millboard",
+        "binder board",
+        "book board"
+      ],
+      [
+        "backing board",
+        "stiffener board",
+        "support board",
+        "rigid board",
+        "hardboard"
+      ],
+      [
+        "framed certificate",
+        "framed diploma",
+        "framed print",
+        "framed award"
+      ],
+      [
+        "framed wall art",
+        "framed landscape photo",
+        "framed photo",
+        "framed artwork"
+      ]
+    ],
+    "small_hinged_flap": [
+      [
+        "hinged flap",
+        "access flap",
+        "inspection flap",
+        "service flap",
+        "maintenance flap"
+      ],
+      [
+        "plastic flap",
+        "enclosure flap",
+        "panel flap",
+        "cover flap",
+        "housing flap"
+      ],
+      [
+        "rubber flap",
+        "rubber seal flap",
+        "rubber door",
+        "rubber access door",
+        "rubber port cover"
+      ],
+      [
+        "spring-loaded flap",
+        "sprung flap",
+        "spring-return flap",
+        "snap-shut flap",
+        "self-closing flap"
+      ]
+    ],
+    "small_vessel": [
+      [
+        "glass jar",
+        "mason jar",
+        "jam jar",
+        "preserving jar",
+        "storage jar"
+      ],
+      [
+        "plastic cup",
+        "disposable cup",
+        "paper cup",
+        "drinking cup",
+        "tumbler"
+      ],
+      [
+        "bowl",
+        "mixing bowl",
+        "salad bowl",
+        "serving bowl",
+        "prep bowl"
+      ],
+      [
+        "ceramic mug",
+        "coffee mug",
+        "tea mug",
+        "porcelain mug",
+        "stoneware mug"
+      ],
+      [
+        "glass beaker",
+        "beaker",
+        "lab beaker",
+        "Erlenmeyer flask",
+        "measuring beaker"
+      ],
+      [
+        "ramekin",
+        "baking ramekin",
+        "ceramic ramekin",
+        "oven-safe ramekin",
+        "souffle dish"
+      ],
+      [
+        "soap dish",
+        "ceramic soap dish",
+        "porcelain soap dish",
+        "soap tray",
+        "soap holder"
+      ]
+    ],
+    "storage_container": [
+      [
+        "storage bin",
+        "plastic storage bin",
+        "storage box",
+        "storage tote",
+        "storage basket"
+      ],
+      [
+        "plastic bin",
+        "utility bin",
+        "open-top bin",
+        "sorting bin",
+        "recycling bin"
+      ],
+      [
+        "storage crate",
+        "plastic crate",
+        "milk crate",
+        "stacking crate",
+        "nesting crate"
+      ],
+      [
+        "lidded storage box",
+        "storage box with lid",
+        "plastic box with lid",
+        "clip-lid box",
+        "snap-lid container"
+      ],
+      [
+        "stackable tote",
+        "stacking tote",
+        "nesting tote",
+        "carry tote",
+        "storage tote box"
+      ],
+      [
+        "ash bucket",
+        "metal ash bucket",
+        "fireplace ash bucket",
+        "coal bucket",
+        "cinder pail"
+      ],
+      [
+        "wastebasket",
+        "waste bin",
+        "trash can",
+        "rubbish bin"
+      ]
+    ],
+    "strap_band_tie": [
+      [
+        "rubber band",
+        "elastic band",
+        "stretch band",
+        "snap band",
+        "banding loop"
+      ],
+      [
+        "plastic zip tie",
+        "cable tie",
+        "wire tie",
+        "ratchet tie",
+        "locking tie"
+      ],
+      [
+        "hook-and-loop tie",
+        "velcro strap",
+        "reusable tie",
+        "self-gripping tie",
+        "loop fastener"
+      ],
+      [
+        "hair tie",
+        "hair band",
+        "ponytail holder",
+        "scrunchie",
+        "hair bobble"
+      ],
+      [
+        "nylon strap",
+        "webbing strap",
+        "tie-down strap",
+        "lashing strap",
+        "cargo strap"
+      ],
+      [
+        "ribbon",
+        "fabric ribbon",
+        "satin ribbon",
+        "grosgrain ribbon",
+        "tying ribbon"
+      ],
+      [
+        "tape strip",
+        "adhesive strip",
+        "sticky strip",
+        "sealing strip",
+        "binding tape"
+      ]
+    ],
+    "bottle_container": [
+      [
+        "plastic water bottle",
+        "water bottle",
+        "plastic drinking bottle",
+        "sport water bottle",
+        "hiking water bottle"
+      ],
+      [
+        "reusable water bottle",
+        "reusable drinking bottle",
+        "refillable water bottle",
+        "eco water bottle",
+        "BPA-free bottle"
+      ],
+      [
+        "stainless steel water bottle",
+        "metal water bottle",
+        "vacuum flask",
+        "insulated water bottle",
+        "thermos bottle"
+      ],
+      [
+        "squeeze bottle",
+        "squirt bottle",
+        "ketchup bottle",
+        "condiment bottle",
+        "sauce bottle"
+      ],
+      [
+        "flip-top bottle",
+        "sports bottle",
+        "push-pull cap bottle",
+        "snap-cap bottle",
+        "pop-top bottle"
+      ],
+      [
+        "wide-mouth bottle",
+        "wide-neck bottle",
+        "wide-opening bottle",
+        "broad-mouth bottle",
+        "open-top bottle"
+      ],
+      [
+        "portable water jug",
+        "water jug",
+        "water carrier",
+        "gallon jug",
+        "water canteen"
+      ]
+    ],
+    "mobile_device": [
+      [
+        "smartphone",
+        "mobile phone",
+        "cell phone",
+        "handset",
+        "touchscreen phone"
+      ],
+      [
+        "tablet",
+        "iPad",
+        "slate",
+        "phablet",
+        "media pad"
+      ],
+      [
+        "action camera",
+        "helmet camera",
+        "body cam",
+        "micro camera",
+        "clip-on camera"
+      ],
+      [
+        "GPS",
+        "satnav",
+        "navigation unit",
+        "navigation device",
+        "GPS tracker"
+      ]
+    ],
+    "keyboard_device": [
+      [
+        "wireless keyboard",
+        "bluetooth keyboard",
+        "RF keyboard",
+        "remote keyboard",
+        "infrared keyboard"
+      ],
+      [
+        "mechanical keyboard",
+        "switch keyboard",
+        "clicky keyboard",
+        "tactile keyboard",
+        "key-switch keyboard"
+      ],
+      [
+        "membrane keyboard",
+        "rubber-dome keyboard",
+        "chiclet keyboard",
+        "scissor-switch keyboard",
+        "flat-key keyboard"
+      ],
+      [
+        "ergonomic keyboard",
+        "split keyboard",
+        "contoured keyboard",
+        "wave keyboard",
+        "curved keyboard"
+      ]
+    ],
+    "sensor_device": [
+      [
+        "sensor module",
+        "sensor board",
+        "detector module",
+        "sensing unit",
+        "transducer module"
+      ],
+      [
+        "temperature sensor",
+        "thermal probe",
+        "thermocouple",
+        "heat sensor",
+        "thermistor"
+      ],
+      [
+        "hygrometer",
+        "moisture sensor",
+        "moisture meter",
+        "damp detector",
+        "humidity gauge"
+      ]
+    ],
+    "foot_region": [
+      [
+        "sole of foot",
+        "bottom of foot",
+        "underside of foot",
+        "plantar surface",
+        "footpad"
+      ],
+      [
+        "heel of foot",
+        "heel",
+        "back of foot",
+        "heel area",
+        "calcaneal region"
+      ],
+      [
+        "arch of foot",
+        "instep",
+        "midfoot",
+        "medial arch",
+        "plantar arch"
+      ],
+      [
+        "ball of foot",
+        "forefoot",
+        "front of foot",
+        "front pad of foot",
+        "padded forefoot"
+      ]
+    ],
+    "leg_region": [
+      [
+        "calf muscle",
+        "calf",
+        "back of lower leg",
+        "calf area",
+        "gastrocnemius"
+      ],
+      [
+        "shin",
+        "front of lower leg",
+        "shinbone area",
+        "tibial area",
+        "shin region"
+      ],
+      [
+        "upper thigh",
+        "thigh",
+        "quadriceps area",
+        "front of thigh",
+        "quad region"
+      ],
+      [
+        "hamstrings",
+        "back of thigh",
+        "rear thigh",
+        "posterior thigh",
+        "biceps femoris"
+      ]
+    ],
+    "shoulder_region": [
+      [
+        "shoulder",
+        "deltoid",
+        "shoulder joint",
+        "deltoid muscle",
+        "shoulder cap"
+      ],
+      [
+        "upper arm",
+        "bicep area",
+        "top of arm",
+        "humeral region",
+        "brachium"
+      ],
+      [
+        "upper back",
+        "trapezius",
+        "shoulder blade area",
+        "scapular region",
+        "trap muscles"
+      ]
+    ],
+    "container_lid": [
+      [
+        "plastic lid",
+        "plastic cover",
+        "plastic cap",
+        "plastic top",
+        "plastic seal"
+      ],
+      [
+        "snap-on lid",
+        "clip-on lid",
+        "press-on lid",
+        "push-on lid",
+        "snap-fit cover"
+      ],
+      [
+        "screw-top lid",
+        "twist-off lid",
+        "threaded cap",
+        "screw cover",
+        "turn-lock lid"
+      ],
+      [
+        "silicone stretch lid",
+        "stretch lid",
+        "elastic lid",
+        "flexible cover",
+        "suction lid"
+      ],
+      [
+        "hinged lid",
+        "flip-top lid",
+        "fold-back lid",
+        "swing lid",
+        "tilt lid"
+      ]
+    ],
+    "small_cap": [
+      [
+        "plastic cap",
+        "plastic end cap",
+        "plastic plug cap",
+        "plastic tip cap",
+        "plastic closure cap"
+      ],
+      [
+        "rubber stopper",
+        "rubber bung",
+        "rubber plug",
+        "lab stopper",
+        "cork stopper"
+      ],
+      [
+        "silicone plug",
+        "silicone stopper",
+        "silicone bung",
+        "silicone seal plug",
+        "silicone closure"
+      ],
+      [
+        "rubber end cap",
+        "end cap",
+        "rubber tip cap",
+        "rubber cover cap",
+        "rubber sleeve cap"
+      ],
+      [
+        "plastic dust cap",
+        "dust cap",
+        "protective dust cap",
+        "dust cover cap",
+        "port dust cap"
+      ]
+    ],
+    "device_cover": [
+      [
+        "battery cover",
+        "battery door",
+        "battery compartment cover",
+        "battery lid",
+        "battery hatch"
+      ],
+      [
+        "back cover",
+        "rear cover",
+        "snap-fit cover",
+        "rear panel",
+        "back shell"
+      ],
+      [
+        "sliding cover",
+        "slide-off cover",
+        "slide-away cover",
+        "sliding hatch",
+        "slide panel"
+      ],
+      [
+        "access panel",
+        "service panel",
+        "removable panel",
+        "inspection panel",
+        "cover panel"
+      ],
+      [
+        "hinged cover",
+        "flip-open cover",
+        "fold-back cover",
+        "swing cover",
+        "tilt-up cover"
+      ]
+    ],
+    "fabric_textile": [
+      [
+        "hand towel",
+        "bath towel",
+        "tea towel",
+        "dish towel",
+        "kitchen towel"
+      ],
+      [
+        "cloth rag",
+        "rag",
+        "cleaning rag",
+        "wiping cloth",
+        "dust rag"
+      ],
+      [
+        "microfiber cloth",
+        "polishing cloth",
+        "lens cloth",
+        "buffing cloth",
+        "dusting cloth"
+      ],
+      [
+        "t-shirt",
+        "cotton shirt",
+        "jersey shirt",
+        "crew-neck shirt",
+        "short-sleeve shirt"
+      ],
+      [
+        "bandana",
+        "kerchief",
+        "neckerchief",
+        "head scarf",
+        "do-rag"
+      ],
+      [
+        "sock",
+        "cotton sock",
+        "ankle sock",
+        "crew sock",
+        "athletic sock"
+      ],
+      [
+        "scarf",
+        "fleece scarf",
+        "muffler",
+        "neck wrap",
+        "shawl"
+      ],
+      [
+        "heavy coat",
+        "thick coat",
+        "heavy jacket",
+        "winter coat",
+        "overcoat"
+      ],
+      [
+        "fabric sheet",
+        "piece of fabric",
+        "fabric scrap",
+        "cloth sheet",
+        "textile remnant"
+      ]
+    ],
+    "electrical_cable": [
+      [
+        "USB cable",
+        "charging cable",
+        "USB lead",
+        "phone cable",
+        "data cable"
+      ],
+      [
+        "USB-C cable",
+        "type-C cable",
+        "USB-C lead",
+        "USB-C cord",
+        "thunderbolt cable"
+      ],
+      [
+        "power cord",
+        "mains cable",
+        "power lead",
+        "AC cord",
+        "kettle lead"
+      ],
+      [
+        "extension cord",
+        "extension lead",
+        "power strip cable",
+        "trailing socket lead",
+        "extension cable"
+      ],
+      [
+        "HDMI cable",
+        "HDMI cord",
+        "display cable",
+        "video cable",
+        "HDMI lead"
+      ],
+      [
+        "ethernet cable",
+        "network cable",
+        "LAN cable",
+        "patch cable",
+        "RJ45 cable"
+      ]
+    ],
+    "thin_wire_cable": [
+      [
+        "hookup wire",
+        "jumper wire",
+        "connecting wire",
+        "lead wire",
+        "bell wire"
+      ],
+      [
+        "thin cable",
+        "thin wire",
+        "slender cable",
+        "fine wire",
+        "light-gauge wire"
+      ],
+      [
+        "earbud cable",
+        "earphone cable",
+        "headphone wire",
+        "earbud wire",
+        "headset cord"
+      ],
+      [
+        "speaker wire",
+        "audio wire",
+        "speaker cable",
+        "amplifier wire",
+        "loudspeaker lead"
+      ],
+      [
+        "coaxial cable",
+        "coax cable",
+        "coax lead",
+        "RF cable",
+        "antenna coax"
+      ]
+    ],
+    "non_electrical_cord": [
+      [
+        "shoelace",
+        "bootlace",
+        "sneaker lace",
+        "shoe string",
+        "lace cord"
+      ],
+      [
+        "paracord",
+        "parachute cord",
+        "550 cord",
+        "survival cord",
+        "utility cord"
+      ],
+      [
+        "lanyard",
+        "neck lanyard",
+        "cord lanyard",
+        "neck strap",
+        "badge cord"
+      ],
+      [
+        "twine",
+        "garden twine",
+        "jute twine",
+        "baler twine",
+        "packaging twine"
+      ],
+      [
+        "nylon cord",
+        "nylon rope",
+        "nylon string",
+        "nylon line",
+        "synthetic cord"
+      ],
+      [
+        "cotton string",
+        "string",
+        "cotton twine",
+        "kitchen string",
+        "butcher twine"
+      ]
+    ],
+    "granular_material": [
+      [
+        "rice grains",
+        "dry rice",
+        "uncooked rice",
+        "loose rice grains",
+        "raw rice"
+      ],
+      [
+        "breadcrumbs",
+        "dried breadcrumbs",
+        "crumb topping",
+        "panko crumbs",
+        "toasted crumbs"
+      ],
+      [
+        "peppercorns",
+        "whole peppercorns",
+        "black peppercorns",
+        "dried peppercorns",
+        "cracked peppercorns"
+      ],
+      [
+        "dried lentils",
+        "dry lentils",
+        "uncooked lentils",
+        "loose lentils",
+        "raw lentils"
+      ],
+      [
+        "coarse salt crystals",
+        "rock salt",
+        "coarse salt",
+        "sea salt crystals",
+        "kosher salt"
+      ],
+      [
+        "dried chickpeas",
+        "dry chickpeas",
+        "uncooked chickpeas",
+        "raw chickpeas",
+        "garbanzo beans"
+      ],
+      [
+        "gravel",
+        "pea gravel",
+        "pebbles",
+        "crushed stone",
+        "aggregate stones"
+      ],
+      [
+        "foam beads",
+        "polystyrene beads",
+        "foam pellets",
+        "styrofoam beads",
+        "packing beads"
+      ],
+      [
+        "loose screws and washers",
+        "loose fasteners",
+        "nuts and bolts",
+        "assorted hardware",
+        "metal fixings"
+      ]
+    ],
+    "soft_moldable_material": [
+      [
+        "soft clay",
+        "modeling clay",
+        "air-dry clay",
+        "craft clay",
+        "sculpting clay"
+      ],
+      [
+        "soft dough",
+        "dough",
+        "bread dough",
+        "unbaked dough",
+        "raw dough"
+      ],
+      [
+        "epoxy putty",
+        "two-part putty",
+        "repair putty",
+        "moldable epoxy",
+        "epoxy compound"
+      ],
+      [
+        "plumber's putty",
+        "plumbing putty",
+        "pipe putty",
+        "sealing putty",
+        "joint putty"
+      ],
+      [
+        "sealing wax",
+        "wax",
+        "craft sealing wax",
+        "stamp wax",
+        "letter wax"
+      ],
+      [
+        "sugarpaste fondant",
+        "fondant",
+        "sugar paste",
+        "rolled fondant",
+        "icing paste"
+      ],
+      [
+        "sculpting wax",
+        "modeling wax",
+        "wax block",
+        "carving wax",
+        "jewelry wax"
+      ]
+    ],
+    "flat_surface": [
+      [
+        "tabletop",
+        "table surface",
+        "dining table top",
+        "desk surface",
+        "table board"
+      ],
+      [
+        "countertop",
+        "kitchen counter",
+        "worktop",
+        "counter surface",
+        "benchtop"
+      ],
+      [
+        "cutting board",
+        "chopping board",
+        "carving board",
+        "chopping block",
+        "kitchen board"
+      ],
+      [
+        "shelf surface",
+        "shelf top",
+        "shelving board",
+        "ledge surface",
+        "shelf board"
+      ],
+      [
+        "workbench",
+        "work table",
+        "bench surface",
+        "work surface",
+        "carpentry bench"
+      ],
+      [
+        "tiled floor",
+        "tile floor",
+        "ceramic floor",
+        "tiled flooring",
+        "tile-covered floor"
+      ],
+      [
+        "laminate desktop",
+        "desk surface",
+        "office desktop",
+        "writing desk surface",
+        "work desk top"
+      ],
+      [
+        "desk",
+        "computer lab desk",
+        "office desk",
+        "writing desk",
+        "lab desk"
+      ]
+    ],
+    "cart_or_wheeled_object": [
+      [
+        "rolling cart",
+        "wheeled cart",
+        "trolley",
+        "push cart",
+        "service cart"
+      ],
+      [
+        "utility cart",
+        "service trolley",
+        "all-purpose cart",
+        "work cart",
+        "tool trolley"
+      ],
+      [
+        "book cart",
+        "library cart",
+        "book trolley",
+        "library trolley",
+        "shelving cart"
+      ],
+      [
+        "hand truck",
+        "dolly",
+        "sack truck",
+        "sack barrow",
+        "two-wheel truck"
+      ],
+      [
+        "platform dolly",
+        "moving dolly",
+        "flat dolly",
+        "furniture dolly",
+        "wheeled platform"
+      ]
+    ],
+    "wet_debris_smear": [
+      [
+        "mud smear",
+        "mud smudge",
+        "mud streak",
+        "mud stain",
+        "mud splatter"
+      ],
+      [
+        "toothpaste smear",
+        "toothpaste smudge",
+        "toothpaste blob",
+        "toothpaste streak",
+        "toothpaste residue"
+      ],
+      [
+        "oily residue smear",
+        "oil smear",
+        "greasy smear",
+        "oily smudge",
+        "grease stain"
+      ],
+      [
+        "wet sand smear",
+        "damp sand residue",
+        "sand streak",
+        "sandy smear",
+        "wet sand patch"
+      ],
+      [
+        "slick wet patch",
+        "wet slippery patch",
+        "slippery film",
+        "greasy patch",
+        "slick spot"
+      ],
+      [
+        "water puddle",
+        "puddle",
+        "pool of water",
+        "water pool",
+        "standing water"
+      ]
+    ],
+    "rolled_flexible_bundle": [
+      [
+        "rolled poster",
+        "poster tube",
+        "rolled print",
+        "rolled artwork",
+        "rolled chart"
+      ],
+      [
+        "rolled sleeping bag",
+        "bedroll",
+        "stuffed sleeping bag",
+        "packed sleeping bag",
+        "camping bedroll"
+      ],
+      [
+        "rolled yoga mat",
+        "exercise mat roll",
+        "rolled exercise mat",
+        "fitness mat bundle",
+        "rolled gym mat"
+      ],
+      [
+        "coiled garden hose",
+        "hose coil",
+        "looped hose",
+        "wound hose",
+        "spooled hose"
+      ],
+      [
+        "wrapping paper roll",
+        "gift wrap roll",
+        "spool of wrapping paper",
+        "paper gift roll",
+        "wrapping paper spool"
+      ]
+    ],
+    "door_large": [
+      [
+        "bathroom door",
+        "lightweight bathroom door",
+        "interior bathroom door"
+      ],
+      [
+        "bedroom door",
+        "interior bedroom door",
+        "room door"
+      ],
+      [
+        "front door",
+        "main door",
+        "entry door",
+        "exterior front door"
+      ],
+      [
+        "cabinet door",
+        "cupboard door",
+        "cabinet panel door"
+      ],
+      [
+        "closet door",
+        "wardrobe door",
+        "supply closet door"
+      ],
+      [
+        "sliding pantry door",
+        "sliding door",
+        "pantry sliding door"
+      ],
+      [
+        "refrigerator door",
+        "fridge door",
+        "appliance door",
+        "oven door"
+      ]
+    ],
+    "sink_or_plumbing_fixture": [
+      [
+        "sink",
+        "kitchen sink",
+        "bathroom sink",
+        "hand basin",
+        "wash basin"
+      ],
+      [
+        "outdoor spigot",
+        "outdoor tap",
+        "garden spigot",
+        "garden tap",
+        "hose bib"
+      ],
+      [
+        "utility faucet",
+        "laundry faucet",
+        "utility tap",
+        "laundry tap",
+        "washroom faucet"
+      ],
+      [
+        "bathroom basin faucet",
+        "basin tap",
+        "bathroom tap",
+        "vanity faucet",
+        "lavatory faucet"
+      ],
+      [
+        "garden-hose quick-connect fitting",
+        "hose fitting",
+        "quick-connect hose fitting",
+        "hose coupling",
+        "hose connector"
+      ]
+    ],
+    "hole_or_drain_opening": [
+      [
+        "drainage hole",
+        "weep hole",
+        "outlet hole",
+        "bleed hole",
+        "seepage hole"
+      ],
+      [
+        "planter drainage hole",
+        "pot drainage hole",
+        "plant pot drain",
+        "flowerpot drain hole",
+        "planter weep hole"
+      ],
+      [
+        "cable grommet",
+        "grommet hole",
+        "wire grommet",
+        "cable port",
+        "desk cable hole"
+      ],
+      [
+        "cable pass-through",
+        "wall wire hole",
+        "wall cable port",
+        "cable knockout",
+        "wire bushing hole"
+      ],
+      [
+        "sink overflow slot",
+        "overflow opening",
+        "overflow outlet",
+        "overflow port",
+        "overflow vent"
+      ],
+      [
+        "floor drain",
+        "floor gully",
+        "channel drain",
+        "trench drain",
+        "floor sump"
+      ]
+    ],
+    "plant_stem": [
+      [
+        "tomato stem",
+        "tomato stalk",
+        "tomato shoot",
+        "tomato vine",
+        "tomato plant stalk"
+      ],
+      [
+        "basil stem",
+        "basil stalk",
+        "basil shoot",
+        "basil sprig",
+        "basil cutting"
+      ],
+      [
+        "seedling stem",
+        "sprout stem",
+        "seedling shoot",
+        "seedling stalk",
+        "sprout stalk"
+      ],
+      [
+        "pepper stem",
+        "pepper stalk",
+        "pepper shoot",
+        "pepper plant stalk",
+        "pepper sprig"
+      ],
+      [
+        "vine stem",
+        "vine shoot",
+        "vine cutting",
+        "vine runner",
+        "climbing stem"
+      ],
+      [
+        "succulent stem",
+        "succulent shoot",
+        "succulent cutting",
+        "succulent stalk",
+        "succulent offset"
+      ]
+    ],
+    "toolbox_or_case": [
+      [
+        "toolbox",
+        "tool chest",
+        "metal toolbox",
+        "portable toolbox",
+        "tool caddy"
+      ],
+      [
+        "tool case",
+        "tool box case",
+        "tool carrier",
+        "tool storage case",
+        "tool kit case"
+      ],
+      [
+        "eyeglasses case",
+        "glasses case",
+        "spectacles case",
+        "optical case",
+        "sunglasses case"
+      ],
+      [
+        "tool pouch",
+        "tool roll",
+        "tool wrap",
+        "tool bag",
+        "tool belt pouch"
+      ],
+      [
+        "hard-shell carry case",
+        "protective hard case",
+        "rigid carry case",
+        "shockproof case",
+        "armored case"
+      ],
+      [
+        "instrument case",
+        "equipment case",
+        "gear case",
+        "apparatus case",
+        "device case"
+      ]
+    ],
+    "printer_or_office_device": [
+      [
+        "inkjet printer",
+        "desktop printer",
+        "office printer",
+        "home printer",
+        "all-in-one printer"
+      ],
+      [
+        "laser printer",
+        "laserjet printer",
+        "toner printer",
+        "laser jet",
+        "monochrome laser printer"
+      ],
+      [
+        "label printer",
+        "label maker",
+        "labeling machine",
+        "barcode printer",
+        "sticker printer"
+      ],
+      [
+        "receipt printer",
+        "thermal printer",
+        "till printer",
+        "POS printer",
+        "ticket printer"
+      ]
+    ],
+    "book_or_box_stack": [
+      [
+        "box of books",
+        "carton of books",
+        "crate of hardbacks",
+        "case of paperbacks",
+        "bin of books"
+      ],
+      [
+        "box of canned goods",
+        "case of tinned food",
+        "carton of canned vegetables",
+        "flat of canned soup",
+        "crate of preserves"
+      ],
+      [
+        "box of office supplies",
+        "carton of stationery",
+        "bin of office supplies",
+        "tote of supplies",
+        "case of stationery"
+      ],
+      [
+        "stack of textbooks",
+        "pile of textbooks",
+        "textbook stack",
+        "heap of textbooks",
+        "bundle of textbooks"
+      ],
+      [
+        "box of spare parts",
+        "bin of spare parts",
+        "tray of components",
+        "tub of spare parts",
+        "case of replacement parts"
+      ],
+      [
+        "box of supplies",
+        "crate of provisions",
+        "bin of materials",
+        "tote of supplies",
+        "carton of goods"
+      ]
+    ],
+    "human_person": [
+      [
+        "adult",
+        "grown-up",
+        "individual",
+        "grown adult",
+        "mature person"
+      ],
+      [
+        "assistant",
+        "helper",
+        "aide",
+        "attendant",
+        "hand"
+      ],
+      [
+        "bystander",
+        "onlooker",
+        "passerby",
+        "spectator",
+        "observer"
+      ],
+      [
+        "seated person",
+        "sitting person",
+        "seated individual",
+        "person in a chair",
+        "seated figure"
+      ]
+    ],
+    "lab_liquid": [
+      [
+        "buffer solution",
+        "lab buffer",
+        "chemical buffer",
+        "pH buffer",
+        "buffering agent"
+      ],
+      [
+        "saline solution",
+        "salt solution",
+        "normal saline",
+        "physiological saline",
+        "isotonic saline"
+      ],
+      [
+        "phosphate buffer",
+        "PBS solution",
+        "phosphate-buffered saline",
+        "PBS buffer",
+        "phosphate salt buffer"
+      ],
+      [
+        "enzyme solution",
+        "diluted enzyme",
+        "enzyme reagent",
+        "enzyme mixture",
+        "enzyme dilution"
+      ],
+      [
+        "reagent solution",
+        "laboratory reagent",
+        "lab reagent",
+        "chemical reagent",
+        "analytical reagent"
+      ]
+    ],
+    "food_liquid": [
+      [
+        "vinaigrette",
+        "oil and vinegar",
+        "vinaigrette dressing",
+        "French dressing",
+        "Italian dressing"
+      ],
+      [
+        "marinade",
+        "marinating sauce",
+        "steeping liquid",
+        "flavor marinade",
+        "soaking marinade"
+      ],
+      [
+        "salad dressing",
+        "dressing",
+        "salad sauce",
+        "ranch dressing",
+        "creamy dressing"
+      ],
+      [
+        "soup broth",
+        "clear broth",
+        "stock",
+        "bouillon",
+        "consomme"
+      ],
+      [
+        "gravy",
+        "meat gravy",
+        "pan gravy",
+        "brown gravy",
+        "sauce gravy"
+      ]
+    ],
+    "hot_food_or_drink": [
+      [
+        "hot tea",
+        "hot coffee",
+        "hot cocoa",
+        "mulled cider",
+        "hot toddy"
+      ],
+      [
+        "hot soup",
+        "hot broth",
+        "hot stew",
+        "hot chowder",
+        "hot bisque"
+      ],
+      [
+        "hot skillet",
+        "hot frying pan",
+        "hot saute pan",
+        "hot griddle",
+        "hot pan"
+      ],
+      [
+        "hot baking dish",
+        "hot casserole dish",
+        "hot oven dish",
+        "hot roasting dish",
+        "hot bakeware"
+      ],
+      [
+        "cast-iron skillet",
+        "cast-iron pan",
+        "iron skillet",
+        "cast-iron frypan",
+        "black iron skillet"
+      ]
+    ],
+    "hinge_leaf": [
+      [
+        "butt hinge",
+        "door hinge",
+        "mortise hinge",
+        "leaf hinge",
+        "plate hinge"
+      ],
+      [
+        "piano hinge",
+        "continuous hinge",
+        "long-strip hinge",
+        "full-length hinge",
+        "running hinge"
+      ],
+      [
+        "butterfly hinge",
+        "parliament hinge",
+        "decorative hinge",
+        "ornamental hinge",
+        "dummy hinge"
+      ],
+      [
+        "barrel hinge",
+        "cylinder hinge",
+        "concealed hinge",
+        "tube hinge",
+        "soss hinge"
+      ],
+      [
+        "strap hinge",
+        "T-hinge",
+        "gate hinge",
+        "barn-door hinge",
+        "shed hinge"
+      ]
+    ],
+    "paper_clip_like": [
+      [
+        "paper clip",
+        "gem clip",
+        "wire clip",
+        "jumbo paper clip",
+        "non-skid paper clip"
+      ],
+      [
+        "binder clip",
+        "bulldog clip",
+        "fold-back clip",
+        "spring binder clip",
+        "letter clip"
+      ],
+      [
+        "bull clip",
+        "foldback bull clip",
+        "banker's clip",
+        "document clip",
+        "lever-arch clip"
+      ],
+      [
+        "clothes peg",
+        "clothespin",
+        "laundry clip",
+        "pinch clip",
+        "spring peg"
+      ],
+      [
+        "spring clip",
+        "squeeze clip",
+        "grip clip",
+        "pinch-grip clip",
+        "tension clip"
+      ]
+    ],
+    "hook_like": [
+      [
+        "metal hook",
+        "steel hook",
+        "iron hook",
+        "wire hook",
+        "metal peg hook"
+      ],
+      [
+        "adhesive hook",
+        "stick-on hook",
+        "peel-and-stick hook",
+        "self-stick hook",
+        "glue-on hook"
+      ],
+      [
+        "S-hook",
+        "double-ended hook",
+        "C-hook",
+        "J-hook",
+        "question-mark hook"
+      ],
+      [
+        "cup hook",
+        "screw hook",
+        "mug hook",
+        "wall hook",
+        "ceiling hook"
+      ],
+      [
+        "carabiner",
+        "snap hook",
+        "spring hook",
+        "clip carabiner",
+        "snap link"
+      ],
+      [
+        "over-door hook",
+        "coat hook",
+        "robe hook",
+        "garment hook",
+        "hanging hook"
+      ]
+    ],
+    "zipper_loop": [
+      [
+        "zipper pull",
+        "zipper tab",
+        "slider pull",
+        "pull tab",
+        "zipper grip"
+      ],
+      [
+        "zipper slider",
+        "zipper carriage",
+        "slider body",
+        "zip runner",
+        "zipper box"
+      ],
+      [
+        "cord zipper pull",
+        "string zip pull",
+        "paracord zip pull",
+        "lanyard zip pull",
+        "rope zipper pull"
+      ],
+      [
+        "ring zipper pull",
+        "circular zipper pull",
+        "loop zipper pull",
+        "O-ring zip pull",
+        "hoop zip pull"
+      ],
+      [
+        "replacement zipper pull",
+        "spare zipper pull",
+        "repair zip pull",
+        "fix-a-zipper pull",
+        "aftermarket zip pull"
+      ]
+    ],
+    "electrical_clip": [
+      [
+        "alligator clip",
+        "crocodile clip",
+        "alligator clamp",
+        "croc clip",
+        "gator clip"
+      ],
+      [
+        "IC test clip",
+        "chip clip",
+        "SOIC clip",
+        "grabber clip",
+        "micro hook clip"
+      ],
+      [
+        "insulated alligator clip",
+        "insulated croc clip",
+        "sheathed alligator clip",
+        "coated crocodile clip",
+        "shrouded gator clip"
+      ],
+      [
+        "battery clip",
+        "battery terminal clip",
+        "spring battery clip",
+        "battery snap connector",
+        "cell holder clip"
+      ],
+      [
+        "test lead clip",
+        "probe clip",
+        "test probe hook",
+        "measurement clip lead",
+        "meter clip lead"
+      ]
+    ],
+    "small_pot_or_planter": [
+      [
+        "terracotta pot",
+        "clay flower pot",
+        "terracotta planter",
+        "earthenware pot",
+        "clay garden pot"
+      ],
+      [
+        "plastic plant pot",
+        "plastic flower pot",
+        "plastic nursery pot",
+        "poly planter",
+        "resin plant pot"
+      ],
+      [
+        "ceramic planter",
+        "glazed planter",
+        "ceramic flower pot",
+        "porcelain plant pot",
+        "stoneware planter"
+      ],
+      [
+        "nursery pot",
+        "grow pot",
+        "seedling pot",
+        "propagation pot",
+        "starter pot"
+      ],
+      [
+        "square planter",
+        "cube planter",
+        "boxed planter",
+        "rectangular planter",
+        "trough planter"
+      ],
+      [
+        "hanging planter",
+        "hanging basket",
+        "suspended planter",
+        "wall planter",
+        "pot with hanger"
+      ]
+    ],
+    "battery_cell": [
+      [
+        "AA battery",
+        "double-A battery",
+        "AA cell",
+        "LR6 battery",
+        "penlight battery"
+      ],
+      [
+        "AAA battery",
+        "triple-A battery",
+        "AAA cell",
+        "LR03 battery",
+        "micro battery"
+      ],
+      [
+        "9-volt battery",
+        "9V battery",
+        "nine-volt battery",
+        "PP3 battery",
+        "transistor battery"
+      ],
+      [
+        "CR2032 battery",
+        "coin cell battery",
+        "button cell",
+        "watch battery",
+        "lithium coin cell"
+      ],
+      [
+        "D-cell battery",
+        "D battery",
+        "mono cell",
+        "LR20 battery",
+        "torch battery"
+      ],
+      [
+        "hearing-aid battery",
+        "zinc-air battery",
+        "hearing aid cell",
+        "PR44 battery",
+        "audiology battery"
+      ]
+    ],
+    "battery_lead": [
+      [
+        "battery lead",
+        "battery pigtail",
+        "battery flying lead",
+        "battery tail wire",
+        "battery wire lead"
+      ],
+      [
+        "JST connector lead",
+        "JST plug lead",
+        "JST pigtail",
+        "JST cable",
+        "JST harness lead"
+      ],
+      [
+        "battery connector",
+        "battery terminal connector",
+        "battery plug connector",
+        "battery socket connector",
+        "battery coupling"
+      ],
+      [
+        "battery input lead",
+        "power input lead",
+        "supply input lead",
+        "DC input lead",
+        "battery feed lead"
+      ]
+    ],
+    "adapter_connector": [
+      [
+        "USB-C adapter",
+        "type-C adapter",
+        "USB-C converter",
+        "USB-C dongle",
+        "USB-C connector"
+      ],
+      [
+        "micro-USB adapter",
+        "micro-USB converter",
+        "micro-USB dongle",
+        "micro-USB connector",
+        "micro-B adapter"
+      ],
+      [
+        "audio jack adapter",
+        "headphone jack adapter",
+        "3.5mm adapter",
+        "aux adapter",
+        "headphone dongle"
+      ],
+      [
+        "XLR plug",
+        "XLR connector",
+        "male XLR",
+        "XLR jack",
+        "cannon connector"
+      ],
+      [
+        "mini DisplayPort adapter",
+        "mini DP adapter",
+        "mDP adapter",
+        "thunderbolt DP adapter",
+        "mini display adapter"
+      ]
+    ],
+    "fan_or_air_device": [
+      [
+        "desk fan",
+        "table fan",
+        "pedestal fan",
+        "oscillating fan",
+        "standing fan"
+      ],
+      [
+        "box fan",
+        "window fan",
+        "floor fan",
+        "square fan",
+        "drum fan"
+      ],
+      [
+        "tower fan",
+        "column fan",
+        "upright fan",
+        "pillar fan",
+        "bladeless fan"
+      ],
+      [
+        "clip-on fan",
+        "clamp fan",
+        "mountable fan",
+        "gooseneck fan",
+        "stroller fan"
+      ],
+      [
+        "USB fan",
+        "USB-powered fan",
+        "mini fan",
+        "handheld fan",
+        "rechargeable fan"
+      ]
+    ],
+    "utensil_or_kitchen_tool": [
+      [
+        "wooden spoon",
+        "cooking spoon",
+        "stirring spoon",
+        "mixing spoon",
+        "wooden stirrer"
+      ],
+      [
+        "rubber spatula",
+        "silicone spatula",
+        "flexible spatula",
+        "baking spatula",
+        "scraper spatula"
+      ],
+      [
+        "slotted spatula",
+        "slotted turner",
+        "fish spatula",
+        "perforated spatula",
+        "flipper turner"
+      ],
+      [
+        "ladle",
+        "soup ladle",
+        "metal ladle",
+        "serving ladle",
+        "stockpot ladle"
+      ],
+      [
+        "serving spoon",
+        "tablespoon",
+        "buffet spoon",
+        "dishing spoon",
+        "portion spoon"
+      ],
+      [
+        "kitchen tongs",
+        "tongs",
+        "cooking tongs",
+        "serving tongs",
+        "grill tongs"
+      ]
+    ],
+    "pillow_or_soft_pad": [
+      [
+        "pillow",
+        "bed pillow",
+        "cushion",
+        "head pillow",
+        "bolster"
+      ],
+      [
+        "seat cushion",
+        "chair cushion",
+        "chair pad",
+        "sitting pad",
+        "bench cushion"
+      ],
+      [
+        "neck pillow",
+        "travel pillow",
+        "U-shaped pillow",
+        "cervical pillow",
+        "neck rest"
+      ],
+      [
+        "throw pillow",
+        "decorative pillow",
+        "accent pillow",
+        "scatter cushion",
+        "couch pillow"
+      ],
+      [
+        "wrist rest",
+        "wrist pad",
+        "palm rest",
+        "typing pad",
+        "wrist cushion"
+      ],
+      [
+        "folded blanket",
+        "blanket",
+        "throw blanket",
+        "fleece throw",
+        "lap blanket"
+      ]
+    ],
+    "marker_or_gauge_object": [
+      [
+        "dry-erase marker",
+        "whiteboard marker",
+        "expo marker",
+        "wipe-off marker",
+        "erasable marker"
+      ],
+      [
+        "permanent marker",
+        "sharpie",
+        "indelible marker",
+        "marker pen",
+        "waterproof marker"
+      ],
+      [
+        "fine-tip marker",
+        "fine-point marker",
+        "fine felt-tip pen",
+        "fine-liner",
+        "needle-tip marker"
+      ],
+      [
+        "pencil",
+        "lead pencil",
+        "graphite pencil",
+        "wooden pencil",
+        "writing pencil"
+      ],
+      [
+        "ruler",
+        "plastic ruler",
+        "flat ruler",
+        "measuring ruler",
+        "12-inch ruler"
+      ],
+      [
+        "depth gauge",
+        "dial gauge",
+        "feeler gauge",
+        "vernier gauge",
+        "measuring gauge"
+      ]
+    ],
+    "stone_or_paver": [
+      [
+        "paver",
+        "concrete paver",
+        "garden paver",
+        "patio paver",
+        "paving block"
+      ],
+      [
+        "flagstone",
+        "paving flagstone",
+        "stone paving slab",
+        "flag paver",
+        "slate flag"
+      ],
+      [
+        "river stone",
+        "river rock",
+        "smooth pebble",
+        "creek stone",
+        "water-worn stone"
+      ],
+      [
+        "stone slab",
+        "polished stone",
+        "stone tile",
+        "rock slab",
+        "cut stone block"
+      ],
+      [
+        "paperweight",
+        "metal paperweight",
+        "desk weight",
+        "holding weight",
+        "stone weight"
+      ],
+      [
+        "concrete block",
+        "concrete brick",
+        "cinder block",
+        "breeze block",
+        "masonry block"
+      ]
+    ],
+    "body_skin": [
+      [
+        "skin",
+        "bare skin",
+        "exposed skin",
+        "epidermis",
+        "uncovered skin"
+      ],
+      [
+        "forearm skin",
+        "inner forearm",
+        "skin of the forearm",
+        "lower-arm skin",
+        "underarm skin"
+      ],
+      [
+        "back of hand skin",
+        "hand dorsum",
+        "top of hand",
+        "dorsal hand skin",
+        "back-of-hand surface"
+      ],
+      [
+        "inner wrist skin",
+        "wrist skin",
+        "wrist area",
+        "underside of wrist",
+        "ventral wrist skin"
+      ],
+      [
+        "neck skin",
+        "skin of the neck",
+        "throat skin",
+        "nape skin",
+        "cervical skin"
+      ]
+    ],
+    "writing_implement": [
+      [
+        "pencil",
+        "lead pencil",
+        "graphite pencil",
+        "wooden pencil",
+        "HB pencil"
+      ],
+      [
+        "pen",
+        "ballpoint pen",
+        "biro",
+        "ink pen",
+        "rollerball pen"
+      ],
+      [
+        "marker pen",
+        "felt-tip pen",
+        "felt-tip marker",
+        "felt pen",
+        "coloring marker"
+      ],
+      [
+        "dry-erase marker",
+        "whiteboard marker",
+        "expo marker",
+        "wipe-off marker",
+        "erasable marker"
+      ],
+      [
+        "permanent marker",
+        "sharpie",
+        "indelible marker",
+        "permanent felt-tip",
+        "waterproof marker"
+      ],
+      [
+        "fine-tip marker",
+        "fine-point marker",
+        "fine felt-tip",
+        "fine-liner",
+        "needle-tip marker"
+      ],
+      [
+        "china marker",
+        "grease pencil",
+        "wax pencil",
+        "chinagraph pencil",
+        "marking pencil"
+      ]
+    ],
+    "paint_brush": [
+      [
+        "paintbrush",
+        "artist brush",
+        "bristle brush",
+        "sable brush",
+        "watercolor brush"
+      ],
+      [
+        "craft brush",
+        "hobby brush",
+        "detail brush",
+        "model brush",
+        "stencil brush"
+      ],
+      [
+        "flat brush",
+        "shader brush",
+        "wash brush",
+        "chisel brush",
+        "angular brush"
+      ],
+      [
+        "round brush",
+        "round-tip brush",
+        "pointed brush",
+        "liner brush",
+        "detail round brush"
+      ],
+      [
+        "foam brush",
+        "sponge brush",
+        "foam applicator",
+        "sponge applicator",
+        "foam dauber"
+      ]
+    ],
+    "ruler_straightedge": [
+      [
+        "ruler",
+        "measuring stick",
+        "yardstick",
+        "meter stick",
+        "rule stick"
+      ],
+      [
+        "metal straightedge",
+        "steel straightedge",
+        "drawing edge",
+        "machinist straightedge",
+        "precision straightedge"
+      ],
+      [
+        "garden row marker",
+        "planting row marker",
+        "seed row marker",
+        "furrow marker",
+        "drill marker"
+      ],
+      [
+        "depth gauge",
+        "dial gauge",
+        "feeler gauge",
+        "vernier gauge",
+        "caliper gauge"
+      ]
+    ],
+    "eyewear": [
+      [
+        "eyeglasses",
+        "spectacles",
+        "specs",
+        "prescription glasses",
+        "bifocals"
+      ],
+      [
+        "reading glasses",
+        "reading spectacles",
+        "magnifying glasses",
+        "presbyopia glasses",
+        "close-up glasses"
+      ],
+      [
+        "sunglasses",
+        "shades",
+        "tinted glasses",
+        "dark glasses",
+        "UV glasses"
+      ],
+      [
+        "safety glasses",
+        "safety goggles",
+        "protective glasses",
+        "eye protection",
+        "impact glasses"
+      ]
+    ],
+    "screwdriver_driver": [
+      [
+        "flathead screwdriver",
+        "flat-blade screwdriver",
+        "flat-tip screwdriver",
+        "slotted screwdriver",
+        "standard screwdriver"
+      ],
+      [
+        "phillips screwdriver",
+        "cross-head screwdriver",
+        "cross-point screwdriver",
+        "star-head screwdriver",
+        "crosshead driver"
+      ],
+      [
+        "precision screwdriver",
+        "jeweler's screwdriver",
+        "watchmaker screwdriver",
+        "micro screwdriver",
+        "electronics screwdriver"
+      ]
+    ],
+    "kitchen_utensil": [
+      [
+        "wooden spoon",
+        "cooking spoon",
+        "stirring spoon",
+        "wooden stirrer",
+        "mixing spoon"
+      ],
+      [
+        "rubber spatula",
+        "silicone spatula",
+        "flexible spatula",
+        "baking spatula",
+        "scraper spatula"
+      ],
+      [
+        "stainless-steel ladle",
+        "soup ladle",
+        "ladle",
+        "metal ladle",
+        "serving ladle"
+      ],
+      [
+        "serving spoon",
+        "buffet spoon",
+        "dishing spoon",
+        "portion spoon",
+        "table serving spoon"
+      ],
+      [
+        "kitchen tongs",
+        "tongs",
+        "cooking tongs",
+        "metal tongs",
+        "serving tongs"
+      ]
+    ],
+    "gym_weight": [
+      [
+        "dumbbell",
+        "hand weight",
+        "free weight",
+        "hand dumbbell",
+        "iron dumbbell"
+      ],
+      [
+        "dumbbell handle",
+        "dumbbell bar",
+        "dumbbell grip",
+        "dumbbell shaft",
+        "dumbbell spindle"
+      ],
+      [
+        "barbell",
+        "weightlifting bar",
+        "Olympic barbell",
+        "lifting bar",
+        "weight bar"
+      ],
+      [
+        "adjustable dumbbell",
+        "adjustable weight",
+        "loadable dumbbell",
+        "selectable dumbbell",
+        "variable dumbbell"
+      ]
+    ],
+    "wrench_hand_tool": [
+      [
+        "wrench",
+        "spanner",
+        "hand wrench",
+        "nut spanner",
+        "bolt wrench"
+      ],
+      [
+        "adjustable wrench",
+        "adjustable spanner",
+        "crescent wrench",
+        "shifting spanner",
+        "monkey wrench"
+      ],
+      [
+        "combination wrench",
+        "combination spanner",
+        "open-end wrench",
+        "box-end wrench",
+        "ring spanner"
+      ],
+      [
+        "socket wrench",
+        "ratchet wrench",
+        "socket spanner",
+        "ratchet spanner",
+        "socket driver"
+      ],
+      [
+        "metal tweezers",
+        "tweezers",
+        "stainless steel tweezers",
+        "precision tweezers",
+        "fine-point tweezers"
+      ]
+    ],
+    "printer_device": [
+      [
+        "inkjet printer",
+        "desktop printer",
+        "office printer",
+        "home printer",
+        "all-in-one printer"
+      ],
+      [
+        "laser printer",
+        "laserjet printer",
+        "toner printer",
+        "laser jet",
+        "monochrome laser printer"
+      ],
+      [
+        "label printer",
+        "label maker",
+        "labeling machine",
+        "barcode printer",
+        "sticker printer"
+      ],
+      [
+        "receipt printer",
+        "thermal printer",
+        "till printer",
+        "POS printer",
+        "ticket printer"
+      ]
+    ],
+    "audio_device": [
+      [
+        "audio interface",
+        "USB audio interface",
+        "sound interface",
+        "recording interface",
+        "DAC interface"
+      ],
+      [
+        "audio preamp",
+        "preamp board",
+        "microphone preamp",
+        "preamplifier",
+        "mic pre"
+      ],
+      [
+        "guitar effects unit",
+        "effects pedal",
+        "stompbox",
+        "effects processor",
+        "guitar pedal"
+      ],
+      [
+        "audio mixer",
+        "mixing console",
+        "mixing desk",
+        "sound mixer",
+        "mixing board"
+      ]
+    ],
+    "tv_remote": [
+      [
+        "TV remote",
+        "remote control",
+        "clicker",
+        "channel changer",
+        "zapper"
+      ],
+      [
+        "universal remote",
+        "all-in-one remote",
+        "multi-device remote",
+        "programmable remote",
+        "combo remote"
+      ],
+      [
+        "streaming remote",
+        "smart TV remote",
+        "media remote",
+        "voice remote",
+        "app remote"
+      ]
+    ],
+    "broom_sweeper": [
+      [
+        "broom",
+        "push broom",
+        "corn broom",
+        "angle broom",
+        "sweeping broom"
+      ],
+      [
+        "plastic broom",
+        "nylon-bristle broom",
+        "indoor broom"
+      ],
+      [
+        "yard broom",
+        "stiff-bristle broom",
+        "outdoor broom"
+      ]
+    ],
+    "seat_chair": [
+      [
+        "office chair",
+        "desk chair",
+        "task chair",
+        "rolling office chair",
+        "swivel office chair"
+      ],
+      [
+        "dining chair",
+        "kitchen chair",
+        "wooden side chair",
+        "side chair"
+      ],
+      [
+        "armchair",
+        "accent chair",
+        "reading chair",
+        "lounge chair"
+      ],
+      [
+        "folding chair",
+        "stacking chair",
+        "metal folding chair"
+      ],
+      [
+        "stool",
+        "bar stool",
+        "step stool",
+        "kitchen stool"
+      ],
+      [
+        "library chair",
+        "study chair",
+        "reading-room chair"
+      ]
+    ],
+    "computer_monitor": [
+      [
+        "monitor",
+        "computer monitor",
+        "LCD monitor",
+        "desktop monitor"
+      ],
+      [
+        "external display",
+        "flat-panel display",
+        "display screen"
+      ],
+      [
+        "widescreen monitor",
+        "ultrawide monitor",
+        "curved monitor"
+      ]
+    ],
+    "shelving_unit": [
+      [
+        "bookshelf",
+        "bookcase",
+        "book shelf"
+      ],
+      [
+        "shelving unit",
+        "storage shelving",
+        "utility shelf"
+      ],
+      [
+        "wall shelf",
+        "floating shelf",
+        "mounted shelf"
+      ],
+      [
+        "shelf",
+        "metal shelf",
+        "wire shelf",
+        "steel shelf"
+      ]
+    ],
+    "backpack_bag": [
+      [
+        "backpack",
+        "rucksack",
+        "knapsack",
+        "daypack"
+      ],
+      [
+        "school backpack",
+        "book bag",
+        "student backpack"
+      ],
+      [
+        "hiking backpack",
+        "trekking pack",
+        "camping pack"
+      ],
+      [
+        "duffel bag",
+        "gym bag",
+        "sports bag",
+        "kit bag"
+      ],
+      [
+        "messenger bag",
+        "laptop bag",
+        "shoulder bag"
+      ]
+    ],
+    "watering_can": [
+      [
+        "watering can",
+        "garden watering can",
+        "metal watering can"
+      ],
+      [
+        "plastic watering can",
+        "long-spout watering can"
+      ],
+      [
+        "watering pail",
+        "plant watering can"
+      ]
+    ],
+    "foam_roller": [
+      [
+        "foam roller",
+        "massage roller",
+        "muscle roller"
+      ],
+      [
+        "high-density foam roller",
+        "textured foam roller"
+      ],
+      [
+        "yoga foam roller",
+        "exercise foam roller"
+      ]
+    ],
+    "window_blinds": [
+      [
+        "window blinds",
+        "venetian blinds",
+        "horizontal blinds"
+      ],
+      [
+        "roller shade",
+        "window shade",
+        "roller blind"
+      ],
+      [
+        "vertical blinds",
+        "slat blinds"
+      ]
+    ],
+    "wall_clock": [
+      [
+        "wall clock",
+        "round wall clock",
+        "analog wall clock"
+      ],
+      [
+        "desk clock",
+        "tabletop clock",
+        "mantel clock"
+      ],
+      [
+        "alarm clock",
+        "bedside alarm clock",
+        "digital alarm clock"
+      ]
+    ],
+    "rug_mat": [
+      [
+        "area rug",
+        "floor rug",
+        "throw rug"
+      ],
+      [
+        "door mat",
+        "entrance mat",
+        "welcome mat"
+      ],
+      [
+        "bath mat",
+        "bathroom mat",
+        "non-slip mat"
+      ],
+      [
+        "runner rug",
+        "hallway runner"
+      ],
+      [
+        "carpet",
+        "office carpet",
+        "area carpet",
+        "wall-to-wall carpet"
+      ]
+    ],
+    "small_side_table": [
+      [
+        "nightstand",
+        "bedside table",
+        "night table"
+      ],
+      [
+        "side table",
+        "end table",
+        "accent table"
+      ],
+      [
+        "console table",
+        "sofa table"
+      ]
+    ],
+    "music_stand": [
+      [
+        "music stand",
+        "sheet-music stand",
+        "folding music stand"
+      ],
+      [
+        "orchestra music stand",
+        "conductor's stand"
+      ],
+      [
+        "adjustable music stand",
+        "portable music stand"
+      ]
+    ],
+    "metronome": [
+      [
+        "metronome",
+        "mechanical metronome",
+        "wind-up metronome"
+      ],
+      [
+        "digital metronome",
+        "electronic metronome"
+      ],
+      [
+        "pendulum metronome",
+        "clockwork metronome"
+      ]
+    ],
+    "pencil_case": [
+      [
+        "pencil case",
+        "pencil pouch",
+        "pencil box"
+      ],
+      [
+        "zippered pencil case",
+        "mesh pencil case",
+        "fabric pencil case"
+      ],
+      [
+        "stationery pouch",
+        "supply pouch",
+        "stationery case"
+      ]
+    ],
+    "light_fixture": [
+      [
+        "ceiling light fixture",
+        "ceiling light",
+        "flush-mount ceiling light"
+      ],
+      [
+        "pendant light",
+        "hanging pendant light",
+        "drop pendant light"
+      ],
+      [
+        "chandelier",
+        "multi-arm chandelier",
+        "crystal chandelier"
+      ],
+      [
+        "recessed downlight",
+        "can light",
+        "recessed ceiling light"
+      ]
+    ],
+    "computer_mouse": [
+      [
+        "computer mouse",
+        "wireless mouse",
+        "optical mouse"
+      ],
+      [
+        "wired mouse",
+        "USB mouse",
+        "corded mouse"
+      ],
+      [
+        "ergonomic mouse",
+        "vertical mouse",
+        "trackball mouse"
+      ]
+    ],
+    "soap_bottle": [
+      [
+        "dish soap bottle",
+        "dish soap dispenser",
+        "washing-up liquid bottle"
+      ],
+      [
+        "hand soap bottle",
+        "liquid soap bottle",
+        "pump soap bottle"
+      ],
+      [
+        "spray bottle",
+        "cleaning spray bottle",
+        "all-purpose spray bottle"
+      ]
+    ],
+    "storage_rack": [
+      [
+        "dumbbell rack",
+        "weight rack",
+        "dumbbell tree"
+      ],
+      [
+        "shoe rack",
+        "coat rack",
+        "utility rack"
+      ],
+      [
+        "drying rack",
+        "storage rack",
+        "wire rack"
+      ]
+    ],
+    "seed_starter_pellet": [
+      [
+        "coco coir seed-starting pellet",
+        "coco coir pellet",
+        "seed-starting pellet"
+      ],
+      [
+        "peat pellet",
+        "compressed soil pellet",
+        "expanding soil disc"
+      ],
+      [
+        "seed starter plug",
+        "propagation plug",
+        "grow plug"
+      ]
+    ],
+    "book_notebook": [
+      [
+        "sketchbook",
+        "drawing pad",
+        "art sketchbook"
+      ],
+      [
+        "notebook",
+        "spiral notebook",
+        "composition notebook"
+      ],
+      [
+        "textbook",
+        "hardcover textbook",
+        "paperback textbook"
+      ],
+      [
+        "journal",
+        "exercise book",
+        "workbook"
+      ],
+      [
+        "reference book",
+        "reference books",
+        "library book",
+        "hardback book"
+      ]
+    ],
+    "bed_furniture": [
+      [
+        "bed",
+        "single bed",
+        "twin bed"
+      ],
+      [
+        "double bed",
+        "queen bed",
+        "king bed"
+      ],
+      [
+        "bunk bed",
+        "daybed",
+        "folding bed"
+      ]
+    ],
+    "wall_mirror": [
+      [
+        "wall mirror",
+        "framed mirror",
+        "decorative mirror"
+      ],
+      [
+        "bathroom mirror",
+        "vanity mirror",
+        "medicine-cabinet mirror"
+      ],
+      [
+        "full-length mirror",
+        "standing mirror",
+        "floor mirror"
+      ]
+    ],
+    "calendar_planner": [
+      [
+        "desktop calendar",
+        "desk calendar",
+        "tear-off calendar"
+      ],
+      [
+        "wall calendar",
+        "monthly wall calendar",
+        "yearly wall calendar"
+      ],
+      [
+        "planner",
+        "desk planner",
+        "appointment planner"
+      ]
+    ],
+    "houseplant": [
+      [
+        "small potted plant",
+        "potted plant",
+        "desk plant"
+      ],
+      [
+        "houseplant",
+        "indoor plant",
+        "tabletop plant"
+      ],
+      [
+        "potted succulent",
+        "small cactus in a pot",
+        "mini potted fern"
+      ]
+    ],
+    "bathroom_fixture": [
+      [
+        "toilet",
+        "toilet bowl",
+        "commode"
+      ],
+      [
+        "wall-mounted toilet",
+        "low-tank toilet"
+      ],
+      [
+        "bidet",
+        "toilet with cistern"
+      ]
+    ],
+    "squeeze_tube": [
+      [
+        "toothpaste tube",
+        "tube of toothpaste",
+        "travel toothpaste tube"
+      ],
+      [
+        "glue tube",
+        "tube of craft glue",
+        "super glue tube"
+      ],
+      [
+        "ointment tube",
+        "cream tube",
+        "caulk tube"
+      ]
+    ]
+  }
+}

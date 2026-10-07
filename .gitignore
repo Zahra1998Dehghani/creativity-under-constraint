@@ -1,0 +1,57 @@
+# Ignore all files by default
+*
+# Allow Git to enter directories
+!*/
+# Repository configuration
+!.gitignore
+!.gitattributes
+# Code and docs everywhere
+!*.py
+!*.ipynb
+!*.sh
+!*.sbatch
+!*.md
+!requirements.txt
+!LICENSE
+# Figures of the README
+!assets/*.png
+!assets/*.svg
+# Rule sets of the benchmark generators
+!src/MacGyver-Symbolic/symbolic_rules.json
+!src/MacGyver-Symbolic/slot_values.json
+!src/MacGyver-Symbolic/object_aliases.json
+!src/CreativityBench-Symbolic/symbolic_creativitybench/Config.json
+# Generated CreativityBench data (never committed)
+src/CreativityBench-Symbolic/symbolic_creativitybench/generated/
+src/CreativityBench-Symbolic/creativitybench/
+!src/Omni-Math-Constraint/fallback_bans.json
+# The DRAT items: test puzzles, training puzzles and their vocabulary
+!src/proposer-composer/drat/data/drat_eval_paper.csv
+!src/proposer-composer/drat/data/drat_train.csv
+!src/proposer-composer/drat/data/drat_vocab.txt
+# Models, run outputs and job logs (never committed)
+src/proposer-composer/drat/models/
+src/proposer-composer/drat/outputs/
+src/proposer-composer/drat/logs/
+src/**/outputs*/
+src/**/out_v2/
+src/**/out/
+src/**/logs/
+src/**/bench/
+src/**/bench200*/
+src/**/variants5p*/
+src/**/omnimath_bench/
+src/**/omnimath_xlsx/
+src/**/omnimath_lib_*/
+src/**/lib_appendix/
+src/**/generated/
+src/MacGyver-Symbolic/data/
+src/CreativityBench-Symbolic/creativitybench/
+src/proposer-composer/drat/manifests/
+# Never include environments or caches
+venv/
+myenv/
+env/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
