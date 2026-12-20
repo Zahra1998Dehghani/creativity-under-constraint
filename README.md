@@ -30,8 +30,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/teaser_dark.png">
-  <img src="assets/teaser_light.png" alt="Solving under constraint, the five factors of creativity, and the proposer-composer harness" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/teaser_dark.png?v=2">
+  <img src="assets/teaser_light.png?v=2" alt="Solving under constraint, the five factors of creativity, and the proposer-composer harness" width="100%">
 </picture>
 
 </div>
