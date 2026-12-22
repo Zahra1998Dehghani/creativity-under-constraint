@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2612.35267"><img src="https://img.shields.io/badge/arXiv-2612.35267-B31B1B?style=flat&logo=arxiv&logoColor=white" alt="arXiv"></a>
-  <a href="https://huggingface.co/papers/2612.35267"><img src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face paper"></a>
+  <a href="https://huggingface.co/papers/2612.35267"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Paper-FFD21E?style=flat" alt="Hugging Face paper"></a>
   <a href="requirements.txt"><img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat&logo=python&logoColor=FFD43B&labelColor=3A3A3A" alt="Python 3.11+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2EA44F?style=flat&labelColor=3A3A3A" alt="License: MIT"></a>
 </p>
