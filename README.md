@@ -21,7 +21,7 @@
 <br>
 
 <p align="center">
-  <a href="#citation"><img src="https://img.shields.io/badge/arXiv-coming%20soon-B31B1B?style=flat&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://arxiv.org/abs/2612.35267"><img src="https://img.shields.io/badge/arXiv-2612.35267-B31B1B?style=flat&logo=arxiv&logoColor=white" alt="arXiv"></a>
   <img src="assets/badge-hf.svg" alt="Hugging Face: coming soon">
   <a href="requirements.txt"><img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat&logo=python&logoColor=FFD43B&labelColor=3A3A3A" alt="Python 3.11+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2EA44F?style=flat&labelColor=3A3A3A" alt="License: MIT"></a>
@@ -146,12 +146,12 @@ the inference script put there (`gpt-5.5`, or `Qwen3-32B` for a local model).
 If you find this work useful, please cite:
 
 ```bibtex
-@misc{dehghanighobadi2026constraint,
-  title  = {Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity},
-  author = {Dehghanighobadi, Zahra and Rue{\ss}, Kilian and Tuominen, Jarno and
-            Eger, Steffen and Hertrich, Christoph and Asano, Yuki M.},
-  year   = {2026},
-  note   = {Under review}
+@article{dehghanighobadi2026constraint,
+  title   = {Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity},
+  author  = {Dehghanighobadi, Zahra and Rue{\ss}, Kilian and Tuominen, Jarno and
+             Eger, Steffen and Hertrich, Christoph and Asano, Yuki M.},
+  journal = {arXiv preprint arXiv:2612.35267},
+  year    = {2026}
 }
 ```
 
