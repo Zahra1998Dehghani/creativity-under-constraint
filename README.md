@@ -63,6 +63,7 @@ creativity-under-constraint/
 │   ├── CreativityBench-Symbolic/   recipient-preserving CreativityBench variants
 │   ├── Omega-Symbolic/             OMEGA variants + OMEGA-Constraint grid
 │   ├── Omni-Math-Constraint/       Omni-MATH-Constraint grid + library-ban benchmark
+│   ├── huggingface/                builds the datasets on the Hugging Face Hub
 │   ├── proposer-composer/          DRAT + proposer-composer harness
 │   ├── common/                     method-compliance judge, constraint scoring and tables, threat and reward sheets
 │   ├── inference/                  API + Hugging Face inference, LLM judges
@@ -99,7 +100,12 @@ benchmarks.
 | Omni-MATH | <img src="assets/hf-logo.svg" alt="Hugging Face" height="16" align="absmiddle">&nbsp;<small>[KbsdJames/Omni-MATH](https://huggingface.co/datasets/KbsdJames/Omni-MATH)</small> |
 | DRAT | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/arxiv-logo-dark.svg"><img src="assets/arxiv-logo.svg" alt="arXiv" height="16" align="absmiddle"></picture>&nbsp;<small>[2605.13450](https://arxiv.org/abs/2605.13450)</small> |
 
-The Hugging Face datasets are downloaded by the scripts and the DRAT test items are
+The constraint grids are on the Hugging Face Hub, with 600 problems each:
+[OMEGA-Constraint](https://huggingface.co/datasets/FunAILab/OMEGA-Constraint) and
+[Omni-MATH-Constraint](https://huggingface.co/datasets/FunAILab/Omni-MATH-Constraint)
+(built with [`src/huggingface/`](src/huggingface)).
+
+The source datasets on Hugging Face are downloaded by the scripts and the DRAT test items are
 included; the MacGyver workbook `problem_solution_pair.xlsx` goes in `src/MacGyver-Symbolic/data/`.
 
 Model outputs and judge files are not part of the repository. Every script

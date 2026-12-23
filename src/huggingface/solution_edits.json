@@ -1,0 +1,4036 @@
+{
+ "_all": {
+  "replace": [
+   [
+    "\r\n",
+    "\n"
+   ],
+   [
+    "\\equal{}",
+    "="
+   ],
+   [
+    "\\plus{}",
+    "+"
+   ],
+   [
+    "\\minus{}",
+    "-"
+   ]
+  ]
+ },
+ "algebra_test_45": {
+  "solution": [
+   [
+    "= (1 - \\epsilon^2)^2,",
+    "= (1 - \\epsilon)^4,"
+   ],
+   [
+    "with \\(\\frac{1}{2}(z_1^2",
+    "with \\(-\\frac{1}{2}(z_1^2"
+   ],
+   [
+    "(1 - r_3^2) \\leq 1.",
+    "(1 - r_3^2) < 1."
+   ],
+   [
+    "trigonometric functions and binomial coefficients",
+    "trigonometric functions"
+   ],
+   [
+    "Thus,\n\\[\n\\cos(\\theta_2 - \\theta_1)",
+    "Thus, if \\(r_1r_2\\neq 0\\) (the final identity below is immediate when \\(r_1r_2=0\\), since then \\(r_3^2=r_1^2+r_2^2\\)),\n\\[\n\\cos(\\theta_2 - \\theta_1)"
+   ]
+  ]
+ },
+ "algebra_test_100": {
+  "solution": [
+   [
+    "for all \\( 1 \\leq k \\leq n \\)",
+    "for all \\( 1 \\leq k \\leq t \\)"
+   ]
+  ]
+ },
+ "algebra_test_152": {
+  "solution": [
+   [
+    "$f\\left(\\frac{1}{3}\\right)>0$",
+    "$f\\left(-\\frac{1}{3}\\right)>0$"
+   ],
+   [
+    "Since \\lim _{x \\rightarrow+\\infty}",
+    "Since $\\lim _{x \\rightarrow+\\infty}"
+   ],
+   [
+    "Since \\lim _{x \\rightarrow-\\infty}",
+    "Since $\\lim _{x \\rightarrow-\\infty}"
+   ]
+  ]
+ },
+ "algebra_test_208": {
+  "solution": [
+   [
+    "$$\\begin{equation*} A_{N}",
+    "$$ A_{N}"
+   ],
+   [
+    "\\tag{*} \\end{equation*}$$",
+    "\\tag{*} $$"
+   ],
+   [
+    "Let $\\lim _{N \\rightarrow \\infty} A_{N}=L$.",
+    "The right hand side of $\\left(^{*}\\right)$ converges, say to $2L$. With $d_{N}=A_{N}-L$ we get $d_{N}+\\frac{2}{3} d_{N-1}+\\frac{1}{3} d_{N-2} \\rightarrow 0$, and since both zeros of $t^{2}+\\frac{2}{3} t+\\frac{1}{3}$ have modulus $\\frac{1}{\\sqrt{3}}<1$, it follows that $d_{N} \\rightarrow 0$. So $\\lim _{N \\rightarrow \\infty} A_{N}=L$ exists."
+   ]
+  ]
+ },
+ "algebra_test_225": {
+  "solution": [
+   [
+    "$1 \\leq k \\leq 127$",
+    "$0 \\leq k \\leq 127$"
+   ]
+  ]
+ },
+ "algebra_test_244": {
+  "solution": [
+   [
+    "We see the size",
+    "We seek the size"
+   ]
+  ]
+ },
+ "algebra_test_246": {
+  "solution": [
+   [
+    "setting $k=501$ gives the answer.",
+    "setting $k=501$ gives $a_{2004}=(-4)^{501}=-2^{1002}$."
+   ]
+  ]
+ },
+ "algebra_test_277": {
+  "solution": [
+   [
+    "x^{2}-x=y^{2}-x",
+    "x^{2}-x=y^{2}-y"
+   ],
+   [
+    "(x+y-1)(x-y)=0$, so we get that $x+y-1=0",
+    "(x+y-1)(x-y)=0$. Since $x<y$, the factor $x-y$ is nonzero, so we get that $x+y-1=0"
+   ]
+  ]
+ },
+ "algebra_test_279": {
+  "solution": [
+   [
+    "z^{2}=\\frac{1+i \\sqrt{3}}{2}= \\pm \\operatorname{cis} \\pi / 3",
+    "z^{2}=\\frac{1 \\pm i \\sqrt{3}}{2}=\\operatorname{cis}( \\pm \\pi / 3)"
+   ]
+  ]
+ },
+ "algebra_test_282": {
+  "solution": [
+   [
+    "by choosing $z_{2}$ nonreal so that $\\left|z_{2}\\right|=\\frac{1}{2}$.",
+    "by choosing $z_{2}$ nonreal so that $\\left|z_{2}\\right|=\\frac{1}{2}$ and $z_{2}^{5}$ is real."
+   ]
+  ]
+ },
+ "algebra_test_290": {
+  "solution": [
+   [
+    "; d \\equiv-2 a$",
+    "; a \\equiv-2 d$"
+   ],
+   [
+    "x=y+z+x y z",
+    "w=y+z+y z w"
+   ],
+   [
+    "Checking, these, we see",
+    "Checking these, we see"
+   ]
+  ]
+ },
+ "algebra_test_296": {
+  "solution": [
+   [
+    "Plugging this back into the recursion shows that it indeed works.",
+    "Plugging this back into the recursion shows that it indeed works, so by induction the formula holds for all $n$. Hence $a_{2012}=\\frac{2}{2 \\cdot 2012+1}=\\frac{2}{4025}$."
+   ]
+  ]
+ },
+ "algebra_test_298": {
+  "solution": [
+   [
+    "(you can make this rigorous pretty easily if needed)",
+    "(the final number is a signed sum of the original numbers, and the two numbers used in the first subtraction get opposite signs, so at least one number has a plus sign)"
+   ]
+  ]
+ },
+ "algebra_test_305": {
+  "solution": [
+   [
+    "It is not hard to see that the maximum value of this expression occurs at $k=\\frac{1}{\\sqrt{8}}$,",
+    "This expression is increasing in $k$ for $k<1$, so its maximum occurs at $k=\\frac{1}{\\sqrt{8}}$ (attained when $x=\\sqrt{2} y$),"
+   ]
+  ]
+ },
+ "algebra_test_306": {
+  "solution": [
+   [
+    "greater than or equal to 40, which",
+    "greater than or equal to $k$, which"
+   ]
+  ]
+ },
+ "algebra_test_309": {
+  "solution_until": "Solution 2:",
+  "solution": [
+   [
+    "so $\\theta=\\frac{1}{6} \\sin ^{-1}(1)=\\frac{\\pi}{12}$.",
+    "so, since $0<\\theta<\\frac{\\pi}{2}$, $\\theta=\\frac{\\pi}{12}$ or $\\theta=\\frac{5 \\pi}{12}$; the second value only swaps $x$ and $y$, so take $\\theta=\\frac{\\pi}{12}$."
+   ],
+   [
+    "Solution 1: ",
+    ""
+   ]
+  ]
+ },
+ "algebra_test_312": {
+  "solution": [
+   [
+    "3. Let $x=\\log _{a} b$",
+    "Let $x=\\log _{a} b$"
+   ]
+  ]
+ },
+ "algebra_test_339": {
+  "solution": [
+   [
+    "the product of the roots of a cubic is the constant term",
+    "the product of the roots of a monic cubic is the negative of the constant term"
+   ]
+  ]
+ },
+ "algebra_test_344": {
+  "solution": [
+   [
+    "\\left(\\frac{a+b}{2}\\right)^{2}+\\left(\\frac{a-b}{2}\\right)^{2}=\\frac{a^{2}+b^{2}}{2}=p^{2}.",
+    "$\\left(\\frac{a+b}{2}\\right)^{2}+\\left(\\frac{a-b}{2}\\right)^{2}=\\frac{a^{2}+b^{2}}{2}=p^{2}$."
+   ]
+  ]
+ },
+ "algebra_test_349": {
+  "solution": [
+   [
+    "so each pair of adjacent digits is generated by adding the previous two pairs of digits.",
+    "so each pair of adjacent digits is generated by adding the previous two pairs of digits, as long as no carrying occurs (which does not affect the first nine pairs)."
+   ]
+  ]
+ },
+ "algebra_test_360": {
+  "solution": [
+   [
+    "2004 \\left(x^{3}-3 x y^{2}\\right)-2005\\left(y^{3}-3 x^{2} y\\right)=0.",
+    "$2004\\left(x^{3}-3 x y^{2}\\right)-2005\\left(y^{3}-3 x^{2} y\\right)=0$."
+   ],
+   [
+    "precisely \\frac{x_{1}}{y_{1}}, \\frac{x_{2}}{y_{2}}, and \\frac{x_{3}}{y_{3}}, we",
+    "precisely $\\frac{x_{1}}{y_{1}}, \\frac{x_{2}}{y_{2}}$, and $\\frac{x_{3}}{y_{3}}$, we"
+   ]
+  ]
+ },
+ "algebra_test_367": {
+  "solution_until": "Alternate Solution:",
+  "solution": [
+   [
+    "and now plug in $n=2002$.",
+    "and now plug in $n=2002$. The value is $2 \\cdot 2001=4002$."
+   ]
+  ]
+ },
+ "algebra_test_379": {
+  "solution": [
+   [
+    "\\right|$$ By the",
+    "\\right|$. By the"
+   ]
+  ]
+ },
+ "algebra_test_383": {
+  "solution": [
+   [
+    "Given a solution, it turns out all solutions can be achieved by some combination of these swaps (or inverses of these swaps).",
+    "Each such swap raises the sum by 3, so a solution with maximal sum has $a, b, c, d \\in\\{0,1\\}$, and there is only one such solution, since the equation modulo $2,4,8,16$ fixes $a, b, c, d$ in turn."
+   ]
+  ]
+ },
+ "algebra_test_385": {
+  "solution": [
+   [
+    "(s+t)^{98}",
+    "(s+t)^{k}"
+   ]
+  ]
+ },
+ "algebra_test_388": {
+  "solution": [
+   [
+    "\\sin x \\cos 6 x",
+    "\\sin x \\cos ^{6} x"
+   ],
+   [
+    "-64 \\sin ^{11} x",
+    "-64 \\sin ^{7} x"
+   ],
+   [
+    "-64 \\sin ^{10} x",
+    "-64 \\sin ^{6} x"
+   ],
+   [
+    "The roots of $P$ are $x=\\frac{2 \\pi}{7}, \\frac{4 \\pi}{7}, \\ldots$, so",
+    "The roots of $P$ are $x=\\frac{2 \\pi}{7}, \\frac{4 \\pi}{7}, \\ldots$. The real part is $\\cos 7 x-1$, a polynomial of degree 7 in $\\cos x$ that is never positive on $[-1,1]$, so each of the interior zeros $\\cos \\frac{2 \\pi}{7}, \\cos \\frac{4 \\pi}{7}, \\cos \\frac{6 \\pi}{7}$ is a double root, and $1$ is the remaining simple root. By Vieta,"
+   ]
+  ]
+ },
+ "algebra_test_389": {
+  "solution": [
+   [
+    "$a x^{3}+b y^{3}+x y(a x^{2}+b y^{2})=7(x+y)$",
+    "$a x^{3}+b y^{3}+x y(a x+b y)=7(x+y)$"
+   ],
+   [
+    "We have $a x^{3}+b y^{3}=16$, so",
+    "The sums $s_{n}=a x^{n}+b y^{n}$ satisfy the linear recurrence $s_{n+1}=(x+y) s_{n}-x y s_{n-1}$, because $(a x^{n}+b y^{n})(x+y)=a x^{n+1}+b y^{n+1}+x y(a x^{n-1}+b y^{n-1})$. We use it three times. We have $a x^{3}+b y^{3}=16$, so"
+   ]
+  ]
+ },
+ "algebra_test_416": {
+  "solution": [
+   [
+    "is a positive integer multiple of $1 / d$",
+    "is a positive integer multiple of $1 / M!$"
+   ],
+   [
+    "roots of unity $1 \\leq s \\leq M)$",
+    "roots of unity ($1 \\leq s \\leq M$)"
+   ]
+  ]
+ },
+ "algebra_test_429": {
+  "solution": [
+   [
+    "x, y=\\frac{\\sqrt{2 b-1} \\pm 1}{2}",
+    "x, y=\\frac{1 \\pm \\sqrt{2 b-1}}{2}"
+   ],
+   [
+    "let $p(x)=x^{20}+(1-x)^{20}-20 . p$ is",
+    "let $p(x)=x^{20}+(1-x)^{20}-20$. $p$ is"
+   ],
+   [
+    "The roots of $x^{19}-20$ are $\\sqrt[19]{20^{k}} \\exp",
+    "The roots of $x^{19}-20$ are $\\sqrt[19]{20} \\exp"
+   ],
+   [
+    "are $1-\\sqrt[19]{20^{k}} \\exp",
+    "are $1-\\sqrt[19]{20} \\exp"
+   ],
+   [
+    "such that $\\sqrt[19]{20^{m}} \\exp \\left(\\frac{2 \\pi i m}{19}\\right)=1-\\sqrt[19]{20^{n}} \\exp",
+    "such that $\\sqrt[19]{20} \\exp \\left(\\frac{2 \\pi i m}{19}\\right)=1-\\sqrt[19]{20} \\exp"
+   ],
+   [
+    "since the imaginary parts of both sides must be the same, we have $m=n$ and $\\sqrt[19]{20^{m}} \\exp \\left(\\frac{2 \\pi i m}{19}\\right)=\\frac{1}{2} \\Longrightarrow 20^{m}=\\frac{1}{2^{19}}$, a contradiction.",
+    "since the imaginary parts of both sides must be the same, the two roots of $x^{19}-20$ have opposite imaginary parts and equal modulus, and their sum is 1, so they are conjugate and $2 \\sqrt[19]{20} \\cos \\left(\\frac{2 \\pi m}{19}\\right)=1 \\Longrightarrow \\cos \\left(\\frac{2 \\pi m}{19}\\right) \\approx 0.427$, a contradiction, since the closest values of this cosine for integer $m$ are $\\cos \\frac{6 \\pi}{19} \\approx 0.547$ and $\\cos \\frac{8 \\pi}{19} \\approx 0.245$."
+   ],
+   [
+    "=-\\frac{\\binom{10}{1} 2^{9}-\\binom{20}{2} 2^{9}}{2^{10}}=-90",
+    "=\\frac{\\binom{10}{1} 2^{9}-\\binom{20}{2} 2^{9}}{2^{10}}=-90"
+   ],
+   [
+    "x^{2}+y^{2}=b$ and $(x+y)^{2}=1$",
+    "x^{2}+y^{2}=b$ and $x+y=1$"
+   ]
+  ]
+ },
+ "algebra_test_431": {
+  "solution": [
+   [
+    "1 \\leq a \\leq b<c",
+    "1 \\leq a<b<c"
+   ]
+  ]
+ },
+ "algebra_test_433": {
+  "solution": [
+   [
+    "\\geq 2 k^{2}+2 k$, hence $7",
+    "\\geq 2 k^{2}+2 k$ by AM-GM, hence $7"
+   ]
+  ]
+ },
+ "algebra_test_438": {
+  "solution": [
+   [
+    "A B^{2}+B C^{2}-2 A B \\cdot B C \\cos \\angle B A C",
+    "A B^{2}+A C^{2}-2 A B \\cdot A C \\cos \\angle B A C"
+   ],
+   [
+    "\\cos \\angle B A C-\\sin 120^{\\circ}",
+    "\\cos \\angle B A C+\\sin 120^{\\circ}"
+   ],
+   [
+    "P^{\\prime} C^{2}-2 B",
+    "P^{\\prime} C^{\\prime 2}-2 B"
+   ],
+   [
+    "$-\\frac{33 b c}{a}$",
+    "$-\\frac{33 b c}{a^{2}}$"
+   ],
+   [
+    " Motivation: the desired sum looks suspiciously like the result of some Law of Cosines, so we should try building a triangle with sides $\\frac{7 b}{a}$ and $\\frac{3 c}{a}$. Getting the $-\\frac{33 b c}{a^{2}}$ term is then a matter of setting $\\cos \\theta=\\frac{11}{14}$. Now there are two possible leaps: noticing that $\\cos \\theta=\\cos (120-\\angle B A C)$, or realizing that it's pretty difficult to contrive a side of $\\frac{7 b}{a}$ - but it's much easier to contrive a side of $\\frac{b}{3 a}$. Either way leads to the natural inversion idea, and the rest is a matter of computation.",
+    ""
+   ]
+  ]
+ },
+ "algebra_test_455": {
+  "solution": [
+   [
+    "\\left\\{p_{k}\\right\\}",
+    "$\\left\\{p_{k}\\right\\}$"
+   ],
+   [
+    "Therefore, our answer is",
+    "Equality holds in every step when $x_{i}=-2 p_{i+1} x_{i+1}=-\\frac{i}{i+1} x_{i+1}$ for all $i \\leq n$, for example when $x_{i}=(-1)^{i} i$, so the bound is attained with $x_{n+1} \\neq 0$. Therefore, our answer is"
+   ]
+  ]
+ },
+ "algebra_test_465": {
+  "solution_until": "Second Solution:",
+  "solution": [
+   [
+    "First Solution: ",
+    ""
+   ]
+  ]
+ },
+ "algebra_test_469": {
+  "solution": [
+   [
+    "To start, we observe that since $a \\geq 0$ (since the answer to the problem is nonnegative), we must either have $f(858522) \\approx 4.39 \\cdot 10^{12}$ or $f(177883) \\approx 4.39 \\cdot 10^{12}$. However, since 858522 is relatively close to 796921, the first case is unrealistic, meaning that the second case must be true. Now, looking $\\bmod 2$, we find that $f(796921) \\approx 1.32 \\cdot 10^{12}$.",
+    "To start, looking $\\bmod 2$, we find that $f(177883)$ and $f(796921)$ are the two odd outputs, which are approximately $1.32 \\cdot 10^{12}$ and $4.39 \\cdot 10^{12}$ in some order. If $f(796921) \\approx 4.39 \\cdot 10^{12}$, then the slopes between consecutive points would increase over $177883,348710,796921$ (so $a>0$) but decrease over $348710,796921,858522$ (so $a<0$), a contradiction. Hence $f(177883) \\approx 4.39 \\cdot 10^{12}$ and $f(796921) \\approx 1.32 \\cdot 10^{12}$, and since the slopes now increase, $a>0$."
+   ],
+   [
+    "f(349710)",
+    "f(348710)"
+   ],
+   [
+    "f^{\\prime}(260000) \\approx-1500000$",
+    "f^{\\prime}(260000) \\approx-15000000$"
+   ],
+   [
+    "f^{\\prime}(830000) \\approx 1000000$",
+    "f^{\\prime}(830000) \\approx 11000000$"
+   ],
+   [
+    "To start, looking $\\bmod 2$, we find that",
+    "To start, $177883 \\equiv 796921(\\bmod 6)$, so $f(177883) \\equiv f(796921)(\\bmod 6)$; the two even outputs are not congruent $\\bmod 3$, and an even and an odd output are not congruent $\\bmod 2$, so"
+   ]
+  ]
+ },
+ "algebra_test_472": {
+  "solution": [
+   [
+    "Fibonnaci",
+    "Fibonacci"
+   ],
+   [
+    "2^{14}=4096 \\equiv 21 \\quad",
+    "2^{14}=16384 \\equiv 9 \\quad"
+   ],
+   [
+    "& \\equiv 4 \\cdot 21=84 \\quad",
+    "& \\equiv 84 \\quad"
+   ]
+  ]
+ },
+ "algebra_test_474": {
+  "solution": [
+   [
+    "=\\frac{7+\\sqrt{5}}{2}$.",
+    "=\\frac{7+\\sqrt{5}}{2}$. Hence $a=7, b=1, c=5, d=2$ and $1000 a+100 b+10 c+d=7152$."
+   ]
+  ]
+ },
+ "algebra_test_486": {
+  "solution": [
+   [
+    "the fact that $a^{3}=a^{2}+3 a",
+    "the fact that $4 a^{3}=a^{2}+3 a"
+   ],
+   [
+    "Thus the final answer is $\\frac{5}{16}$.",
+    "Thus the sum is $\\frac{5}{16}$, and the final answer is $100 \\cdot 5+16=516$."
+   ]
+  ]
+ },
+ "algebra_test_495": {
+  "solution": [
+   [
+    "But $5 \\nmid 2^{30}-1$ and so $k=60$ is the smallest",
+    "The orders of 2 modulo 5, 13 and 31 are 4, 12 and 5, so $2015 \\mid 2^{k}-1$ exactly when $\\operatorname{lcm}[4,12,5]=60$ divides $k$, and so $k=60$ is the smallest"
+   ],
+   [
+    "To conclude, the smallest positive integer $k$ such that $a_{k}=2014$ is when $k=60$.",
+    "Conversely, $\\frac{2^{60}-1}{2015}<2^{60}$ has a binary expansion $\\sum_{i=1}^{60} \\varepsilon_{i} \\cdot 2^{i-1}$ with $\\varepsilon_{i} \\in\\{0,1\\}$, and these $\\varepsilon_{i}$ define a good sequence with $a_{0}=2014$ and $a_{60}=2014$. To conclude, the smallest positive integer $k$ such that $a_{k}=2014$ is $k=60$."
+   ]
+  ]
+ },
+ "algebra_test_507": {
+  "solution": [
+   [
+    "imply that Bob",
+    "implies that Bob"
+   ]
+  ]
+ },
+ "algebra_test_509": {
+  "solution": [
+   [
+    "The polynomial has 17 roots, so it must be at least degree 17 when taken modulo 17.",
+    "Since the greatest common divisor of its coefficients is 1, $f$ is not the zero polynomial modulo 17. It has 17 roots modulo 17, so it must be at least degree 17 when taken modulo 17."
+   ]
+  ]
+ },
+ "algebra_test_528": {
+  "solution": [
+   [
+    "with the x-axis, which is just their slope.",
+    "with the x-axis, and the tangent of each of these angles is just the slope of the vector."
+   ]
+  ]
+ },
+ "algebra_test_531": {
+  "solution": [
+   [
+    "Solution 1. Let",
+    "Let"
+   ]
+  ]
+ },
+ "algebra_test_533": {
+  "solution": [
+   [
+    "=8 F_{k}+3 F_{k-2}=",
+    "=8 F_{k}-3 F_{k-2}="
+   ],
+   [
+    "greatest common denominator",
+    "greatest common divisor"
+   ],
+   [
+    "property that \\operatorname{gcd}\\left(",
+    "property that $\\operatorname{gcd}\\left("
+   ],
+   [
+    "since \\operatorname{gcd}(19998,1001)=11,",
+    "since $\\operatorname{gcd}(19998,1001)=11$,"
+   ]
+  ]
+ },
+ "algebra_test_549": {
+  "solution": [
+   [
+    "S is the set",
+    "$S$ is the set"
+   ],
+   [
+    "\\binom{d}{3}$",
+    "$\\binom{d}{3}$"
+   ],
+   [
+    "\\binom{9}{3}=84$",
+    "$\\binom{9}{3}=84$"
+   ],
+   [
+    "\\binom{10}{3}=120$",
+    "$\\binom{10}{3}=120$"
+   ],
+   [
+    "\\binom{d^{\\prime}}{2}",
+    "$\\binom{d^{\\prime}}{2}"
+   ],
+   [
+    "\\binom{6}{2}=15$",
+    "$\\binom{6}{2}=15$"
+   ]
+  ]
+ },
+ "algebra_test_554": {
+  "solution": [
+   [
+    "S=1009+1008 \\varepsilon+\\frac{1008",
+    "S=1+\\varepsilon+\\sum_{i=1}^{1008} \\frac{1+i \\varepsilon}{1+\\varepsilon}+\\sum_{i=1}^{1007} i \\varepsilon+\\frac{1008"
+   ]
+  ]
+ },
+ "algebra_test_566": {
+  "solution_until": "Alternatively, let"
+ },
+ "algebra_test_593": {
+  "solution": [
+   [
+    "since $89 \\equiv 4(\\bmod 5)$, we have",
+    "writing $p=89$, since $p \\equiv 4(\\bmod 5)$, we have"
+   ]
+  ]
+ },
+ "algebra_test_612": {
+  "solution": [
+   [
+    "The four roots are $a \\pm \\sqrt{b \\pm \\sqrt{c}}$, so",
+    "Since $\\sqrt{c}$ is irrational, the root $a+\\sqrt{b+\\sqrt{c}}$ has degree 2 or 4 over $\\mathbb{Q}$. Degree 2 would give a factorization $\\left(x^{2}-P x+q\\right)\\left(x^{2}-(20-P) x+\\frac{9}{q}\\right)$ with integers $P$ and $q \\mid 9$, so $P(20-P)=108-q-\\frac{9}{q} \\in\\{98,102,114,118\\}$, which is impossible. Hence the degree is 4, and the four roots are $a \\pm \\sqrt{b \\pm \\sqrt{c}}$, so"
+   ]
+  ]
+ },
+ "algebra_test_628": {
+  "solution": [
+   [
+    "and \\left|z^{2}-1\\right|=6$",
+    "and $\\left|z^{2}-1\\right|=6$"
+   ],
+   [
+    "side lengths $2,3,3$",
+    "side lengths $2,2,3$"
+   ],
+   [
+    "computed to be \\frac",
+    "computed to be $\\frac"
+   ],
+   [
+    "to the real axis is \\frac{3",
+    "to the real axis is $\\frac{3"
+   ],
+   [
+    "to the real axis is \\sqrt",
+    "to the real axis is $\\sqrt"
+   ],
+   [
+    "It is clear that $z$ has positive imaginary part as the distance from $z$ to -1 is greater than the distance from $z$ to 1 , so the distance",
+    "The angle of the triangle at 1 is obtuse as $3^{2}>2^{2}+2^{2}$, so the foot lies to the right of 1 , and the distance"
+   ]
+  ]
+ },
+ "algebra_test_640": {
+  "answer": [
+   [
+    "$\\frac{2}{3}$",
+    "\\frac{2}{3}"
+   ]
+  ]
+ },
+ "algebra_test_653": {
+  "solution": [
+   [
+    "$(0,1,1),(0,1,3)$",
+    "$(0,1,1),(0,0,3)$"
+   ]
+  ]
+ },
+ "algebra_test_666": {
+  "solution": [
+   [
+    "$x^{2}-a x-a$ has an integer root",
+    "$x^{2}-a x+a$ has an integer root"
+   ]
+  ]
+ },
+ "algebra_test_668": {
+  "solution": [
+   [
+    "so its hypotenuse has length $\\sqrt{109}$.",
+    "so its hypotenuse has length $\\sqrt{109}$. This value is attained: since $3<7<10$, moving along the hypotenuse from the end of the leg of length 3 to the end of the leg of length 10, the distance to the right-angle vertex passes through 7, and that point gives an admissible $\\theta$."
+   ]
+  ]
+ },
+ "algebra_test_673": {
+  "solution": [
+   [
+    "we get a solutions for every pair",
+    "we get two solutions for every pair"
+   ],
+   [
+    "p_{2}=-p_{1} p_{3}+1<-(2)(2)+1<0",
+    "p_{2}=-p_{1} p_{3}+1 \\leq-(2)(2)+1<0"
+   ]
+  ]
+ },
+ "algebra_test_676": {
+  "solution": [
+   [
+    "By Bzout's Theorem",
+    "By Bézout's Theorem"
+   ],
+   [
+    "$0<a<m$",
+    "$0 \\leq a<m$"
+   ],
+   [
+    "We now show that if $n-m \\neq 1$, then the property does not hold.",
+    "If $n-m=0$, then $k=1$, which cannot be exceeded and does not affect the product. We now show that if $n-m \\geq 2$, then the property does not hold."
+   ]
+  ]
+ },
+ "algebra_test_691": {
+  "solution": [
+   [
+    "2 \\frac{3}{4}=\\frac{3}{2}",
+    "2 \\cdot \\frac{3}{4}=\\frac{3}{2}"
+   ],
+   [
+    "By AM-GM, this holds if and only if $\\lambda \\leq",
+    "By AM-GM, for $\\lambda \\geq 0$ this holds if and only if $\\lambda \\leq"
+   ]
+  ]
+ },
+ "algebra_test_694": {
+  "solution": [
+   [
+    "$-r^{3}-1=3r^{2}+r \\Longrightarrow",
+    "$-r^{3}-1=3r^{2}+3r \\Longrightarrow"
+   ],
+   [
+    "r= \\pm \\frac{1}{\\sqrt{3}} \\cdot r=\\frac{1}{\\sqrt{3}}$ is allowed",
+    "r= \\pm \\frac{1}{\\sqrt{3}}$. The value $r=\\frac{1}{\\sqrt{3}}$ is allowed"
+   ],
+   [
+    "This is not allowed since $r=1$ implies a periodic function.",
+    "This is not allowed since $r=1$ gives $z^{k}=1$."
+   ]
+  ]
+ },
+ "algebra_test_716": {
+  "solution": [
+   [
+    "=\\frac{39}{89}$$",
+    "=\\frac{39}{89}$$ so $100 m+n=3989$."
+   ]
+  ]
+ },
+ "algebra_test_725": {
+  "solution_until": "Solution 2:",
+  "solution": [
+   [
+    "Solution 1: ",
+    ""
+   ]
+  ]
+ },
+ "algebra_test_727": {
+  "solution": [
+   [
+    "representation of $2018_{10}$ is $244002_{*}$",
+    "representation of $2018_{10}$ is $244010_{*}$"
+   ],
+   [
+    "less than $244002_{*}$",
+    "less than $244010_{*}$"
+   ],
+   [
+    "(since the first nice number is $1_{*}$ )",
+    "(since the first nice number $111111_{*}$ is mapped to $0_{*}$ )"
+   ]
+  ]
+ },
+ "algebra_test_736": {
+  "solution": [
+   [
+    "so we know so we know that",
+    "so we know that"
+   ],
+   [
+    "This leads to 15 valid triples out of 1000 (there are 10 primes less than 30).",
+    "This leads to 15 valid triples out of 1000 (there are 10 primes less than 30), so the probability is $\\frac{15}{1000}=\\frac{3}{200}$."
+   ]
+  ]
+ },
+ "algebra_test_738": {
+  "solution": [
+   [
+    "square-terms",
+    "square-free terms"
+   ]
+  ]
+ },
+ "algebra_test_756": {
+  "solution": [
+   [
+    "=(1+1)^{3}+(2+1)^{3}+\\ldots(99+1)^{3}-99",
+    "=(1+1)^{3}+(2+1)^{3}+\\ldots+(99+1)^{3}-99"
+   ],
+   [
+    "\\ldots(99+1)^{3}-100",
+    "\\ldots+(99+1)^{3}-100"
+   ]
+  ]
+ },
+ "algebra_test_779": {
+  "solution": [
+   [
+    "is hours and $m+19$",
+    "is $h$ hours and $m+19$"
+   ],
+   [
+    "equivalent \\bmod 9 to",
+    "equivalent $\\bmod 9$ to"
+   ]
+  ]
+ },
+ "algebra_test_785": {
+  "solution": [
+   [
+    "is just the constant term, so",
+    "is the negative of the constant term $-7$, so"
+   ],
+   [
+    "substuting",
+    "substituting"
+   ]
+  ]
+ },
+ "algebra_test_793": {
+  "solution": [
+   [
+    "the sum of the possible values of $r$ is $\\frac{4}{5}$.",
+    "the sum of the possible values of $r$ is $\\frac{4}{5}$ (the roots $r=6$ and $r=-\\frac{26}{5}$ are real and give the real common roots $s=-2$ and $s=5$). So $100a+b=405$."
+   ]
+  ]
+ },
+ "algebra_test_931": {
+  "solution": [
+   [
+    "The pairs of perfect squares from this list that have a sum of 625 are",
+    "The perfect squares up to 625 are $0,1,4,9,16,25,36,49,64,81,100,121,144,169,196,225,256,289,324,361,400,441,484,529,576,625$. The pairs of perfect squares from this list that have a sum of 625 are"
+   ]
+  ]
+ },
+ "algebra_test_1140": {
+  "solution": [
+   [
+    "2^{2^{-k-1}}",
+    "2^{-2^{k+1}}"
+   ]
+  ]
+ },
+ "algebra_test_1165": {
+  "solution": [
+   [
+    "=\\left(2 \\cdot 2^{m}+n+1\\right)(m+2)",
+    "=\\left(3 \\cdot 2^{m}+n+1\\right)(m+2)"
+   ],
+   [
+    "In both cases, we have proved our claim.",
+    "In both cases, we have proved our claim. Since $2013=3 \\cdot 2^{9}+477$, taking $m=9$ and $n=477$ gives $a_{2013}=2013 \\cdot 11+2 \\cdot 477=23097$."
+   ]
+  ]
+ },
+ "algebra_test_1428": {
+  "solution": [
+   [
+    "\\begin{align*}",
+    "\\begin{aligned}"
+   ],
+   [
+    "\\end{align*}",
+    "\\end{aligned}"
+   ],
+   [
+    "Thus, the greatest value of \\( m \\) is:",
+    "This bound is sharp: the equation \\( w^2 - 8y^2 = 1 \\) has infinitely many positive integer solutions (e.g. \\( (w,y) = (3,1), (17,6), (99,35) \\)), and for each of them \\( x = w + 3y \\), \\( z = \\frac{x+y+1}{2} \\), \\( u = \\frac{x+y-1}{2} \\) are positive integers with \\( z + u = x + y \\) and \\( zu = \\frac{(x+y)^2 - 1}{4} = 2xy \\), since \\( (x+y)^2 - 8xy = (x-3y)^2 - 8y^2 = 1 \\). Here \\( \\frac{x}{y} = 3 + \\frac{w}{y} \\) tends to \\( 3 + 2\\sqrt{2} \\) as \\( y \\) grows.\n\nThus, the greatest value of \\( m \\) is:"
+   ]
+  ]
+ },
+ "combinatorics_test_3": {
+  "solution": [
+   [
+    "we are given a regular graph with 30 vertices and degree 5, with no",
+    "we are given a graph with 30 vertices and maximum degree at most 5, with no"
+   ],
+   [
+    "satisfies the given conditions and has an independent set of size 6, and",
+    "satisfies the given conditions and has no independent set of size greater than 6, and"
+   ],
+   [
+    "by Turán's Theorem, \\( G \\) can have at most 360 edges, leading to a contradiction. Therefore, \\( \\overline{G} \\) must have an independent set of size 6, implying",
+    "by Turán's Theorem, \\( \\overline{G} \\) can have at most 360 edges, with equality only for the complete 5-partite graph with parts of size 6. Then \\( G \\) would be five disjoint copies of \\( K_6 \\), which contain \\( K_5 \\), leading to a contradiction. Therefore, \\( \\overline{G} \\) must contain a \\( K_6 \\), implying"
+   ]
+  ]
+ },
+ "combinatorics_test_7": {
+  "solution": [
+   [
+    "Thus, the least positive integer \\( m \\) such that",
+    "No shorter sequence merges \\( (1, 18) \\). Let \\( d \\le 17 \\) be the circular distance of the two elements modulo 35. The map \\( f \\) keeps \\( d \\), and \\( g \\) changes only pairs containing 0: it sends \\( \\{0, d\\} \\) to \\( \\{1, d\\} \\), which lowers \\( d \\) by 1, and \\( \\{-d, 0\\} \\) to \\( \\{-d, 1\\} \\), which never lowers \\( d \\). So the distance can drop from \\( d \\) to \\( d-1 \\) only by the step \\( \\{0, d\\} \\to \\{1, d\\} \\), after which the pair is \\( \\{1, 1+(d-1)\\} \\). From \\( \\{1, 1+d\\} \\), reaching \\( \\{0, d\\} \\) without a change of distance needs 34 applications of \\( f \\), and a detour through a larger distance has to come back to \\( \\{1, 1+d\\} \\) first. Hence each of the 17 drops costs at least 35 functions, and at least \\( 35 \\times 17 = 595 \\) functions are needed.\n\nThus, the least positive integer \\( m \\) such that"
+   ],
+   [
+    "yields \\( (1, 1) \\) after \\( 35 \\times 17 = 595 = \\binom{35}{2} \\) functions.",
+    "yields \\( (1, 1) \\) after \\( 35 \\times 17 = 595 = \\binom{35}{2} \\) functions. This path passes through every pair \\( (1, 1+d) \\) with \\( 0 \\le d \\le 17 \\), and \\( f \\) turns any pair of circular distance \\( d \\) into that pair in at most 34 steps. So every pair can be merged within \\( 34 + 595 < 2019 \\) functions, and applying further functions keeps the two values equal; hence \\( F = \\{f, g\\} \\) does satisfy \\( P(2019) \\)."
+   ]
+  ]
+ },
+ "combinatorics_test_34": {
+  "solution": [
+   [
+    "then the sums must be the same, implying the points form a parallelogram",
+    "then the smallest sums, the largest sums and the pairs of middle sums must be the same, so the two pairs of points have the same midpoint and lie on the same two lines of the form \\( y = x + c \\), implying the points form a (possibly degenerate) parallelogram"
+   ],
+   [
+    "lattice of \\( m \\) points on each of its legs, if there are more than \\( 2m - 1 \\) vertices chosen, then 4 points will form a parallelogram",
+    "lattice of \\( m - 1 \\) points on each of its legs, if there are at least \\( 2m - 2 \\) vertices chosen, then 4 points will form a (possibly degenerate) parallelogram"
+   ],
+   [
+    "Let \\( x_1, \\ldots, x_m \\) denote the number of points lying on \\( y = x + c \\)",
+    "Let \\( x_1, \\ldots, x_{m-1} \\) denote the number of chosen points lying on \\( y = x + c \\)"
+   ],
+   [
+    "When \\( \\sum x_i \\geq 2m - 2 \\), we have",
+    "When \\( \\sum x_i \\geq 2m - 2 \\), since \\( x_{m-1} \\leq 1 \\), we have"
+   ],
+   [
+    "\n\nNote: The original forum solution contained a mistake in the final boxed answer. The correct maximal value of \\( n \\) is \\( 4033 \\), not \\( 4035 \\).",
+    ""
+   ],
+   [
+    "For construction, take the \\( 2m - 3 \\) vertices along the legs of the right triangle.",
+    "For construction, take the \\( 2m - 3 \\) vertices along the legs of the right triangle. The line \\( y = x + c \\) contains only the chosen points \\( (1, 1+c) \\) and \\( (m-c, m) \\), whose difference is \\( (m-1-c)(1,1) \\). These differences are distinct for different \\( c \\), so no forbidden parallelogram occurs."
+   ],
+   [
+    "implying the points form a (possibly degenerate) parallelogram with sides parallel to \\( y = x \\).",
+    "implying the points form a (possibly degenerate) parallelogram with sides parallel to \\( y = x \\). Conversely, in such a parallelogram the two pairs of opposite vertices have the same coordinate sums and the same pair of differences \\( a_2 - a_1 \\), \\( b_2 - b_1 \\); since \\( A_i + A_j = \\{s, s + d, s + e, s + d + e\\} \\) with \\( s = a_1 + b_1 \\), \\( d = a_2 - a_1 \\), \\( e = b_2 - b_1 \\), the two sum sets are equal."
+   ]
+  ]
+ },
+ "combinatorics_test_86": {
+  "solution": [
+   [
+    "(given by the four rotations of the two paths shown, next page)",
+    "(in each case the four rotations of a single path about the center of the board)"
+   ]
+  ]
+ },
+ "combinatorics_test_93": {
+  "solution": [
+   [
+    "a_{i}=\\frac{1}{\\sqrt{5}}(2+2 \\sqrt{5})^{i}-\\frac{1}{\\sqrt{5}}(2-2 \\sqrt{5})^{i}=4^{i} F_{i+1}$ so",
+    "a_{i}=\\frac{4^{i}}{\\sqrt{5}}\\left(\\frac{1+\\sqrt{5}}{2}\\right)^{i+1}-\\frac{4^{i}}{\\sqrt{5}}\\left(\\frac{1-\\sqrt{5}}{2}\\right)^{i+1}=4^{i} F_{i+1}$ so"
+   ]
+  ]
+ },
+ "combinatorics_test_114": {
+  "solution": [
+   [
+    "fixes $g(a)$ So $g$",
+    "fixes $g(a)$. So $g$"
+   ],
+   [
+    "all of the the non-fixed",
+    "all of the non-fixed"
+   ],
+   [
+    "there are \\sum_{m=0}^{k-2}\\binom{k}{m}(k-m-1)$ ! choices, which is \\sum",
+    "there are $\\sum_{m=0}^{k-2}\\binom{k}{m}(k-m-1)!$ choices, which is $\\sum"
+   ],
+   [
+    "points of $f a_{1}, a_{2}",
+    "points of $f$ as $a_{1}, a_{2}"
+   ],
+   [
+    "there are \\phi(2012-k)$",
+    "there are $\\phi(2012-k)$"
+   ],
+   [
+    "for any $f$ there are \\sum",
+    "for any $f$ there are $\\sum"
+   ],
+   [
+    "\\right)$ Modulo 2011",
+    "\\right)$. Modulo 2011"
+   ]
+  ]
+ },
+ "combinatorics_test_116": {
+  "solution": [
+   [
+    "2-by-$n$, rectangle",
+    "2-by-$n$ rectangle"
+   ],
+   [
+    "F_{n-1}+F_{n-1}",
+    "F_{n-1}+F_{n-2}"
+   ],
+   [
+    "(This is not hard to show by induction.)",
+    "(At the right end there is either one vertical domino, leaving a 2-by-$(n-1)$ rectangle, or two horizontal dominoes, leaving a 2-by-$(n-2)$ rectangle.)"
+   ]
+  ]
+ },
+ "combinatorics_test_117": {
+  "solution": [
+   [
+    "must also contain a bishop, and there are 2 ways",
+    "must also contain a bishop; this forces a bishop on $(4,1)$ or $(6,3)$, respectively, and then there are 2 ways"
+   ]
+  ]
+ },
+ "combinatorics_test_122": {
+  "solution": [
+   [
+    "We can have blocks of either 1 or 20s and 1s, and these blocks must be alternating between 0s and 1s.",
+    "Such a sequence consists of blocks of one or two equal digits, and these blocks must alternate between 0s and 1s."
+   ],
+   [
+    "is the same as the number of omino tilings of a $1-b y-n$ rectangle, and we may start each sequence with a 0 or a 1, making $2 F_{n}$ or, in this case, 178 sequences.",
+    "is the same as the number $T_{n}$ of tilings of a $1 \\times n$ rectangle with squares and dominoes. The last tile is a square or a domino, so $T_{n}=T_{n-1}+T_{n-2}$. From $T_{1}=1$ and $T_{2}=2$ this recurrence gives $3,5,8,13,21,34,55$ and $T_{10}=89$. We may start each sequence with a 0 or a 1, making $2 T_{n}$ or, in this case, 178 sequences."
+   ]
+  ]
+ },
+ "combinatorics_test_124": {
+  "solution": [
+   [
+    "the number of permutations \\pi$ of $1,2, \\ldots, n$ such that $f(\\pi)=n$",
+    "the number of permutations $\\pi$ of $1,2, \\ldots, n$ such that $f(\\pi)=n$"
+   ],
+   [
+    "the number of permutations \\pi$ of",
+    "the number of permutations $\\pi$ of"
+   ],
+   [
+    "equal to \\sum_{k=1}^{7} k \\cdot g(k)(7-k)$ !.",
+    "equal to $\\sum_{k=1}^{7} k \\cdot g(k)(7-k)!$."
+   ]
+  ]
+ },
+ "combinatorics_test_128": {
+  "solution": [
+   [
+    "250 If the square in row",
+    "If the square in row"
+   ]
+  ]
+ },
+ "combinatorics_test_131": {
+  "solution": [
+   [
+    "$\\emptyset,\\{a\\},\\{b, c\\},\\{a, b, c\\}$",
+    "$\\emptyset,\\{a\\},\\{b, c\\},\\{a, b, c\\}$ (3)"
+   ],
+   [
+    "\\{a, c\\},\\{b, c\\},\\{a, b, c\\}$ which gives",
+    "\\{a, c\\},\\{b, c\\},\\{a, b, c\\}$ (1) which gives"
+   ],
+   [
+    "\\{a, b\\} .\\{a, b, c\\}",
+    "\\{a, b\\},\\{a, b, c\\}"
+   ],
+   [
+    "a bijection to the collections on the set $S$",
+    "a bijection from the collections on the set $S$"
+   ]
+  ]
+ },
+ "combinatorics_test_140": {
+  "solution": [
+   [
+    "non-empty subsets of $\\{1,2,3,4,5,6,7,8\\}$ have exactly",
+    "non-empty subsets of $\\{1,2, \\ldots, n\\}$ that have exactly"
+   ]
+  ]
+ },
+ "combinatorics_test_141": {
+  "solution": [
+   [
+    "apart, is easy to see",
+    "apart, it is easy to see"
+   ]
+  ]
+ },
+ "combinatorics_test_144": {
+  "solution": [
+   [
+    "89 Let $a_{n}$ be",
+    "Let $a_{n}$ be"
+   ]
+  ]
+ },
+ "combinatorics_test_155": {
+  "solution": [
+   [
+    "$s_{i}=i+1+t_{i}$",
+    "$s_{i}=i-1+t_{i}$"
+   ],
+   [
+    "$a_{n}=\\binom{n}{\\lfloor(n-1) / 2\\rfloor}$.",
+    "$a_{n}=\\binom{n}{\\lfloor(n-1) / 2\\rfloor}$ for $n \\geq 1$."
+   ],
+   [
+    "From this we can solve the above recursion to derive that $a_{n}=\\binom{n}{\\lfloor(n-1) / 2\\rfloor}$ for $n \\geq 1$.",
+    "We claim that $a_{n}=\\binom{n}{\\lfloor(n-1) / 2\\rfloor}$ for $n \\geq 1$. Indeed $a_{1}=1$, and since $a_{2k}+\\cdots+a_{0}=a_{2k+1}$ the recursion reads $a_{2k+2}=2a_{2k+1}-C_{k}$ and $a_{2k+3}=a_{2k+2}+2a_{2k+1}$. If $a_{2k+1}=\\binom{2k+1}{k}$, then $2a_{2k+1}=\\binom{2k+2}{k+1}$, and since $C_{k}=\\binom{2k+2}{k+1}-\\binom{2k+2}{k}$ we get $a_{2k+2}=\\binom{2k+2}{k}$ and $a_{2k+3}=\\binom{2k+2}{k}+\\binom{2k+2}{k+1}=\\binom{2k+3}{k+1}$, as claimed."
+   ],
+   [
+    "Putting $n=42$ gives the answer, after subtracting off the empty set (counted in $a_{0}$).",
+    "Putting $n=42$ gives $\\binom{43}{21}$, and after subtracting off the empty set (counted in $a_{0}$) the answer is $\\binom{43}{21}-1$."
+   ]
+  ]
+ },
+ "combinatorics_test_159": {
+  "solution": [
+   [
+    "eminating from it",
+    "emanating from it"
+   ],
+   [
+    "eminating from the second vertex",
+    "emanating from the second vertex"
+   ],
+   [
+    "$3!\\cdot 2$ ! $/ 2$",
+    "$3!\\cdot 2!/ 2$"
+   ]
+  ]
+ },
+ "combinatorics_test_165": {
+  "solution": [
+   [
+    "and not $1,1,1$ (here",
+    "and not $3,3,3$ (here"
+   ],
+   [
+    "\\left({ }^{3+4-1} 3^{4}\\right)-2=18",
+    "\\binom{3+4-1}{3}-2=18"
+   ],
+   [
+    "are divisible 49.",
+    "are divisible by 49."
+   ]
+  ]
+ },
+ "combinatorics_test_170": {
+  "solution": [
+   [
+    "exactly exactly one",
+    "exactly one"
+   ]
+  ]
+ },
+ "combinatorics_test_172": {
+  "solution": [
+   [
+    "sum to $2002 A, B$, and $C$",
+    "sum to 2002 $A$, $B$, and $C$"
+   ]
+  ]
+ },
+ "combinatorics_test_180": {
+  "solution_until": "Solution 2.",
+  "solution": [
+   [
+    "$2^{n}-x$ are complementary",
+    "$2^{n}-1-x$ are complementary"
+   ],
+   [
+    "$2^{n}-x$'s strings",
+    "$2^{n}-1-x$'s strings"
+   ],
+   [
+    "g\\left(2^{n}-x\\right)$ is simply",
+    "g\\left(2^{n}-1-x\\right)$ is simply"
+   ],
+   [
+    "(or $2^{n}-x$)",
+    "(or $2^{n}-1-x$)"
+   ],
+   [
+    "g\\left(2^{n}-x\\right)$ is $1+",
+    "g\\left(2^{n}-1-x\\right)$ is $1+"
+   ],
+   [
+    "Solution 1. ",
+    ""
+   ]
+  ]
+ },
+ "combinatorics_test_187": {
+  "solution": [
+   [
+    "The solid lines force the dotted lines as described above. ",
+    ""
+   ],
+   [
+    "it is not hard to show that the grid is always colorable.",
+    "the grid is always colorable: a closed loop through the regions crosses a number of segments with the same parity as the sum of the degrees of the vertices inside it, which is even, so we may color each region by the parity of the number of segments crossed on the way from a fixed region."
+   ]
+  ]
+ },
+ "combinatorics_test_198": {
+  "solution": [
+   [
+    "For any permutation that has cycle type $2+3+3$, let",
+    "For any permutation that has cycle type $2+2+2+2$, let the 2-cycles be $(a\\,b),(c\\,d),(e\\,f),(g\\,h)$, and consider the tree with edges between $a$ and $b, c, e, g$ and between $b$ and $d, f, h$. Again $\\sigma$ is an automorphism of this tree. For any permutation that has cycle type $2+3+3$, let"
+   ],
+   [
+    "is not $2+2+3,8",
+    "is not $2+3+3,8"
+   ],
+   [
+    "with cycle type $2+2+3$ is",
+    "with cycle type $2+3+3$ is"
+   ],
+   [
+    "Let the other two cycle consist",
+    "Let the other two-cycle consist"
+   ]
+  ]
+ },
+ "combinatorics_test_200": {
+  "solution": [
+   [
+    "(rounded down)",
+    "(rounded up for one half and down for the other)"
+   ]
+  ]
+ },
+ "combinatorics_test_201": {
+  "solution_until": "A simple generating functions argument is also possible."
+ },
+ "combinatorics_test_209": {
+  "solution": [
+   [
+    "the top ball in the first column",
+    "the top red square in the first column"
+   ],
+   [
+    "So $f(1)=0$ and $f(2)=1$.",
+    "So $f(1)=0$ and $f(2)=1$, and we set $f(0)=1$."
+   ],
+   [
+    "in the third column. and",
+    "in the third column, and"
+   ],
+   [
+    "two other, (or the same one twice in a 2-cycle)",
+    "two others (or the same one twice in a 2-cycle)"
+   ]
+  ]
+ },
+ "combinatorics_test_210": {
+  "solution": [
+   [
+    "\\sigma\\left(a_{i}\\right)=\\sigma\\left(a_{i+1}\\right)",
+    "\\sigma\\left(a_{i}\\right)=a_{i+1}"
+   ],
+   [
+    "first we swap $a_{1}$ and $a_{2}$. Now,",
+    "first we swap $a_{1}$ and $a_{2}$, which puts $a_{1}$ in its place and leaves the cycle $\\left(a_{2} \\cdots a_{k}\\right)$, and we continue in the same way. Now,"
+   ],
+   [
+    "to turn $\\sigma$ into the identity permutation. Thus,",
+    "to turn $\\sigma$ into the identity permutation. Conversely, each transposition changes the number of cycles by exactly 1, and the identity has $n$ cycles, so at least $n-g(\\sigma)$ transpositions are needed. Thus,"
+   ]
+  ]
+ },
+ "combinatorics_test_212": {
+  "solution": [
+   [
+    "the line $x-2.021$",
+    "the line $y=x-2.021$"
+   ]
+  ]
+ },
+ "combinatorics_test_213": {
+  "solution": [
+   [
+    "(i) is 1234 3412 while (iv) is 1234 In (iv), switch",
+    "(i) is 1234 / 3412 while (iv) is 1234 / 4321 (rows separated by a slash). In (iv), switch"
+   ],
+   [
+    "it becomes \\section*{1243} 3421 Now,",
+    "it becomes 1243 / 3421. Now,"
+   ]
+  ]
+ },
+ "combinatorics_test_214": {
+  "solution": [
+   [
+    "$8+2,8+6,8+6$",
+    "$8+2,8+4,8+6$"
+   ],
+   [
+    "if $a+b$ composite",
+    "if $a+b$ is composite"
+   ]
+  ]
+ },
+ "combinatorics_test_218": {
+  "solution": [
+   [
+    "all $n \\geq 55$",
+    "all $n \\geq 56$"
+   ],
+   [
+    "Consider the above arrangement after removing the numbers not in $\\bar{S}$.",
+    "Arrange the 28 numbers of this last set in a triangle by placing $9 j+i$ (for $0 \\leq j \\leq 6$ and $1 \\leq i \\leq 7-j$) at the point $(2 i+j, j+2)$, so that $k-9$ and $k-8$ lie diagonally below $k$, to its left and right. Consider this arrangement after removing the numbers not in $\\bar{S}$."
+   ],
+   [
+    "and lying above the $x$-axis: from the modified version of the above diagram, a unique path passes through the top items left in each column.",
+    "and never going below the $x$-axis: from the modified version of the above arrangement, a unique path passes through the top items left in each column (and has height 0 or 1 in the columns with no items left)."
+   ],
+   [
+    " (Incidentally, 16 choose 8 was computed in an earlier problem.)",
+    ""
+   ],
+   [
+    "from each position in the figure. One works right to left, obtaining the following: One can exploit symmetry and, having determined the middle column, sum",
+    "from each position. One works right to left. One can exploit symmetry and, having determined the middle column $x=8$, sum"
+   ],
+   [
+    "14^{2}=1430$",
+    "14^{2}=1430$."
+   ],
+   [
+    "$k \\in \\bar{S} \\Longrightarrow k-8, k-9 \\in \\bar{S}$",
+    "$k \\in \\bar{S} \\Longrightarrow k-8, k-9 \\in \\bar{S}$ for $k \\geq 8$"
+   ]
+  ]
+ },
+ "combinatorics_test_220": {
+  "solution": [
+   [
+    "We claim that there exist the problem conditions",
+    "We claim that the problem conditions"
+   ],
+   [
+    "$p(x, y) \\geq-c$",
+    "$f(x, y) \\geq-c$"
+   ],
+   [
+    "by picking $c_{i_{k}, j_{k}}=\\lambda_{k}$ and",
+    "by picking $c_{i_{k}, j_{k}}=\\lambda_{k}$ (or any positive number if $\\lambda_{k}=0$) and"
+   ]
+  ]
+ },
+ "combinatorics_test_224": {
+  "solution": [
+   [
+    "$A B C$ is be followed",
+    "$A B C$ can be followed"
+   ]
+  ]
+ },
+ "combinatorics_test_228": {
+  "solution": [
+   [
+    "From the diagram below we see the recursion",
+    "Consider the first vertical line, at distance $k$ from the left side, that does not cut any domino ($k$ must be even). If $k=2$, there are 3 ways to tile the part to its left. If $k \\geq 4$, there are exactly 2 ways: one vertical domino in the first column and one in the $k$-th column, both touching the same long side of the rectangle, and all other dominoes horizontal. This gives the recursion"
+   ]
+  ]
+ },
+ "combinatorics_test_237": {
+  "solution": [
+   [
+    "the 41 move nine times or less, we",
+    "the 41 move nine times or less in the first 19 moves, we"
+   ],
+   [
+    "\\binom{20}{11}+\\binom{20}{11}+",
+    "\\binom{20}{11}+\\binom{20}{12}+"
+   ]
+  ]
+ },
+ "combinatorics_test_239": {
+  "solution": [
+   [
+    "\\frac{67.53}{100}",
+    "\\frac{67 \\cdot 53}{100}"
+   ],
+   [
+    "each two adjacent block is",
+    "each two adjacent blocks is"
+   ],
+   [
+    "below average transition into",
+    "below average transitions into"
+   ]
+  ]
+ },
+ "combinatorics_test_240": {
+  "solution": [
+   [
+    "it is not enough to each 23 edges",
+    "it is not enough to reach 23 edges"
+   ],
+   [
+    "In this case at least three of \\(7,8,9,10\\) must not be connected to each other",
+    "If one of \\(2,3,4,5,6\\) is connected to three of \\(7,8,9,10\\), then these three must not be connected to each other"
+   ],
+   [
+    "(The case where \\(2,3,4,5,6\\) can connect to two or less of \\(7,8,9,10\\) can be easily ruled out.)",
+    "(If instead each of \\(2,3,4,5,6\\) is connected to at most two of \\(7,8,9,10\\), there are at most \\(5+5 \\cdot 2+4=19\\) edges, since a triangle-free graph on 4 vertices has at most 4 edges.)"
+   ]
+  ]
+ },
+ "combinatorics_test_246": {
+  "solution": [
+   [
+    "to be make here",
+    "to be made here"
+   ]
+  ]
+ },
+ "combinatorics_test_248": {
+  "solution": [
+   [
+    "tertiary representation",
+    "ternary representation"
+   ]
+  ]
+ },
+ "combinatorics_test_249": {
+  "solution": [
+   [
+    "$x_{1}+x_{2}+x_{3}+x_{4}=23$",
+    "$(x_{1}+1)+(x_{2}+1)+(x_{3}+1)+(x_{4}+1)=23$"
+   ]
+  ]
+ },
+ "combinatorics_test_250": {
+  "solution": [
+   [
+    "consisting of $M$ s and $O$ where",
+    "consisting of $M$ s and $O$ s where"
+   ]
+  ]
+ },
+ "combinatorics_test_260": {
+  "solution": [
+   [
+    "\\text{LRRLRLLLRRRRL}",
+    "\\text{LRRLRLLLRRRL}"
+   ],
+   [
+    "has minimum prefix sum is $k$",
+    "has minimum prefix sum $-k$"
+   ]
+  ]
+ },
+ "combinatorics_test_264": {
+  "solution": [
+   [
+    "The final empty cell can be filled with a 1,2, or 3, for a total of 3 ways.",
+    "The two cells of the row with record 3 that lie in the columns of the 4 and the 5 must contain numbers at most 3, not both less than 3, so they can be filled in $3^{2}-2^{2}=5$ ways."
+   ]
+  ]
+ },
+ "combinatorics_test_268": {
+  "solution": [
+   [
+    "an circular permutation",
+    "a circular permutation"
+   ],
+   [
+    "p_{10}=\\frac{13}{90}$$",
+    "p_{10}=\\frac{13}{90}.$$ Hence $a=13$, $b=90$ and $100 a+b=1390$."
+   ]
+  ]
+ },
+ "combinatorics_test_271": {
+  "solution": [
+   [
+    "then 3 we must have",
+    "then we must have"
+   ]
+  ]
+ },
+ "combinatorics_test_274": {
+  "solution": [
+   [
+    "it is impossible for have four vertices in the heptagon",
+    "it is impossible to have four vertices in the heptagon"
+   ],
+   [
+    "This is a total of total of",
+    "This is a total of"
+   ],
+   [
+    "Thus, it is impossible to have four vertices in the heptagon of one color because it is impossible for all subsets of three vertices to form a valid scalene triangle.",
+    "Thus, it is impossible to have four vertices in the heptagon of one color: three of them would be, up to symmetry, $1,2,4$, and adding $3$, $5$, $6$ or $7$ creates the isosceles triangle $\\{1,2,3\\}$, $\\{1,2,5\\}$, $\\{2,4,6\\}$ or $\\{7,1,2\\}$, respectively."
+   ]
+  ]
+ },
+ "combinatorics_test_281": {
+  "solution": [
+   [
+    "there are 31 's in $L_{1}$",
+    "there are three 1's in $L_{1}$"
+   ],
+   [
+    "there are 21 's in $L_{1}$",
+    "there are two 1's in $L_{1}$"
+   ],
+   [
+    "choose the 21 's in $L_{1}$",
+    "choose the two 1's in $L_{1}$"
+   ],
+   [
+    "there are 31 's in $L_{2}$",
+    "there are three 1's in $L_{2}$"
+   ],
+   [
+    "there are 21 's, then we can pick the 21 's",
+    "there are two 1's, then we can pick the two 1's"
+   ],
+   [
+    "total $f^{\\prime}$ 's",
+    "total functions $f$"
+   ]
+  ]
+ },
+ "combinatorics_test_284": {
+  "solution": [
+   [
+    "belong to level 2 and so on).",
+    "belong to level 2 and so on."
+   ],
+   [
+    "We already know that every 3-level",
+    "We already know that for every 3-level"
+   ],
+   [
+    "automorphisms preserving vertices of level $n-3$",
+    "automorphisms preserving vertices of level $n-2$"
+   ],
+   [
+    "at least $2^{2 n-3}$ such",
+    "at least $2^{2^{n-3}}$ such"
+   ],
+   [
+    "a colouring of $k$-level tree a colouring admitting",
+    "a colouring of the $k$-level tree admitting"
+   ],
+   [
+    "colours of their descendant.",
+    "colours of their descendants."
+   ],
+   [
+    "exchanging these two vertices",
+    "exchanging these two descendants"
+   ],
+   [
+    "and $A$ to itself.",
+    "and $A_{1}$ to itself."
+   ],
+   [
+    "for $X=A$ the condition holds",
+    "for $X=A_{1}$ the condition holds"
+   ]
+  ]
+ },
+ "combinatorics_test_288": {
+  "solution": [
+   [
+    ". this gives",
+    ". This gives"
+   ],
+   [
+    "since if one of $b_{2}, b_{3}, b_{4}, b_{5}$ is zero, then one of the adjacent term to this zero term must also be zero.",
+    "if one of $b_{2}, b_{3}, b_{4}, b_{5}$ is zero, then one of the terms adjacent to this zero term must also be zero."
+   ]
+  ]
+ },
+ "combinatorics_test_290": {
+  "solution": [
+   [
+    "as $\\pm 2^{k_{2}}\\left(2^{k_{1} k_{2}} \\pm 1\\right)",
+    "as $\\pm 2^{k_{2}}\\left(2^{k_{1}-k_{2}} \\pm 1\\right)"
+   ],
+   [
+    "factorization $2^{k_{2}}\\left(2^{k_{1} k_{2}} \\pm 1\\right)$",
+    "factorization $2^{k_{2}}\\left(2^{k_{1}-k_{2}} \\pm 1\\right)$"
+   ],
+   [
+    "so there is no path of three steps.",
+    "so there is no path of three steps (nor a shorter one, since writing $2^{k}=2^{k+1}-2^{k}$ would turn it into a sum of three such terms)."
+   ]
+  ]
+ },
+ "combinatorics_test_296": {
+  "solution": [
+   [
+    "so it remains to show that $s=20$ is not possible.",
+    "so it remains to show that $s=20$ is not possible (a smaller $s$ could be raised to 20 by extra presses of p, which do not decrease $r$)."
+   ]
+  ]
+ },
+ "combinatorics_test_297": {
+  "solution": [
+   [
+    "$a_{n}=b_{n-1}$ for all $n \\geq 0$",
+    "$a_{n}=b_{n-1}$ for all $n \\geq 1$"
+   ]
+  ]
+ },
+ "combinatorics_test_301": {
+  "solution": [
+   [
+    "we see that in half of them satisfy",
+    "we see that half of them satisfy"
+   ]
+  ]
+ },
+ "combinatorics_test_306": {
+  "solution": [
+   [
+    "$A=-\\frac{1}{3}$",
+    "$A=\\frac{1}{3}$"
+   ]
+  ]
+ },
+ "combinatorics_test_311": {
+  "solution": [
+   [
+    "So we have a total of $6561+2187=8748$ choices in this case.",
+    "Two 0s are impossible: each 0 is the units digit of its own two-digit number, and two such numbers already use all 4 digits, leaving none for the third number.\n\nSo we have a total of $6561+2187=8748$ choices in this case."
+   ]
+  ]
+ },
+ "combinatorics_test_313": {
+  "solution": [
+   [
+    "respectively and \\binom{5}{2}",
+    "respectively and $\\binom{5}{2}"
+   ]
+  ]
+ },
+ "combinatorics_test_315": {
+  "solution": [
+   [
+    "Hence there are most 12 squares",
+    "Hence there are at most 12 squares"
+   ],
+   [
+    "which forces the rightmost three squares in the second row to be colored red.",
+    "so the second row has at most one red square in the first three columns; it therefore contains the last two squares and exactly one of the first three, and after permuting the first three columns we may assume that the rightmost three squares in the second row are colored red."
+   ]
+  ]
+ },
+ "combinatorics_test_322": {
+  "solution": [
+   [
+    "(-1-1)",
+    "(-1,-1)"
+   ],
+   [
+    "Assume that is belongs to Gondor",
+    "Assume that it belongs to Gondor"
+   ]
+  ]
+ },
+ "combinatorics_test_329": {
+  "solution": [
+   [
+    "(So we want a 4-free subset of",
+    "(So we want a 10-free subset of"
+   ]
+  ]
+ },
+ "combinatorics_test_335": {
+  "solution": [
+   [
+    "all red or all blue",
+    "all red or all maroon"
+   ],
+   [
+    "either two red and one blue, or two blue and one red",
+    "either two red and one maroon, or two maroon and one red"
+   ],
+   [
+    "must be two blue and one red",
+    "must be two maroon and one red"
+   ],
+   [
+    "an all blue row",
+    "an all maroon row"
+   ],
+   [
+    "monochromatic rectangle This",
+    "monochromatic rectangle. This"
+   ]
+  ]
+ },
+ "combinatorics_test_337": {
+  "solution": [
+   [
+    "is equal the sum",
+    "is equal to the sum"
+   ]
+  ]
+ },
+ "combinatorics_test_340": {
+  "solution_until": "Alternatively, we can also solve",
+  "solution": [
+   [
+    "\\frac{\\binom{5}{1}\\binom{5}{2}}{2}",
+    "\\frac{\\binom{5}{1}\\binom{4}{2}}{2}"
+   ],
+   [
+    "・ $a \\sim a$",
+    "- $a \\sim a$"
+   ]
+  ]
+ },
+ "combinatorics_test_342": {
+  "solution_until": "Alternatively, since"
+ },
+ "combinatorics_test_343": {
+  "solution": [
+   [
+    "degree \\geq 3.",
+    "degree $\\geq 3$."
+   ],
+   [
+    "We can achieve $b=1004$ with the following graph:",
+    "We can achieve $b=1004$ by taking a path of 1006 cities and joining one extra city to each of its 1004 inner cities; this uses $1006+1004=2010$ cities, and each inner city has degree 3."
+   ]
+  ]
+ },
+ "combinatorics_test_355": {
+  "solution": [
+   [
+    "make each dot appear twice",
+    "make each dot appear an even number of times"
+   ]
+  ]
+ },
+ "combinatorics_test_357": {
+  "solution": [
+   [
+    "of length $201,11,10$, we find",
+    "of length 2, namely $01,11,10$, we find"
+   ]
+  ]
+ },
+ "combinatorics_test_360": {
+  "solution": [
+   [
+    "0 \\leq a_{1} \\leq a_{1}$",
+    "0 \\leq a_{1} \\leq a_{2}$"
+   ],
+   [
+    "desired property, \\section*{Guts Round} correspond",
+    "desired property correspond"
+   ],
+   [
+    "so the sequence $S_{0}, \\ldots, S_{1}$",
+    "so the sequence $S_{0}, \\ldots, S_{5}$"
+   ],
+   [
+    "see that if $S_{0}, \\ldots, S_{1}$",
+    "see that if $S_{0}, \\ldots, S_{5}$"
+   ]
+  ]
+ },
+ "combinatorics_test_361": {
+  "solution": [
+   [
+    "possbilities",
+    "possibilities"
+   ]
+  ]
+ },
+ "combinatorics_test_363": {
+  "solution": [
+   [
+    "In the diagram, if",
+    "In this tree, if"
+   ]
+  ]
+ },
+ "combinatorics_test_366": {
+  "solution": [
+   [
+    "tree with 16 leaves",
+    "tree with 1024 leaves"
+   ],
+   [
+    "all of the it can go",
+    "all of it can go"
+   ]
+  ]
+ },
+ "combinatorics_test_367": {
+  "solution": [
+   [
+    "there are \\binom{25}{6} ways",
+    "there are $\\binom{25}{6}$ ways"
+   ],
+   [
+    "Surprisingly, \\binom{25}{6} is",
+    "Surprisingly, $\\binom{25}{6}$ is"
+   ]
+  ]
+ },
+ "combinatorics_test_374": {
+  "solution_until": "Solution 2:",
+  "solution": [
+   [
+    "(doing anything else would prevent you from visiting every point).",
+    "(doing anything else would prevent you from visiting every point). On the last move only one point is left, so just the first $n-2$ moves have two options."
+   ],
+   [
+    "Solution 1: ",
+    ""
+   ]
+  ]
+ },
+ "combinatorics_test_375": {
+  "solution": [
+   [
+    "All cycles lengths",
+    "All cycle lengths"
+   ]
+  ]
+ },
+ "combinatorics_test_378": {
+  "solution": [
+   [
+    "Since $i \\in\\{1,2\\}$",
+    "Since $a_{i} \\in\\{1,2\\}$"
+   ],
+   [
+    "the first digit of $m$ is",
+    "the first digit of $a$ is"
+   ]
+  ]
+ },
+ "combinatorics_test_380": {
+  "solution": [
+   [
+    "number of up rights",
+    "number of up runs"
+   ],
+   [
+    "For each possible pair of numbers of up runs and right runs, we have two choices of which type of run is first.",
+    "If the numbers of up runs and right runs are equal, we have two choices of which type of run is first; if they differ by one, the more numerous type must come first, and we have two choices of which type is the more numerous."
+   ]
+  ]
+ },
+ "combinatorics_test_381": {
+  "solution": [
+   [
+    "the total number of such sums, ignoring the reduced condition, is $\\binom{13}{9}=714$",
+    "the total number of such nonempty sums, ignoring the reduced condition, is $\\binom{13}{9}-1=714$"
+   ]
+  ]
+ },
+ "combinatorics_test_385": {
+  "solution": [
+   [
+    "$p, q$, s (which satisfy",
+    "$p, q, s$ (which satisfy"
+   ]
+  ]
+ },
+ "combinatorics_test_392": {
+  "solution": [
+   [
+    "the field \\mathbb{F}_3 of",
+    "the field $\\mathbb{F}_3$ of"
+   ],
+   [
+    "with the \\mathbb{F}_3-vector space \\mathbb{F}_3^E generated",
+    "with the $\\mathbb{F}_3$-vector space $\\mathbb{F}_3^E$ generated"
+   ],
+   [
+    "let \\mathbb{F}_3^F$ be the \\mathbb{F}_3-vector",
+    "let $\\mathbb{F}_3^F$ be the $\\mathbb{F}_3$-vector"
+   ],
+   [
+    "approaches to this step; for instance, see the following remark.)",
+    "approaches to this step.)"
+   ],
+   [
+    "an element of \\mathbb{F}_3^E whose",
+    "an element of $\\mathbb{F}_3^E$ whose"
+   ],
+   [
+    "given vector of \\mathbb{F}_3^F$",
+    "given vector of $\\mathbb{F}_3^F$"
+   ],
+   [
+    "The vectors in \\mathbb{F}_3^F$",
+    "The vectors in $\\mathbb{F}_3^F$"
+   ],
+   [
+    "components of $f_1,\\dots,f_{19}$ have the same sum as the components of $f_{2},\\dots,f_{20}$",
+    "components of $f_1,f_3,\\dots,f_{19}$ have the same sum as the components of $f_2,f_4,\\dots,f_{20}$"
+   ],
+   [
+    "subspace of \\mathbb{F}_3^F$",
+    "subspace of $\\mathbb{F}_3^F$"
+   ],
+   [
+    "elements of \\mathbb{F}_3^F$",
+    "elements of $\\mathbb{F}_3^F$"
+   ],
+   [
+    "\\emph{different}",
+    "different"
+   ]
+  ]
+ },
+ "geometry_test_15": {
+  "solution": [
+   [
+    "Hence, the smallest positive number \\(\\lambda\\) is:",
+    "Equality is attained: place 4 of the points at each vertex of an equilateral triangle of side 1. Then \\(3 \\cdot 4 \\cdot 4 = 48\\) pairs are at distance 1 and all other pairs are at distance 0, so \\(\\sigma = 48\\).\n\nHence, the smallest positive number \\(\\lambda\\) is:"
+   ],
+   [
+    "By the Universal Covering Problem, we can cover",
+    "By Jung's theorem, we can cover"
+   ],
+   [
+    "The answer is: \\boxed{48}.",
+    "The answer is $48$."
+   ]
+  ]
+ },
+ "geometry_test_16": {
+  "solution": [
+   [
+    "\\frac{1}{2} PR \\cdot QR \\sin(\\angle QRK + \\angle KRP)",
+    "\\frac{1}{2} PR \\cdot PQ \\sin(\\angle RPK + \\angle KPQ)"
+   ],
+   [
+    "\\frac{1}{2} PR \\cdot QR \\sin(\\angle KBA + \\angle KCA)",
+    "\\frac{1}{2} PR \\cdot PQ \\sin(\\angle KBA + \\angle KCA)"
+   ],
+   [
+    "To find \\(t\\), we use the fact that \\(AC = \\sqrt{291 + 60 \\sqrt{6}} t\\).",
+    "To find \\(t\\), rotate by \\(60^\\circ\\) about \\(C\\) so that \\(B \\to A\\) and \\(K \\to K'\\). Then \\(KK' = CK = 10t\\), \\(AK' = BK = 19t\\) and \\(AK = 11t\\), so \\(\\cos \\angle AKK' = \\frac{100 + 121 - 361}{220} = -\\frac{7}{11}\\) and \\(\\sin \\angle AKK' = \\frac{6\\sqrt{2}}{11}\\). Since \\(D, E, F\\) lie on the sides, \\(DEF\\), and hence the similar triangle \\(PQR\\), has the same orientation as \\(ABC\\), so \\(K\\) lies inside the circumcircle of \\(ABC\\) and \\(\\cos \\angle AKC = \\cos(\\angle AKK' + 60^\\circ) = -\\frac{7 + 6\\sqrt{6}}{22}\\). By the law of cosines \\(AC^2 = (100 + 121)t^2 + 10(7 + 6\\sqrt{6})t^2 = (291 + 60\\sqrt{6})t^2\\), so \\(AC = \\sqrt{291 + 60 \\sqrt{6}} t\\)."
+   ],
+   [
+    "Next, we calculate \\([PQR]\\):",
+    "Next, we calculate \\([PQR]\\). Here \\(K\\) lies outside \\(\\triangle ABC\\), just beyond side \\(AC\\), so angles and areas are directed: \\(\\angle KPQ=\\angle KCA\\) and \\([CKA]\\) are negative, and \\([BKC]+[CKA]+[AKB]=[ABC]\\) still holds:"
+   ],
+   [
+    "\\[\n\\begin{align*}\n[PQR] &= \\frac{1}{2} PR",
+    "\\[\n\\begin{aligned}\n[PQR] &= \\frac{1}{2} PR"
+   ],
+   [
+    "CK^2 - BC^2).\n\\end{align*}",
+    "CK^2 - BC^2).\n\\end{aligned}"
+   ],
+   [
+    "\\[\n\\begin{align*}\n[PQR] &= \\frac{1}{8}",
+    "\\[\n\\begin{aligned}\n[PQR] &= \\frac{1}{8}"
+   ],
+   [
+    "40 \\sqrt{6}}.\n\\end{align*}",
+    "40 \\sqrt{6}}.\n\\end{aligned}"
+   ],
+   [
+    "so angles and areas are directed: ",
+    "so angles and areas are taken with a sign (positive when they lie as they would for \\(K\\) inside the triangle, negative otherwise): "
+   ]
+  ]
+ },
+ "geometry_test_82": {
+  "solution": [
+   [
+    "$B Y=2 \\sqrt{5} . Y$ is the midpoint",
+    "$B Y=2 \\sqrt{5}$. $Y$ is the midpoint"
+   ]
+  ]
+ },
+ "geometry_test_88": {
+  "solution": [
+   [
+    "Let \\(DEGF\\) denote the small square that shares a side with \\(AB\\), where \\(D\\) and \\(E\\) lie on \\(AB\\).",
+    "Let \\(PEGF\\) denote the small square that has a side on \\(AB\\), where \\(P\\) and \\(E\\) lie on \\(AB\\)."
+   ],
+   [
+    "the center of \\(DEGF\\)",
+    "the center of \\(PEGF\\)"
+   ]
+  ]
+ },
+ "geometry_test_89": {
+  "solution": [
+   [
+    "the two spheres become the incentre and the excentre of",
+    "the two spheres become the incircle and the excircle (opposite to $A$) of"
+   ],
+   [
+    "spheres with $E$ must",
+    "spheres with $\\mathcal{E}$ must"
+   ],
+   [
+    " $\\qquad$",
+    ""
+   ]
+  ]
+ },
+ "geometry_test_98": {
+  "solution": [
+   [
+    "and $BD=z$",
+    "and $BE=z$"
+   ]
+  ]
+ },
+ "geometry_test_105": {
+  "solution": [
+   [
+    "cirumcenter",
+    "circumcenter"
+   ]
+  ]
+ },
+ "geometry_test_111": {
+  "solution": [
+   [
+    "\\theta \\leq \\pi$",
+    "\\theta<\\frac{\\pi}{2}$"
+   ]
+  ]
+ },
+ "geometry_test_115": {
+  "solution": [
+   [
+    "and since all $k$ are clearly attainable, the smallest possible value of $n$ is 45.",
+    "so $45 \\mid n$. For $n=45$ we need $k=7$, which is attainable: choose two sides that leave arcs of 25 and 18 sides between them ($25+18=43=n-2$ and $25-18=7$). So the smallest possible value of $n$ is 45."
+   ]
+  ]
+ },
+ "geometry_test_116": {
+  "solution": [
+   [
+    "\\left(\\frac{2 \\cdot 3}{[A B C]^{2}}\\right)=",
+    "\\left(\\frac{2 \\cdot 3 \\cdot 4}{4[A B C]}\\right)^{2}="
+   ]
+  ]
+ },
+ "geometry_test_117": {
+  "solution": [
+   [
+    "the reflection of the midpoint $M$ of arc",
+    "the reflection $M^{\\prime}$ over $B C$ of the midpoint $M$ of arc"
+   ],
+   [
+    "not containing $A$ over $B C$ lies on",
+    "not containing $A$ lies on"
+   ]
+  ]
+ },
+ "geometry_test_125": {
+  "solution": [
+   [
+    "isoceles",
+    "isosceles"
+   ]
+  ]
+ },
+ "geometry_test_127": {
+  "solution": [
+   [
+    "\\frac{4}{b} b",
+    "\\frac{4}{5} b"
+   ],
+   [
+    "+n(-8,0)+p(0,-6)",
+    "+n(0,-6)+p(-8,0)"
+   ],
+   [
+    "for some $m+n+p=1$",
+    "for some $m, n, p \\geq 0$ with $m+n+p=1$"
+   ]
+  ]
+ },
+ "geometry_test_128": {
+  "solution": [
+   [
+    "which by a straightforward calculation $19 / 88$ the area of",
+    "which by a straightforward calculation is $19 / 88$ of the area of"
+   ]
+  ]
+ },
+ "geometry_test_141": {
+  "solution": [
+   [
+    "The key observation that,",
+    "The key observation is that,"
+   ]
+  ]
+ },
+ "geometry_test_154": {
+  "solution": [
+   [
+    "If remains to evaluate",
+    "It remains to evaluate"
+   ],
+   [
+    "\\lim _{m \\rightarrow \\infty} \\frac{\\left(\\frac{3 n+1}{e}\\right)^{3 n+1} \\cdot \\sqrt{2 \\pi(3 n+1)}}{\\left(\\frac{3 n}{e}\\right)^{3 n} \\sqrt{(2 \\pi n)^{3}}} =\\lim _{m \\rightarrow \\infty} \\frac{(3 n+1) \\sqrt{3}}{2 \\pi n e}\\left(\\frac{3 n+1}{3 n}\\right)^{3 n}",
+    "\\lim _{m \\rightarrow \\infty} \\frac{\\left(\\frac{3 m+1}{e}\\right)^{3 m+1} \\cdot \\sqrt{2 \\pi(3 m+1)}}{\\left(\\frac{3 m}{e}\\right)^{3 m} \\sqrt{(2 \\pi m)^{3}}} =\\lim _{m \\rightarrow \\infty} \\frac{(3 m+1) \\sqrt{3}}{2 \\pi m e}\\left(\\frac{3 m+1}{3 m}\\right)^{3 m}"
+   ]
+  ]
+ },
+ "geometry_test_155": {
+  "solution": [
+   [
+    "asterik",
+    "asterisk"
+   ],
+   [
+    "It maps $A B C$ to the nine-point circle",
+    "It maps the circumcircle of $A B C$ to the nine-point circle"
+   ]
+  ]
+ },
+ "geometry_test_156": {
+  "solution": [
+   [
+    "(2,4,4),(3,3,4)$",
+    "(2,4,4),(3,3,4)$, so there are 8 non-congruent triangles."
+   ]
+  ]
+ },
+ "geometry_test_158": {
+  "solution": [
+   [
+    "$\\omega$ turns into a horizontal line",
+    "The circle $\\omega$ of the problem passes through the origin (by symmetry it touches the $x$-axis there), so it turns into a horizontal line"
+   ]
+  ]
+ },
+ "geometry_test_161": {
+  "solution": [
+   [
+    "chops of a fraction",
+    "chops off a fraction"
+   ]
+  ]
+ },
+ "geometry_test_162": {
+  "solution": [
+   [
+    "rightisosceles",
+    "right isosceles"
+   ],
+   [
+    "by Pythagorean's theorem",
+    "by the Pythagorean theorem"
+   ]
+  ]
+ },
+ "geometry_test_166": {
+  "solution": [
+   [
+    "parallel to \\overline{A D}$",
+    "parallel to $\\overline{A D}$"
+   ],
+   [
+    "intersecting \\overline{A B}$",
+    "intersecting $\\overline{A B}$"
+   ],
+   [
+    "and \\overline{C D}$",
+    "and $\\overline{C D}$"
+   ]
+  ]
+ },
+ "geometry_test_169": {
+  "solution": [
+   [
+    "the midpoints of six edges of the cube, as illustrated; for example, this",
+    "the midpoints of six edges of the cube; for example, this"
+   ]
+  ]
+ },
+ "geometry_test_172": {
+  "solution": [
+   [
+    "\\left(2^{250}\\right)^{4} \\cdot 256 \\equiv 1^{4} \\cdot 5=5",
+    "\\left(2^{250}\\right)^{8} \\cdot 256 \\equiv 1^{8} \\cdot 5=5"
+   ],
+   [
+    "(assuming that $P_{0}$ is never at the origin, or equivalently, $2^{n} \\theta$ is",
+    "(assuming that $P_{n}$ is never at the origin, or equivalently, $2^{n} \\theta_{0}$ is"
+   ]
+  ]
+ },
+ "geometry_test_178": {
+  "solution": [
+   [
+    "we get the above diagram.",
+    "we get two intersecting lines, where the projection of each $P_{i+1}$ is the foot of the perpendicular from the projection of $P_{i}$ to the other line."
+   ],
+   [
+    "\\sqrt{25-h^{2}}, \\sqrt{9-h^{2}}$, and $\\sqrt{4-h^{2}}$",
+    "\\sqrt{25-h^{2}}, \\sqrt{9-h^{2}}, \\sqrt{4-h^{2}}$"
+   ]
+  ]
+ },
+ "geometry_test_189": {
+  "solution": [
+   [
+    "$\\frac{1}{2}+\\frac{\\sqrt{93}}{6}$. Let $h$ be the height",
+    "Let $h$ be the height"
+   ]
+  ]
+ },
+ "geometry_test_190": {
+  "solution_until": "Solution 2.",
+  "solution": [
+   [
+    " An overview of the projective background behind the (Dual) Desargues Involution Theorem can be found here: https://www.scribd.com/document/384321704/Desargues-Involution-Theorem, and a proof can be found at https://www2.washjeff.edu/users/mwoltermann/Dorrie/63.pdf.",
+    ""
+   ],
+   [
+    "\\angle U P V=90$",
+    "\\angle U P V=90^{\\circ}$"
+   ],
+   [
+    "Solution 1. ",
+    ""
+   ]
+  ]
+ },
+ "geometry_test_197": {
+  "solution": [
+   [
+    "\\frac{9^{2}-17^{2}-10^{2}}{2 \\cdot 9 \\cdot 17}=-\\frac{15}{17}",
+    "\\frac{9^{2}+17^{2}-10^{2}}{2 \\cdot 9 \\cdot 17}=\\frac{15}{17}"
+   ],
+   [
+    "is obtuse, The area",
+    "is obtuse. The area"
+   ]
+  ]
+ },
+ "geometry_test_201": {
+  "solution": [
+   [
+    "is isosceles with \\(A L=A K\\), so \\(A K\\) is also tangent",
+    "is isosceles with \\(A L=K L\\), so \\(K L\\) is also tangent"
+   ]
+  ]
+ },
+ "geometry_test_202": {
+  "solution": [
+   [
+    "The half of this parallelogram lying inside triangle $D A B$",
+    "The part of this parallelogram lying inside triangle $D A B$"
+   ]
+  ]
+ },
+ "geometry_test_204": {
+  "solution": [
+   [
+    "$\\angle CAP=\\angle BAP$",
+    "$\\angle CAP=\\angle ABP$"
+   ],
+   [
+    "\\overline{AO})$ In other words",
+    "\\overline{AO}$). In other words"
+   ]
+  ]
+ },
+ "geometry_test_210": {
+  "solution": [
+   [
+    "$A$-excenter",
+    "$A$-excircle"
+   ]
+  ]
+ },
+ "geometry_test_212": {
+  "solution": [
+   [
+    "As the area of this projection is $16 \\pi, b=4$.",
+    "Every circular projection has radius $b$: its plane contains a direction in the plane of the axes $a, b$, where the half-width is at most $b$, and a direction in the plane of the axes $b, c$, where it is at least $b$. As the area of the given circular projection is $16 \\pi$, $b=4$."
+   ],
+   [
+    "Every circular projection has radius $b$: its plane contains a direction in the plane of the axes $a, b$, where the half-width is at most $b$, and a direction in the plane of the axes $b, c$, where it is at least $b$. As the area of the given circular projection is $16 \\pi$, $b=4$.",
+    "All circular projections of $E$ have the same area, which is $16 \\pi$, so $b=4$."
+   ],
+   [
+    "All circular projections of $E$ have the same area, which is $16 \\pi$, so $b=4$.",
+    "All circular projections of $E$ have the same area: if the projections onto planes $q$ and $q^{\\prime}$ are circles of radii $r$ and $r^{\\prime}$, take a direction parallel to both planes; the half-width of $E$ in this direction equals both $r$ and $r^{\\prime}$, so $r=r^{\\prime}$. This area is $16 \\pi$, so $b=4$."
+   ]
+  ]
+ },
+ "geometry_test_213": {
+  "solution": [
+   [
+    "(R-r) \\sin \\angle AOC = r",
+    "(R-r) \\sin \\angle AOE = (R-r) \\sin 30^{\\circ} = r"
+   ]
+  ]
+ },
+ "geometry_test_215": {
+  "solution": [
+   [
+    " (see left diagram)",
+    ""
+   ],
+   [
+    "In the right diagram below we let $x=2 \\sin 18$ and see that",
+    "Let $x=2 \\sin 18$, the base of the isosceles triangle with angles $36,72,72$ and legs 1. Bisecting a base angle of this triangle, we see by similar triangles that"
+   ],
+   [
+    "\\sin ^{2} 36=\\frac{5-\\sqrt{5}}{4}",
+    "\\sin ^{2} 36=\\frac{5-\\sqrt{5}}{8}"
+   ]
+  ]
+ },
+ "geometry_test_217": {
+  "solution": [
+   [
+    "The set of pivot points is thus a small pentagon",
+    "Conversely, a line through a point inside the pentagon bounded by the diagonals that misses all vertices cannot cut off a single vertex, since such a line meets the large pentagon only on that vertex's side of a diagonal; so only the finitely many lines through vertices are non-pivot. The set of pivot points is thus a small pentagon"
+   ]
+  ]
+ },
+ "geometry_test_221": {
+  "solution": [
+   [
+    "If $A B \\geq 6$, it is easy to check that no assignment of lengths to the four sides yields an integer ratio, but if",
+    "If $A B \\geq 8$, there are not enough distinct lengths. If $A B=7$, the other sides are $8,9,10$ and $B C \\cdot C D$ is never divisible by $7$. If $A B=6$, the other sides are among $7,8,9,10$, so $B C \\cdot C D$ is divisible by $6$ only when it is $72$ (with $D A=7$ or $10$) or $90$ (with $D A=7$ or $8$), and none of these is divisible by $6 \\cdot D A$. But if"
+   ]
+  ]
+ },
+ "geometry_test_223": {
+  "solution": [
+   [
+    "Assuming $a<b$, the minimal solution $(a, b)=(3,45)$ which gives the answer above.",
+    "Hence $\\sqrt{2016}$ is a leg, and assuming $a<b$ we have $(b-a)(b+a)=2016$. The factors have the same parity, so both are even, and $b+a>\\sqrt{2016}>44$. Since $46 \\nmid 2016$ and $2016=42 \\cdot 48$, the smallest possible value of $a+b$ is $48$, attained at $(a, b)=(3,45)$. The smallest perimeter is therefore $48+\\sqrt{2016}$."
+   ],
+   [
+    "due to the presence of the prime 7 on the right-hand side",
+    "because the prime $7 \\equiv 3 \\pmod 4$ divides $2016=2^{5} \\cdot 3^{2} \\cdot 7$ to an odd power"
+   ]
+  ]
+ },
+ "geometry_test_225": {
+  "solution": [
+   [
+    "such that \\frac{E J}{J C}=\\rho. Then",
+    "such that $\\frac{E J}{J C}=\\rho$. Then"
+   ]
+  ]
+ },
+ "geometry_test_235": {
+  "solution": [
+   [
+    "\\frac{a^{2} b^{2} c^{2}}{a^{2}+c^{2}}",
+    "\\frac{a^{2} b^{2} c^{2}}{\\left(a^{2}+c^{2}\\right)^{2}}"
+   ]
+  ]
+ },
+ "geometry_test_237": {
+  "solution": [
+   [
+    "this desired quantity the same as",
+    "this desired quantity is the same as"
+   ]
+  ]
+ },
+ "geometry_test_238": {
+  "solution": [
+   [
+    "$\\sqrt{(} 3)$ from the center, and $\\sqrt{(} 2)$ from each other",
+    "$\\sqrt{3}$ from the center, and $2 \\sqrt{2}$ from each other"
+   ],
+   [
+    "radius $\\sqrt{(2)}$ will fit is $\\sqrt{(2)}+\\sqrt{(3)}$",
+    "radius $\\sqrt{2}$ will fit is $\\sqrt{2}+\\sqrt{3}$"
+   ],
+   [
+    "$\\sqrt{(} 2): \\frac",
+    "$\\sqrt{2}$: $\\frac"
+   ],
+   [
+    "The centers of the smaller spheres lie on a tetrahedron.",
+    "The centers of the smaller spheres are the vertices of a regular tetrahedron of side 2. This is optimal: if the centers $x_{i}$ lie within $\\rho$ of the center of the big sphere (taken as origin), then $24 \\leq \\sum_{i<j}\\left|x_{i}-x_{j}\\right|^{2} \\leq 4 \\sum\\left|x_{i}\\right|^{2} \\leq 16 \\rho^{2}$, so $\\rho \\geq \\frac{\\sqrt{6}}{2}$, with equality for the regular tetrahedron."
+   ]
+  ]
+ },
+ "geometry_test_241": {
+  "solution": [
+   [
+    "only find \\left[A_{1} B_{1} C_{1}\\right] /[A B C].",
+    "only find $\\left[A_{1} B_{1} C_{1}\\right] /[A B C]$."
+   ],
+   [
+    "likewise \\left[A_{1} B_{1} C\\right] /[A B C]=49 / 130 and \\left[A B_{1} C_{1}\\right] /[A B C]=4 / 13,",
+    "likewise $\\left[A_{1} B_{1} C\\right] /[A B C]=49 / 130$ and $\\left[A B_{1} C_{1}\\right] /[A B C]=4 / 13$,"
+   ]
+  ]
+ },
+ "geometry_test_242": {
+  "solution": [
+   [
+    "It is not hard to see that this happens in the situation shown below. Then the radius of $C$ is",
+    "This happens when $S$ lies in a sector of angle $30^{\\circ}$ (not $150^{\\circ}$) and touches $C$ from inside. The center of $S$ is then on the bisector of this sector, at distance $\\csc 15^{\\circ}$ from the center of $C$. Then the radius of $C$ is"
+   ],
+   [
+    "1+\\csc 15=\\mathbf{1}+\\sqrt{\\mathbf{2}}+\\sqrt{\\mathbf{6}}",
+    "1+\\csc 15^{\\circ}=1+\\sqrt{2}+\\sqrt{6}"
+   ],
+   [
+    "The computation of $\\sin 15$ can be done",
+    "The computation of $\\sin 15^{\\circ}$ can be done"
+   ]
+  ]
+ },
+ "geometry_test_250": {
+  "solution": [
+   [
+    "$PR=10 \\sqrt{30}$ and $PQ=12 \\sqrt{30}$",
+    "$PQ=10 \\sqrt{30}$ and $PR=12 \\sqrt{30}$"
+   ]
+  ]
+ },
+ "geometry_test_259": {
+  "solution": [
+   [
+    "maximal rectangle of with sides",
+    "maximal rectangle with sides"
+   ],
+   [
+    "=1326 \\sqrt{3}-1980$.",
+    "=1326 \\sqrt{3}-1980$, so $a=1326, b=3, c=1980$ and $100 a+10 b+c=132600+30+1980=134610$."
+   ],
+   [
+    "We can view this problem as finding the maximal rectangle with sides $s$ and $s \\sqrt{3}$ that can fit inside this rectangle.",
+    "Four vertices of the hexagon form a rectangle with sides $s$ and $s \\sqrt{3}$, so we look for the maximal such rectangle that can fit inside the given rectangle. (For the maximal one found below, $2 s \\approx 22.08$ and the third long diagonal of the hexagon has projections of about $12.6<22$ and $18.1<20$ on the sides, so the other two vertices of the hexagon also fit.)"
+   ]
+  ]
+ },
+ "geometry_test_261": {
+  "solution": [
+   [
+    "Then, if $A G \\perp O G$",
+    "Since $O$ and $G$ lie inside the acute triangle $A B C$, we have $\\angle O A G<\\angle B A C<90^{\\circ}$, so the right angle is at $G$ or at $O$. Then, if $A G \\perp O G$"
+   ],
+   [
+    "\\frac{5 \\sqrt{3}}{2}",
+    "\\frac{15 \\sqrt{2}}{2}"
+   ],
+   [
+    "Note that we know that $O, H$, and $G$ are collinear",
+    "Let $H$ be the orthocenter of triangle $A B C$. We know that $O, H$, and $G$ are collinear"
+   ]
+  ]
+ },
+ "geometry_test_262": {
+  "solution": [
+   [
+    "$E B=\\frac{7}{2} \\quad O$ is",
+    "$O$ is"
+   ],
+   [
+    "it follows that triangle $CA=CB$",
+    "it follows that $CA=CB$"
+   ],
+   [
+    "Because $AC$ is an inscribed arc of circumcircle $\\triangle AOC, \\angle OCA=\\angle OFA$.",
+    "Because $\\angle OCA$ and $\\angle OFA$ are inscribed angles on the same chord $OA$ of the circumcircle of $\\triangle AOC$, we have $\\angle OCA=\\angle OFA$ (as directed angles)."
+   ]
+  ]
+ },
+ "geometry_test_268": {
+  "solution": [
+   [
+    "$+m=\\frac{a+1}{b+1}$",
+    "$+m=\\frac{b+1}{a+1}$"
+   ],
+   [
+    "intersections that happens on",
+    "intersections that happen on"
+   ]
+  ]
+ },
+ "geometry_test_270": {
+  "solution": [
+   [
+    "$45^{\\circ}$ degrees about",
+    "$45^{\\circ}$ about"
+   ],
+   [
+    "\\frac{B_{1}-B_{2}}{2}",
+    "\\frac{B_{2}-B_{1}}{2}"
+   ],
+   [
+    "lie on on $A B",
+    "lie on $A B"
+   ]
+  ]
+ },
+ "geometry_test_271": {
+  "solution": [
+   [
+    "which gives a total of 2 possible values for $O N$.",
+    "so there are at most 2 possible values for $O N$. They are different: with hexagon side $s$ we have $I E=I N=1$ and $\\angle E I N=36^{\\circ}$; in one orientation $s=\\frac{1}{\\sqrt{3}-1}$ and $O N^{2}=s^{2}+1+2 s \\cos 36^{\\circ}$ ($O N \\approx 2.253$), in the other $s=\\frac{1}{\\sqrt{3}+1}$ and $O N^{2}=s^{2}+1-2 s \\cos 36^{\\circ}$ ($O N \\approx 0.736$). This gives a total of 2 possible values for $O N$."
+   ]
+  ]
+ },
+ "geometry_test_276": {
+  "solution": [
+   [
+    "points $P$ and $Q$ lie on the same side of $A B$",
+    "points $P$ and $O$ lie on the same side of $A B$"
+   ]
+  ]
+ },
+ "geometry_test_278": {
+  "solution": [
+   [
+    " Remarks. The line $M I T$, constructed in this problem by taking perpendiculars from a point on the circumcircle of $A B C$, is known as the Simson line. It is often helpful for us to use directed angles while angle chasing to avoid supplementary configuration issues, such as those arising while establishing the collinearity of $M, I$, and $T$.",
+    ""
+   ]
+  ]
+ },
+ "geometry_test_282": {
+  "solution": [
+   [
+    "Let $M$ be the midpoint of chord $A B$;",
+    "Let $O$ be the center of $\\Omega$ and $M$ the midpoint of chord $A B$;"
+   ]
+  ]
+ },
+ "geometry_test_283": {
+  "solution": [
+   [
+    "C H^{2}=C A C B=5 \\cdot 2=10",
+    "C H^{2}=C A \\cdot C B=5 \\cdot 2=10"
+   ],
+   [
+    "Since $A B$ is fixed, the smaller the radius of $\\omega$, the bigger the angle $A H B$.",
+    "Since $A B$ is fixed and angle $A H B$ is acute (it is smaller than the acute angle $A H C$ of the right triangle $A C H$), the smaller the radius of $\\omega$, the bigger the angle $A H B$."
+   ]
+  ]
+ },
+ "geometry_test_284": {
+  "solution": [
+   [
+    "\\angle Z A \\stackrel{c}{Y}",
+    "\\angle Z A Y"
+   ],
+   [
+    "Analogously, $X Y=a c d",
+    "Analogously, $X Z=a c d"
+   ]
+  ]
+ },
+ "geometry_test_291": {
+  "solution": [
+   [
+    "Mulitplying",
+    "Multiplying"
+   ],
+   [
+    "implying the answer.",
+    "so $A B^{2}=\\frac{121 \\cdot 30}{225}=\\frac{242}{15}$."
+   ]
+  ]
+ },
+ "geometry_test_292": {
+  "solution": [
+   [
+    "cirumcenter",
+    "circumcenter"
+   ],
+   [
+    "$A O=B O=C O=x$",
+    "$A O=B O=D O=x$"
+   ],
+   [
+    "By the inscribed angle theorem, $\\angle A O C=90^{\\circ}$ and $\\angle B O C=60^{\\circ}$.",
+    "By the inscribed angle theorem, $\\angle A O B=2 \\cdot 15^{\\circ}=30^{\\circ}$ and, since $\\angle B A D=60^{\\circ}$, $\\angle B O D=120^{\\circ}$. As $O B=O D$ and $C B=C D$, line $O C$ bisects $\\angle B O D$, so $\\angle B O C=60^{\\circ}$ and $\\angle A O C=30^{\\circ}+60^{\\circ}=90^{\\circ}$."
+   ]
+  ]
+ },
+ "geometry_test_301": {
+  "solution": [
+   [
+    "meet the line $y=b$ at point $P$",
+    "meet the line $x=b$ again at point $P$"
+   ],
+   [
+    "with $x$-coordinates $a, b$, and $c$, respectively.",
+    "with $x$-coordinates $a<b<c$, respectively."
+   ]
+  ]
+ },
+ "geometry_test_303": {
+  "solution": [
+   [
+    "by carefully making rough sketches of both functions, we can convince ourselves that this is the only solution where \\(x\\) is between 0 and 90 degrees.",
+    "it is the only one with \\(0^{\\circ}<x<90^{\\circ}\\): clearing denominators gives \\(\\cos 54^{\\circ}+\\cos (2x-54^{\\circ})-2 \\cos 18^{\\circ} \\cos (2x-108^{\\circ})=0\\), whose left side is a sinusoid in \\(2x\\) plus a constant, so it has at most two zeros (with multiplicity) in a period; it is positive at \\(x=0^{\\circ}\\) and negative at \\(x=90^{\\circ}\\), so the number of zeros between them is odd, hence exactly one."
+   ],
+   [
+    "C D=\\frac{A D}{\\sin \\angle A C M} \\cdot \\sin 198-2 x\\)",
+    "C D=\\frac{A D}{\\sin \\angle A C M} \\cdot \\sin (198-2 x)\\)"
+   ],
+   [
+    "\\cdot \\sin x+36\\)",
+    "\\cdot \\sin (x+36)\\)"
+   ],
+   [
+    "\\frac{B D}{A D}=\\frac{\\sin 198-2 x}{\\sin x+36}",
+    "\\frac{B D}{A D}=\\frac{\\sin (198-2 x)}{\\sin (x+36)}"
+   ],
+   [
+    "2 \\cos x=\\frac{\\sin 198-2 x}{\\sin x+36} \\cdot 2 \\cos 18=\\frac{\\cos 108-2 x}{\\cos 54-x}",
+    "2 \\cos x=\\frac{\\sin (198-2 x)}{\\sin (x+36)} \\cdot 2 \\cos 18=\\frac{\\cos (108-2 x)}{\\cos (54-x)}"
+   ],
+   [
+    "\\frac{\\cos x}{\\cos 18}=\\frac{\\cos 108-2 x}{\\cos 54-x}",
+    "\\frac{\\cos x}{\\cos 18}=\\frac{\\cos (108-2 x)}{\\cos (54-x)}"
+   ]
+  ]
+ },
+ "geometry_test_309": {
+  "solution": [
+   [
+    "Consider the diagram above, where $M$ is",
+    "Let the ball start at $A$ and hit side $BC$ of the triangle $ABC$ at $Y$, with $Y$ closer to $B$ than to $C$, and let $M$ be"
+   ]
+  ]
+ },
+ "geometry_test_312": {
+  "solution": [
+   [
+    "\\frac{5}{\\frac{6}{2}}",
+    "\\frac{5 / 6}{1 / 2}"
+   ]
+  ]
+ },
+ "geometry_test_318": {
+  "solution": [
+   [
+    "so expanding out the ratios from these similarities in terms of sines eventually gives",
+    "so $\\frac{B_{2} C_{1}}{B C}=\\frac{1}{1+\\sin A}$, $\\frac{B_{2} F}{B C}=\\frac{A_{1} B_{2}}{A B}=\\frac{1}{1+\\sin A}-\\frac{\\sin B}{1+\\sin B}$ and $\\frac{E C_{1}}{B C}=\\frac{A_{2} C_{1}}{A C}=\\frac{1}{1+\\sin A}-\\frac{\\sin C}{1+\\sin C}$. Hence $\\frac{E F}{B C}=\\frac{\\sin B}{1+\\sin B}+\\frac{\\sin C}{1+\\sin C}-\\frac{1}{1+\\sin A}$, that is,"
+   ],
+   [
+    "Plugging in, squaring the result, and multiplying by $K_{A B C}=30$ gives the answer.",
+    "Plugging in the sines $\\frac{12}{13}, \\frac{5}{13}, 1$ gives $\\frac{E F}{B C}=\\frac{58}{225}$, so the area is $30 \\cdot\\left(\\frac{58}{225}\\right)^{2}=\\frac{6728}{3375}$."
+   ],
+   [
+    "So $D E F$ (WLOG, in that order) is similar to $A B C$.",
+    "Let $D=A_{1} C_{2} \\cap B_{1} A_{2}$, $E=B_{1} A_{2} \\cap C_{1} B_{2}$ and $F=C_{1} B_{2} \\cap A_{1} C_{2}$. Then $D E F$ is similar to $A B C$, with vertices in that order."
+   ]
+  ]
+ },
+ "geometry_test_319": {
+  "solution": [
+   [
+    "Look at the diagram below, in which points $J, K, M, T$, and $X$ have been defined. $M$ is",
+    "Define points $J, K, M, T$, and $X$ as follows. $M$ is"
+   ],
+   [
+    "with $J$ lying on the extension of $\\overline{C D}, T$ is",
+    "with $J$ lying on the extension of $\\overline{C D}$ beyond $C$ (so $K$ is the reflection of $A$ over $\\overline{B C}$, and hence lies on line $G M$), $T$ is"
+   ],
+   [
+    "The diagram indicates that $J X=5$.",
+    "Hence $D X=1$ and $J X=J C+C D+D X=2+2+1=5$."
+   ]
+  ]
+ },
+ "geometry_test_324": {
+  "solution": [
+   [
+    "(say, by the Law of Cosines).",
+    "(say, by the Law of Cosines). Hence $\\cos \\angle A G F=-\\frac{5}{13}$."
+   ]
+  ]
+ },
+ "geometry_test_326": {
+  "solution": [
+   [
+    "The key idea is that,",
+    "Let the ball start at the vertex $A$ of the triangle $ABC$ and first strike $BC$ at $Y$. Place $A=(0,0), B=(5,0), C=\\left(\\frac{5}{2}, \\frac{5 \\sqrt{3}}{2}\\right)$; since $AY=\\sqrt{19}$, we may assume by symmetry that $Y=\\left(\\frac{7}{2}, \\frac{3 \\sqrt{3}}{2}\\right)$. The key idea is that,"
+   ],
+   [
+    "This is illustrated in the diagram below: We can",
+    "The vertices of the reflected triangles are the points $\\left(5 i+\\frac{5 j}{2}, \\frac{5 j \\sqrt{3}}{2}\\right)$ with $i, j$ integers. We can"
+   ],
+   [
+    "so that (as indicated in the diagram), $AY$",
+    "so that $AY$"
+   ],
+   [
+    "\\frac{15 \\sqrt{3}}{2}\\right)^{2}$",
+    "\\frac{15 \\sqrt{3}}{2}\\right)$, where $i=2$ and $j=3$"
+   ]
+  ]
+ },
+ "geometry_test_340": {
+  "solution": [
+   [
+    "=[B A C P]+[B P E]",
+    "=[B A D P]+[B P E]"
+   ],
+   [
+    "=[B A C P]+[B P C]",
+    "=[B A D P]+[B P C]"
+   ]
+  ]
+ },
+ "geometry_test_352": {
+  "solution": [
+   [
+    "Thus, as $[B A M]$ have the same base",
+    "Thus, as $B A M$ has the same base"
+   ]
+  ]
+ },
+ "geometry_test_355": {
+  "solution": [
+   [
+    "\\left(\\frac{4}{12}\\right)=",
+    "\\left(\\frac{4}{12}\\right)^{2}="
+   ],
+   [
+    "$\\triangle A D_{2} D_{2}^{\\prime}$ are homothetic",
+    "$\\triangle A D_{2}^{\\prime} D_{2}$ are homothetic"
+   ]
+  ]
+ },
+ "geometry_test_356": {
+  "solution": [
+   [
+    "Solution 1: Denote",
+    "Denote"
+   ]
+  ]
+ },
+ "geometry_test_359": {
+  "solution_until": "Solution 2:",
+  "solution": [
+   [
+    "Solution 1: ",
+    ""
+   ]
+  ]
+ },
+ "geometry_test_368": {
+  "solution": [
+   [
+    "Triangle $F H I$ has $F H=8, H I=7$ and $\\angle F H I=60^{\\circ}$.",
+    "Triangle $F H I$ has $F H=8, H I=7$ and $\\angle F H I=60^{\\circ}$ (an angle of $120^{\\circ}$ would give a square of side $\\frac{28 \\sqrt{3}}{13}<4$, too small to contain a segment of length 8)."
+   ]
+  ]
+ },
+ "geometry_test_369": {
+  "solution": [
+   [
+    "A C=840, A D=841",
+    "A C=841, A D=840"
+   ],
+   [
+    "$M$ be the midpoint of $A D . \\triangle A O M \\sim \\triangle A C D$, so $B M=B O+O M=841 / 2+41 / 2=441$.",
+    "$M$ be the midpoint of $A D$. Since $A B=B D$ and $O A=O D$, the points $B$ and $O$ both lie on the perpendicular bisector of $A D$, which passes through $M$. As $A B C D$ is convex, $B$ and $D$ are on opposite sides of $A C$, so $O$ lies between $B$ and $M$. Also $\\triangle A O M \\sim \\triangle A C D$ with ratio $1 / 2$, so $O M=41 / 2$ and $B M=B O+O M=841 / 2+41 / 2=441$."
+   ],
+   [
+    "$A B C D . A D C$ is a right triangle",
+    "$A B C D$. Triangle $A D C$ is a right triangle"
+   ]
+  ]
+ },
+ "geometry_test_371": {
+  "solution": [
+   [
+    "so $A B X P D$ is cyclic",
+    "so $A B P X D$ is cyclic"
+   ]
+  ]
+ },
+ "geometry_test_372": {
+  "solution": [
+   [
+    "0 \\leq b, d \\leq 5",
+    "1 \\leq b, d \\leq 5"
+   ],
+   [
+    "Adjusting for the overcounting at $(a, b)$, we have",
+    "Adjusting for the overcounting at $(a, b)$ and adding the vertices $(0,0)$ and $(1,0)$, we have"
+   ],
+   [
+    "B=\\operatorname{gcd}(a, b)+\\operatorname{gcd}(a-1, b)-1",
+    "B=\\operatorname{gcd}(a, b)+\\operatorname{gcd}(a-1, b)+1"
+   ],
+   [
+    "has a total a total of",
+    "has a total of"
+   ]
+  ]
+ },
+ "geometry_test_373": {
+  "solution": [
+   [
+    "between $A B$ and $A C$",
+    "between $A B$ and $C D$"
+   ],
+   [
+    "Hence, G must",
+    "Hence, $G$ must"
+   ]
+  ]
+ },
+ "geometry_test_374": {
+  "answer": [
+   [
+    "$\\frac{3 \\sqrt{3}-\\pi}{3}$",
+    "\\frac{3 \\sqrt{3}-\\pi}{3}"
+   ]
+  ]
+ },
+ "geometry_test_378": {
+  "answer": [
+   [
+    "$\\sqrt{77}$",
+    "\\sqrt{77}"
+   ]
+  ]
+ },
+ "geometry_test_381": {
+  "answer": [
+   [
+    "$\\frac{7-\\sqrt{41}}{2}$",
+    "\\frac{7-\\sqrt{41}}{2}"
+   ]
+  ],
+  "solution": [
+   [
+    "Z W A$ and $X Y Z \\sim W X B$",
+    "Z W A$ and $X Y C \\sim W X B$"
+   ],
+   [
+    "From $X Y Z \\sim W X B$",
+    "From $X Y C \\sim W X B$"
+   ]
+  ]
+ },
+ "geometry_test_382": {
+  "solution_until": "Solution 2:",
+  "solution": [
+   [
+    "$\\sqrt{A E \\cdot A F}$",
+    "$A E \\cdot A F$"
+   ],
+   [
+    "Solution 1: ",
+    ""
+   ]
+  ]
+ },
+ "geometry_test_383": {
+  "solution": [
+   [
+    "its area is \\frac{1}{4}$",
+    "its area is $\\frac{1}{4}$"
+   ],
+   [
+    "let the right angle be $D$",
+    "let the right angle be $E$"
+   ],
+   [
+    "a minimum of \\frac{1}{5}$",
+    "a minimum of $\\frac{1}{5}$"
+   ],
+   [
+    "smallest area of \\frac{1}{5}$",
+    "smallest area of $\\frac{1}{5}$"
+   ]
+  ]
+ },
+ "geometry_test_386": {
+  "solution": [
+   [
+    "=90$",
+    "=90^{\\circ}$"
+   ],
+   [
+    "The smallest perimeter is achieved when $A B=A C=3$ and $B C=4$.",
+    "This gives $3(A B+B C)=7 A C$, so $A C$ is a multiple of 3 and the perimeter is $\\frac{10}{3} A C \\geq 10$. For $A C=3$ we have $A B+B C=7$, and the triangle inequality leaves only $\\{A B, B C\\}=\\{3,4\\}$ (the pair $\\{2,5\\}$ is degenerate). So the smallest perimeter is achieved, up to symmetry, when $A B=A C=3$ and $B C=4$."
+   ],
+   [
+    "Note that $\\angle B X I=\\angle B Y I=90^{\\circ}$, which means that $A B$ and $B C$ are tangent to the incircle of $A B C$ at $X$ and $Y$ respectively. So $B X=B Y=\\frac{A B+B C-A C}{2}$, which means that",
+    "Since $A B$ and $B C$ are tangent to the incircle of $A B C$ at $X$ and $Y$ respectively, we have $\\angle B X I=\\angle B Y I=90^{\\circ}$ and $B X=B Y=\\frac{A B+B C-A C}{2}$. If $r$ is the inradius, then $[B X I Y]=r \\cdot B X$ and $[A B C]=\\frac{r(A B+B C+A C)}{2}$, which means that"
+   ]
+  ]
+ },
+ "geometry_test_388": {
+  "solution": [
+   [
+    "As we have proven in Problem 5, points $S_{1}$ and $S_{2}$ are midpoints of arc $A B$.",
+    "The homothety at $T_{1}$ taking $\\omega_{1}$ to $O$ sends the tangent $A B$ at $X$ to a parallel tangent of $O$ at $S_{1}$, so $S_{1}$ is the midpoint of an arc $A B$; likewise $S_{2}$ is the midpoint of the other arc $A B$, since $\\omega_{1}$ and $\\omega_{2}$ lie on opposite sides of $A B$."
+   ]
+  ]
+ },
+ "geometry_test_389": {
+  "answer": [
+   [
+    "$\\frac{14}{13}$",
+    "\\frac{14}{13}"
+   ]
+  ],
+  "solution": [
+   [
+    "+2(D F) 2(24)+",
+    "+2(D F)=2(24)+"
+   ],
+   [
+    "=2(24)-24(23)",
+    "=2(24)-2(23)"
+   ]
+  ]
+ },
+ "geometry_test_393": {
+  "answer": [
+   [
+    "$\\frac{9}{41}$",
+    "\\frac{9}{41}"
+   ]
+  ]
+ },
+ "geometry_test_394": {
+  "solution": [
+   [
+    "and $A C^{\\prime} B$, we",
+    "and $A B^{\\prime} C$, we"
+   ]
+  ]
+ },
+ "geometry_test_395": {
+  "answer": [
+   [
+    "$\\frac{40}{9}$",
+    "\\frac{40}{9}"
+   ]
+  ]
+ },
+ "geometry_test_397": {
+  "solution": [
+   [
+    "\\angle B E G=\\angle A D G=\\angle C B H=\\angle D F H",
+    "\\angle B E X=\\angle A D X=\\angle C B Y=\\angle D F Y"
+   ],
+   [
+    "its power respect to",
+    "its power with respect to"
+   ]
+  ]
+ },
+ "geometry_test_400": {
+  "solution": [
+   [
+    "-2 r_{1} d \\cos (\\theta)$",
+    "-2 r_{1} \\overline{O_{1} B} \\cos (\\theta)$"
+   ]
+  ]
+ },
+ "geometry_test_401": {
+  "solution": [
+   [
+    "where $A J=L$.",
+    "where $J$ is the vertex opposite $A$ and $A J=L$ (a shortest path enters no face twice; checking the other unfoldings, up to symmetry the only other straight path of this kind from $A$ to $J$ has squared length $10+3 \\sqrt{5} \\approx 16.71$, which is longer)."
+   ]
+  ]
+ },
+ "geometry_test_402": {
+  "solution": [
+   [
+    "The area of the semicircle is therefore $\\frac{\\pi}{2} \\frac{1}{3}=\\frac{\\pi}{6}$.",
+    "The area of the semicircle is therefore $A=\\frac{\\pi}{2} \\cdot \\frac{1}{3}=\\frac{\\pi}{6}$, so $\\frac{120 A}{\\pi}=20$."
+   ]
+  ]
+ },
+ "geometry_test_403": {
+  "solution": [
+   [
+    "Let $K$ denote the center of $O$.",
+    "Let $K$ denote the center of $O$. The homothety centered at $T_{i}$ that sends $\\omega_{i}$ to $O$ sends the tangent line at $S_{i}$ to a parallel tangent of $O$, so $A^{\\prime}, B^{\\prime}, C^{\\prime}$ are the midpoints of the arcs $A B, B C, C A$ of $O$ that lie on the same side of $A B, B C, C A$ as the triangle."
+   ]
+  ]
+ },
+ "geometry_test_406": {
+  "solution": [
+   [
+    "Hence $\\frac{EX}{BD}=\\frac{EY}{YB}$. Let $DF$ and $BE$ intersect at $Y$.",
+    "Let $DF$ and $BE$ intersect at $Y$. Since $XE \\parallel BD$, we get $\\frac{EX}{BD}=\\frac{EY}{YB}$."
+   ]
+  ]
+ },
+ "geometry_test_415": {
+  "solution": [
+   [
+    "Since the homothety centered at $T$ takes $X$ to $Y$ also takes",
+    "Since the homothety centered at $T$ that takes $X$ to $Y$ also takes"
+   ]
+  ]
+ },
+ "geometry_test_416": {
+  "solution": [
+   [
+    "Consider the vectors corresponding to the sides of the heptagon, and call them \\left[x_{i}, y_{i}\\right] for i between 1 and 7. Then since \\sum x_{i}=\\sum y_{i}=0, and a^{2} has the same parity as a, we have that \\sum x_{i}^{2}+y_{i}^{2} must be an even number. A side length of a lattice valued polygon must be expressible as \\sqrt{a^{2}+b^{2}}, so the smallest possible values are \\sqrt{1}, \\sqrt{2}, \\sqrt{4}, \\sqrt{5}, \\sqrt{8}, \\sqrt{9}, \\sqrt{10}. However, using the seven smallest lengths violates the parity constraint. If we try \\sqrt{13}, we indeed can get a heptagon with lengths \\sqrt{1}, \\sqrt{2}, \\sqrt{4}, \\sqrt{5}, \\sqrt{8}, \\sqrt{9}, \\sqrt{13}. One example is the heptagon (0,0),(3,0),(5,1),(6,2),(3,4),(2,4),(0,2), and its sum of squares of side lengths is 1+2+4+5+8+9+13=42.",
+    "Consider the vectors corresponding to the sides of the heptagon, and call them $\\left[x_{i}, y_{i}\\right]$ for $i$ between 1 and 7. Then since $\\sum x_{i}=\\sum y_{i}=0$, and $a^{2}$ has the same parity as $a$, we have that $\\sum \\left(x_{i}^{2}+y_{i}^{2}\\right)$ must be an even number. A side length of a lattice valued polygon must be expressible as $\\sqrt{a^{2}+b^{2}}$, so the smallest possible values are $\\sqrt{1}, \\sqrt{2}, \\sqrt{4}, \\sqrt{5}, \\sqrt{8}, \\sqrt{9}, \\sqrt{10}$. However, using the seven smallest lengths violates the parity constraint. If we try $\\sqrt{13}$, we indeed can get a heptagon with lengths $\\sqrt{1}, \\sqrt{2}, \\sqrt{4}, \\sqrt{5}, \\sqrt{8}, \\sqrt{9}, \\sqrt{13}$. One example is the heptagon $(0,0),(3,0),(5,1),(6,2),(3,4),(2,4),(0,2)$, and its sum of squares of side lengths is $1+2+4+5+8+9+13=42$."
+   ]
+  ]
+ },
+ "geometry_test_424": {
+  "solution": [
+   [
+    "Thus the final area is $\\frac{2}{3} 2 \\sqrt{3}=\\sqrt{16 / 3}$.",
+    "Thus the final area is $\\frac{2}{3} \\cdot 2 \\sqrt{3}=\\sqrt{16 / 3}$, and $100 a+b=1603$."
+   ]
+  ]
+ },
+ "geometry_test_428": {
+  "solution": [
+   [
+    "since tangents the tangent at $D$",
+    "since the tangent at $D$"
+   ]
+  ]
+ },
+ "geometry_test_437": {
+  "solution": [
+   [
+    "$[A I B]=I A \\cdot",
+    "$[A I B]=\\frac{1}{2} I A \\cdot"
+   ],
+   [
+    "$[C I D]=I C \\cdot",
+    "$[C I D]=\\frac{1}{2} I C \\cdot"
+   ]
+  ]
+ },
+ "geometry_test_444": {
+  "solution": [
+   [
+    "the expression is maximized when",
+    "the expression is minimized when"
+   ],
+   [
+    "we see that the answer is \\(20+9-1=28\\).",
+    "we get \\(20+9-1=28\\) points. No other choice does better: fewer than 28 points would force both \\(\\frac{180}{\\operatorname{gcd}(180, n)}\\) and \\(\\frac{180}{\\operatorname{gcd}(180, n+1)}\\) to be at most 20, that is, both greatest common divisors to be at least 9, and for \\(n<90\\) this happens only for \\(n=80\\) and for \\(n=9\\), which gives \\(20+18-2=36\\) points. So the answer is \\(28\\)."
+   ]
+  ]
+ },
+ "geometry_test_448": {
+  "solution": [
+   [
+    "There are three kinds of triangles",
+    "There are two kinds of triangles"
+   ],
+   [
+    "there are are roughly",
+    "there are roughly"
+   ],
+   [
+    "Hence, the answer is 48.",
+    "No other $n$ works: the total count is the integer nearest to $n^{2}/48$ for even $n$ and to $(n+3)^{2}/48$ for odd $n$, and it equals $n$ only if $|n^{2}-48n| \\leq 24$ ($n$ even), which gives $n=48$, or $|n^{2}-42n+9| \\leq 24$ ($n$ odd), which has no solution. Hence, the answer is 48."
+   ]
+  ]
+ },
+ "geometry_test_449": {
+  "solution": [
+   [
+    "$ACDF$ has area $6n$, meaning that $AOC$ has area $3n/2$.",
+    "$ACDF$ has area $6n$. Arcs $ABC$ and $CD$ together make half the circle, so $AD$ and $CF$ are diameters and $ACDF$ is a rectangle with center $O$, meaning that $AOC$ has area $3n/2$."
+   ]
+  ]
+ },
+ "geometry_test_459": {
+  "solution": [
+   [
+    "and and substituting",
+    "and substituting"
+   ]
+  ]
+ },
+ "geometry_test_464": {
+  "solution": [
+   [
+    "\\(PQDC\\)",
+    "\\(PQCD\\)"
+   ]
+  ]
+ },
+ "geometry_test_466": {
+  "solution": [
+   [
+    "Therefore $x+y+z=31 / 19$.",
+    "Therefore $x+y+z=31 / 19$ and $100 m+n=3119$."
+   ]
+  ]
+ },
+ "geometry_test_468": {
+  "solution": [
+   [
+    "=3AA_{1}-AB$",
+    "=AA_{1}+2(AB-2AA_{1})=2AB-3AA_{1}$"
+   ],
+   [
+    "so some calculation gives a side",
+    "so $AA_{1}=4\\sqrt{3}-6$, which gives a side"
+   ],
+   [
+    "thus the perimeter claimed.",
+    "thus the perimeter is $66-36\\sqrt{3}$."
+   ]
+  ]
+ },
+ "geometry_test_485": {
+  "solution": [
+   [
+    "so $\\angle S E K+\\angle P E A=180^{\\circ}$.",
+    "so the two angles are equal or supplementary. If they were equal, triangles $S E K$ and $A E P$ would be congruent and $S K=P A$, which is false since $P A=2 S K$. So $\\angle S E K+\\angle P E A=180^{\\circ}$."
+   ]
+  ]
+ },
+ "geometry_test_491": {
+  "solution": [
+   [
+    "it must intersect the circles at least",
+    "it must intersect the circles in at least"
+   ],
+   [
+    "For a construction, set $k=4.99999$.",
+    "For a construction, set $k=4.99999$, which gives $24+25=49$ points. So the minimum is 49."
+   ]
+  ]
+ },
+ "geometry_test_496": {
+  "solution": [
+   [
+    "isosceles trapezoid \\(ABB'C\\)",
+    "isosceles trapezoid \\(AB'BC\\)"
+   ]
+  ]
+ },
+ "geometry_test_501": {
+  "solution": [
+   [
+    "3^{k-1}",
+    "3^{n-1}"
+   ]
+  ]
+ },
+ "geometry_test_510": {
+  "solution": [
+   [
+    "9+6(x+y)+x y \\leq 9+12 \\sqrt{\\frac{x^{2}+y^{2}}{2}}",
+    "9+3(x+y)+x y \\leq 9+6 \\sqrt{\\frac{x^{2}+y^{2}}{2}}"
+   ],
+   [
+    "Clearly the largest possible rectangle must lie in the first quadrant, and",
+    "Clearly the largest possible rectangle must lie in the region to the right of $A B$ and above $C D$ (the region that contains the center), and"
+   ]
+  ]
+ },
+ "geometry_test_515": {
+  "solution_until": "Solution 2:",
+  "solution": [
+   [
+    "\\frac{X_{1} I_{1}}{X_{1} P_{1}}",
+    "\\frac{X_{1} I_{1}}{X_{1} P}"
+   ],
+   [
+    "$r_{A C D}=3. I_{1} Y_{1} D X_{1}$ is a square",
+    "$r_{A C D}=3$. $I_{1} Y_{1} D X_{1}$ is a square"
+   ],
+   [
+    "$X_{2} D=3. X_{1}$ and",
+    "$X_{2} D=3$. $X_{1}$ and"
+   ],
+   [
+    "\\frac{E D}{P D}. P D=P X_{1}+X_{1} D=12$, so $E D=5. A D=12$",
+    "\\frac{E D}{P D}$. $P D=P X_{1}+X_{1} D=12$, so $E D=5$. $A D=12$"
+   ],
+   [
+    "Solution 1: ",
+    ""
+   ]
+  ]
+ },
+ "geometry_test_516": {
+  "solution": [
+   [
+    "Thus in fact $B C$ and $A^{\\prime} D^{\\prime}$ are collinear.",
+    "Since the areas and bases are in the same ratio, $A$ is equidistant from lines $B C$ and $A^{\\prime} D^{\\prime}$, so either these lines coincide or $\\angle A C B=\\angle C A D$. In the latter case $B C \\| A D$, and translating $A B$ along $B C$ would give a triangle with sides $5,8,17$, which is impossible. Thus in fact $B C$ and $A^{\\prime} D^{\\prime}$ are collinear."
+   ]
+  ]
+ },
+ "geometry_test_520": {
+  "solution": [
+   [
+    "The equation of the circle is $y=\\sqrt{36-x^{2}}=\\sqrt{36-1^{2}}$ is between 5 and 6 , so",
+    "The circle in this quadrant is $y=\\sqrt{36-x^{2}}$, and $\\sqrt{36-1^{2}}$ is between 5 and 6, so"
+   ]
+  ]
+ },
+ "geometry_test_527": {
+  "solution": [
+   [
+    "triangle $PAP_{2}$",
+    "triangle $PAO_{2}$"
+   ],
+   [
+    "so $\\sin \\angle AOP=",
+    "so $\\sin \\angle AO_{2}P="
+   ],
+   [
+    "and $\\cos \\angle AOP=",
+    "and $\\cos \\angle AO_{2}P="
+   ],
+   [
+    "$\\triangle AOP$ and $\\triangle BOP$",
+    "$\\triangle AO_{2}P$ and $\\triangle BO_{2}P$"
+   ],
+   [
+    "\\sin 2 \\angle AOP=2 \\sin \\angle AOP \\cos \\angle AOP=",
+    "\\sin 2 \\angle AO_{2}P=2 \\sin \\angle AO_{2}P \\cos \\angle AO_{2}P="
+   ],
+   [
+    "\\sin \\angle APB=\\frac{192\\sqrt{6}}{25}$$",
+    "\\sin \\angle APB=\\frac{192\\sqrt{6}}{25}$$ Thus the answer is $100 \\cdot 192+10 \\cdot 6+25=19285$."
+   ]
+  ]
+ },
+ "geometry_test_545": {
+  "solution": [
+   [
+    "so the minimum area of quadrilateral $A B C D$ is $49+20 \\sqrt{6}$.",
+    "with equality when $A B \\parallel C D$ (then $[B P C]=[D P A]=10 \\sqrt{6}$), so the minimum area of quadrilateral $A B C D$ is $49+20 \\sqrt{6}$."
+   ]
+  ]
+ },
+ "geometry_test_549": {
+  "solution": [
+   [
+    "\\left(\\frac{12}{25}\\right)=\\frac{337}{25}$.",
+    "\\left(\\frac{12}{25}\\right)=\\frac{337}{25}$, so $100 a+b=100 \\cdot 337+25=33725$."
+   ]
+  ]
+ },
+ "geometry_test_554": {
+  "solution": [
+   [
+    "$\\frac{A X}{\\tan \\frac{\\theta}{2}}=",
+    "$A X \\cdot \\tan \\frac{\\theta}{2}="
+   ]
+  ]
+ },
+ "geometry_test_555": {
+  "solution": [
+   [
+    "A P \\cdot P M=\\frac{1}{2} \\cdot A P \\cdot A X$$",
+    "A P \\cdot P M=\\frac{1}{2} \\cdot A P \\cdot P X$$"
+   ],
+   [
+    "$$\\frac{1}{2} \\cdot A P \\cdot A X=\\frac{1}{2} \\cdot A P \\cdot(A X-A P)",
+    "$$\\frac{1}{2} \\cdot A P \\cdot P X=\\frac{1}{2} \\cdot A P \\cdot(A X-A P)"
+   ],
+   [
+    "\\frac{5}{2} A B^{2}=\\frac{3}{2} A P^{2}",
+    "\\frac{3}{2} A B^{2}=\\frac{5}{2} A P^{2}"
+   ],
+   [
+    "=\\frac{\\sqrt{15}}{5}$$",
+    "=\\frac{\\sqrt{15}}{5}$$ Thus the answer is $100 \\cdot 1+10 \\cdot 15+5=255$."
+   ]
+  ]
+ },
+ "geometry_test_556": {
+  "solution": [
+   [
+    "the largest possible maximum here is $5+2 \\sqrt{2}$, and",
+    "the largest possible maximum here is $5+2 \\sqrt{2}$. Also $(a+1)^{2}+(b+1)^{2}=33+4((a-1)+(b-1)) \\geq 33+4 \\cdot 5=53$, so in this case $y \\geq \\sqrt{53}>\\sqrt{50}$. Hence the smallest possible value of $y$ is $\\sqrt{50}$, and"
+   ],
+   [
+    "$5+2 \\sqrt{2}-\\sqrt{50}=5-3 \\sqrt{2}$.",
+    "$5+2 \\sqrt{2}-\\sqrt{50}=5-3 \\sqrt{2}$. So $a=5, b=-3, c=2$ and $100 a+10 b+c=472$."
+   ]
+  ]
+ },
+ "geometry_test_557": {
+  "solution": [
+   [
+    "an isosceles angle with legs",
+    "an isosceles triangle with legs"
+   ]
+  ]
+ },
+ "geometry_test_559": {
+  "solution": [
+   [
+    "$2 \\cdot \\frac{1}{\\sqrt{5}} \\cdot \\frac{2}{\\sqrt{5}}=\\frac{4}{5}$.",
+    "$2 \\cdot \\frac{1}{\\sqrt{5}} \\cdot \\frac{2}{\\sqrt{5}}=\\frac{4}{5}$. So $100 m+n=405$."
+   ]
+  ]
+ },
+ "geometry_test_564": {
+  "solution": [
+   [
+    "=\\sqrt{64 / 49}=8 / 7$$",
+    "=\\sqrt{64 / 49}=8 / 7,$$ so $100 m+n=807$."
+   ]
+  ]
+ },
+ "geometry_test_565": {
+  "solution": [
+   [
+    "$E M T \\sim T H M_{2}$",
+    "$E M T \\sim H M_{2} T$"
+   ],
+   [
+    "we get that $M M_{2}=M I$",
+    "we get that $M_{2} M=M_{2} I$"
+   ]
+  ]
+ },
+ "geometry_test_568": {
+  "solution": [
+   [
+    "since $E F=F D=1$",
+    "Since $D E=E F=1$"
+   ],
+   [
+    "$A D=D F=F N$",
+    "$A D=D F=D N$"
+   ]
+  ]
+ },
+ "geometry_test_588": {
+  "solution": [
+   [
+    "Solving this, we find $n-m=4$.",
+    "Simplifying gives $\\frac{(n+m)^{2}}{n-m}-(n+m)=m^{2}+2 m$. The left side equals $\\frac{(n+m)((n+m)-(n-m))}{n-m}=\\frac{2 m(n+m)}{n-m}$, so dividing by $m>0$ gives $2(n+m)=(m+2)(n-m)$. Put $d=n-m$, so that $n+m=2 m+d$. Then $4 m+2 d=m d+2 d$, hence $4 m=m d$ and $n-m=d=4$."
+   ],
+   [
+    "will not give any further information. Can you see why?)",
+    "will not give any further information, because $R S+Q S>R S>R Q$ holds automatically.)"
+   ]
+  ]
+ },
+ "geometry_test_594": {
+  "solution": [
+   [
+    "that can be reached is $16+4a$.",
+    "that can be reached is $A=16+4a$."
+   ],
+   [
+    "\\operatorname{arc} PQ$ (the shaded area); the area",
+    "\\operatorname{arc} PQ$; the area"
+   ]
+  ]
+ },
+ "geometry_test_600": {
+  "solution": [
+   [
+    "Thus, these divisors are $1,2,3",
+    "Thus, the divisors less than $\\sqrt{2940}$ are $1,2,3"
+   ],
+   [
+    "We make a table: Since we need $y^{2}+z^{2}-x^{2}=49$, then",
+    "The pairs $(y-7, z-7)=(20,147),(21,140),(28,105),(30,98),(35,84),(42,70),(49,60)$ give $(x, y, z)=(36,27,154),(42,28,147),(70,35,112),(75,37,105),(84,42,91),(91,49,77),(94,56,67)$, respectively. Since we need $y^{2}+z^{2}-x^{2}=49$, which holds only for the sixth triple, then"
+   ],
+   [
+    "We can remove divisor pairs from this list whose sum is greater than 203. This gets us to the shorter list $20,21",
+    "Each of these is paired with a divisor greater than $\\sqrt{2940}$. We can remove the divisor pairs whose sum is greater than 203. This leaves the divisors $20,21"
+   ]
+  ]
+ },
+ "geometry_test_638": {
+  "solution_until": "\\textbf{Second solution:}",
+  "solution": [
+   [
+    "\\textbf{First solution:}\n",
+    ""
+   ]
+  ]
+ },
+ "geometry_test_647": {
+  "solution": [
+   [
+    " When we write this area in the form \\( \\frac{300 + a}{40 - b} \\) where \\( a \\) and \\( b \\) are positive integers, we obtain \\( a = 13 \\) and \\( b = 36 \\), giving \\( a + b = 49 \\).",
+    ""
+   ]
+  ]
+ },
+ "geometry_test_656": {
+  "solution": [
+   [
+    "GB = tCB",
+    "GB = tAB"
+   ],
+   [
+    "[ABE] + [ABF] + [ECF]",
+    "[ABE] + [AFE] + [ECF]"
+   ]
+  ]
+ },
+ "geometry_test_670": {
+  "solution": [
+   [
+    "Cosines, \\cos",
+    "Cosines, $\\cos"
+   ],
+   [
+    "so that \\sin",
+    "so that $\\sin"
+   ],
+   [
+    "$A B \\neq A C$",
+    "$A B \\neq B C$"
+   ]
+  ]
+ },
+ "number_theory_test_79": {
+  "solution": [
+   [
+    " Also, this is (almost) a true story: the contest in question was the PUMaC 2016 Live Round.",
+    ""
+   ]
+  ]
+ },
+ "number_theory_test_86": {
+  "solution": [
+   [
+    "the $\\operatorname{sum} \\sum_{n=0}^{2009} n \\cdot \\theta(n)(\\bmod 2010)$ in a another way",
+    "the sum $\\sum_{n=0}^{2009} n \\cdot \\theta(n)(\\bmod 2010)$ in another way"
+   ],
+   [
+    "+2007^{2}",
+    "+2009^{2}"
+   ],
+   [
+    "n \\cdot \\theta(n)=\\sum_{n=0}^{2009} n^{2}=",
+    "n \\cdot \\theta(n) \\equiv \\sum_{n=0}^{2009} n^{2}="
+   ]
+  ]
+ },
+ "number_theory_test_98": {
+  "solution": [
+   [
+    "$2,4,5,6$, or 8",
+    "$0,2,4,5,6$, or 8"
+   ]
+  ]
+ },
+ "number_theory_test_117": {
+  "solution": [
+   [
+    "107 If $a$ is even",
+    "If $a$ is even"
+   ]
+  ]
+ },
+ "number_theory_test_121": {
+  "solution": [
+   [
+    "Since $\\phi(n)=n-1$ implies that $n$ is prime, we must only check for those $m$ relatively prime to 2001, except for 2002, which is relatively prime to $2002^{2}-1$.",
+    "Since $\\phi(n)=n-1$ implies that $n$ is prime, 2003 is prime, so among $m \\leq 2003$ only $m=2003$ is not relatively prime to 2003. The numbers $m \\leq 2001$ relatively prime to 2001 number $\\phi(2001)$, and $m=2002$ is also relatively prime to $2002^{2}-1$."
+   ]
+  ]
+ },
+ "number_theory_test_127": {
+  "solution": [
+   [
+    "so the answer is $$\\frac{\\operatorname{lcm}(1,2, \\ldots, 10)}{10!}=\\frac{2^{3} \\cdot 3^{2} \\cdot 5 \\cdot 7}{2^{8} \\cdot 3^{4} \\cdot 5^{2} \\cdot 7}=\\frac{1}{1440}$$",
+    "so the probability is $$p=\\frac{\\operatorname{lcm}(1,2, \\ldots, 10)}{10!}=\\frac{2^{3} \\cdot 3^{2} \\cdot 5 \\cdot 7}{2^{8} \\cdot 3^{4} \\cdot 5^{2} \\cdot 7}=\\frac{1}{1440}.$$ Hence $a=1$, $b=1440$ and $100 a+b=1540$."
+   ]
+  ]
+ },
+ "number_theory_test_132": {
+  "solution": [
+   [
+    "1267 is achievable with $\\{1,1+60, \\ldots, 1+60 \\cdot 6\\}$, so it is the answer.",
+    "1267 is achievable with $\\{1,1+60, \\ldots, 1+60 \\cdot 6\\}$: all elements are $1$ modulo $60$, so for $1 \\leq i \\leq 6$ any $i$ of them have a sum divisible by $i$, and the sum of all seven is $1267=7 \\cdot 181$. So it is the answer."
+   ]
+  ]
+ },
+ "number_theory_test_137": {
+  "solution": [
+   [
+    "55 Notice that",
+    "Notice that"
+   ]
+  ]
+ },
+ "number_theory_test_138": {
+  "solution_until": "Solution 2.",
+  "solution": [
+   [
+    "Solution 1. It suffices",
+    "It suffices"
+   ]
+  ]
+ },
+ "number_theory_test_144": {
+  "solution": [
+   [
+    "\\begin{tabular}",
+    "\\begin{array}"
+   ],
+   [
+    "\\end{tabular}",
+    "\\end{array}"
+   ]
+  ]
+ },
+ "number_theory_test_145": {
+  "solution": [
+   [
+    "share a common factor greater than 1, namely $y$.",
+    "share a common factor greater than 1, namely $y$. Conversely, if the digits $A \\geq 1$ and $B$ of $n$ share a common factor $y>1$, then $x=10 \\cdot \\frac{A}{y}+\\frac{B}{y}$ satisfies $x y=n$ and $s(x) s(y)=A+B=s(n)$, so $n$ is zesty."
+   ]
+  ]
+ },
+ "number_theory_test_150": {
+  "solution": [
+   [
+    "divides $p-1$, hence is relatively prime to any $p \\leq 7$.",
+    "divides $p-1$, which has no prime factors other than 2 and 3, hence is relatively prime to $n$."
+   ],
+   [
+    "for each of these $p$.",
+    "for each of these $p$. The values in the range are $n=211,421, \\ldots, 1891$, so there are 9 of them."
+   ]
+  ]
+ },
+ "number_theory_test_152": {
+  "solution": [
+   [
+    "take $(p, q)=(3,5),(5,11),(3,7)$, respectively.",
+    "take $(p, q)=(3,5),(5,11),(3,7)$, respectively. The sum is $4+6+10=20$."
+   ]
+  ]
+ },
+ "number_theory_test_157": {
+  "solution": [
+   [
+    "the peacock 1840529637, which is the one shown earlier to work.",
+    "the peacock 1840529637, whose double 3681059274 is also a peacock."
+   ],
+   [
+    "The order in which digits get polled to construct 1840529637; note the 4 connected components in the high queue. The circled digits are those that have been marked for carrying. Proof.",
+    "Proof."
+   ],
+   [
+    "mark the digits $0,1,2,3,9$ marked to receive a carry",
+    "mark the digits $0,1,2,3,9$ to receive a carry"
+   ],
+   [
+    "inluding",
+    "including"
+   ],
+   [
+    "meaning all ten digits are present after adding in the carries.",
+    "meaning all ten digits are present after adding in the carries. Conversely, if $2 x$ is a peacock, then it has ten digits, so the leading digit of $x$ is at most 4; and since the two digits of each pair give the same units digit before carrying, exactly one of them must receive a carry (otherwise $2 x$ would repeat a digit), which makes five carries."
+   ]
+  ]
+ },
+ "number_theory_test_162": {
+  "solution": [
+   [
+    "gives precisely other Fibonacci number",
+    "gives precisely every other Fibonacci number"
+   ]
+  ]
+ },
+ "number_theory_test_165": {
+  "solution": [
+   [
+    "changing the last 0 to a 1, the ensuing string of 1's to 0's, and then changing the next rightmost 0 to a 1",
+    "changing the final string of 1's to 0's and then changing the rightmost 0 (the one just before that string, or a leading 0) to a 1"
+   ]
+  ]
+ },
+ "number_theory_test_170": {
+  "solution": [
+   [
+    "we have from the previous paragraph that",
+    "we have from the previous sentence that"
+   ]
+  ]
+ },
+ "number_theory_test_174": {
+  "solution": [
+   [
+    "Let \\varphi(n)$",
+    "Let $\\varphi(n)$"
+   ],
+   [
+    "Since \\varphi(m n)",
+    "Since $\\varphi(m n)"
+   ],
+   [
+    "we have \\varphi(2001)",
+    "we have $\\varphi(2001)"
+   ],
+   [
+    "be the number of integers less than $n$",
+    "be the number of positive integers less than $n$"
+   ]
+  ]
+ },
+ "number_theory_test_177": {
+  "solution": [
+   [
+    "$$N=m+n=",
+    "$$N=\\ell+m="
+   ]
+  ]
+ },
+ "number_theory_test_179": {
+  "solution": [
+   [
+    "we can achieve all $k$ from 2 through $N$, where $N$ is odd.",
+    "we can achieve all $k$ from 2 through $N$, where $N$ is odd. The special integers less than 100 are therefore 2 and the 49 odd numbers $3,5, \\ldots, 99$, for a total of 50."
+   ]
+  ]
+ },
+ "number_theory_test_181": {
+  "solution": [
+   [
+    "Let $n$ be the largest integer in the circle.",
+    "Let $n$ be the largest integer in the circle. If $n=2$, all the numbers are 2, but then each would have to be $\\operatorname{gcd}(2,2)+1=3$, a contradiction; so $n \\geq 3$."
+   ]
+  ]
+ },
+ "number_theory_test_184": {
+  "solution": [
+   [
+    "(5+$ $2)",
+    "(5+2)"
+   ]
+  ]
+ },
+ "number_theory_test_189": {
+  "solution": [
+   [
+    "we need $n=p^{k}, 2 p^{k}$, or 4.",
+    "we need $n=p^{k}$ or $2 p^{k}$ with $p$ an odd prime, or $n=4$."
+   ],
+   [
+    "is 2 if $p$ is odd, 4 if $p=2$ and $i \\geq 3$, and 2 if $p=i=2$.",
+    "is 2 if $p$ is odd, 4 if $p=2$ and $i \\geq 3$, 2 if $p=i=2$, and 1 if $p=2$ and $i=1$."
+   ]
+  ]
+ },
+ "number_theory_test_190": {
+  "solution": [
+   [
+    "(since otherwise $n>100$)",
+    "(for $p=5, q=3$ we get $n=75$, which has the divisors $3<5<2 \\cdot 3$ and is not loose, and in all other cases $n>100$)"
+   ]
+  ]
+ },
+ "number_theory_test_191": {
+  "solution": [
+   [
+    "a_{1}, a_{2}, \\ldots, a_{B}",
+    "a_{1}, a_{2}, \\ldots, a_{N}"
+   ],
+   [
+    "must be a 5 times a perfect square",
+    "must be 5 times a perfect square"
+   ],
+   [
+    "\\frac{2021}{5}",
+    "\\frac{2022}{5}"
+   ]
+  ]
+ },
+ "number_theory_test_198": {
+  "solution_until": "Solution 2:",
+  "solution": [
+   [
+    "we may break this up as",
+    "and since our $n$ is squarefree, we may break this up as"
+   ],
+   [
+    "Solution 1: ",
+    ""
+   ]
+  ]
+ },
+ "number_theory_test_199": {
+  "solution": [
+   [
+    "But then $m$ must also be even, contrary to the minimality of $k$.",
+    "But then $m$ must also be even. If $m>4$, this contradicts the minimality of $k$. If $m=4$, then $\\left(x^{2}-y^{2}\\right)\\left(x^{2}+y^{2}\\right)=2^{a}$; dividing out common factors of 2 we may take $x, y$ odd, so $x^{2}+y^{2} \\equiv 2(\\bmod 4)$ is a power of 2 greater than 2, impossible."
+   ],
+   [
+    "If both are odd, we have $(x-y)\\left(x^{n-1}+\\ldots+y^{n-1}\\right)$.",
+    "If both are odd, we have $(x-y)\\left(x^{n-1}+\\ldots+y^{n-1}\\right)=2^{k}$."
+   ]
+  ]
+ },
+ "number_theory_test_210": {
+  "solution": [
+   [
+    "there are three cases",
+    "there are four cases"
+   ],
+   [
+    "(c) \\(c-a=p^{2}\\)",
+    "(c) \\(c-a=q\\) and \\(c+a=p^{2} q\\) : Then \\(a=\\frac{p^{2} q-q}{2}\\), which is greater than \\(p q\\) for \\(p \\geq 3\\) and is not an integer for \\(p=2\\). (d) \\(c-a=p^{2}\\)"
+   ],
+   [
+    "\\(a=\\frac{q^{2}-p^{2}}{2}\\) which we",
+    "\\(a=\\frac{q^{2}-p^{2}}{2}\\), which is an integer only if \\(p\\) is odd, and which we"
+   ],
+   [
+    "\\frac{q^{2}-p^{2}}{2} <p q q^{2} <2 p q+p^{2} 2 q^{2} <(q+p)^{2} \\sqrt{2} q <q+p (\\sqrt{2}-1) q <p<q",
+    "\\frac{q^{2}-p^{2}}{2}<p q \\iff q^{2}<2 p q+p^{2} \\iff 2 q^{2}<(q+p)^{2} \\iff \\sqrt{2} q<q+p \\iff (\\sqrt{2}-1) q<p"
+   ],
+   [
+    "distinct prime pairs \\((p, q)\\)",
+    "pairs \\((p, q)\\) of distinct odd primes"
+   ],
+   [
+    "borderline case are",
+    "borderline cases are"
+   ],
+   [
+    "\\frac{3}{7} \\approx .42>",
+    "\\frac{3}{7} \\approx .429>"
+   ],
+   [
+    "\\frac{7}{17} \\approx .411<",
+    "\\frac{7}{17} \\approx .412<"
+   ]
+  ]
+ },
+ "number_theory_test_211": {
+  "solution": [
+   [
+    "So the largest two unachievable values are 39 and 31.",
+    "No smaller score that is \\(7(\\bmod 8)\\) is attainable: we need \\(b+3 c \\equiv 7(\\bmod 8)\\), so \\(c=0\\) forces \\(b \\geq 7\\) (score at least 63), \\(c=1\\) forces \\(b \\geq 4\\) (at least 55), \\(c=2\\) forces \\(b \\geq 1\\) (at least 47), and \\(c \\geq 3\\) gives at least 57. In every other residue class all scores above 30 are attainable. So the largest two unachievable values are 39 and 31."
+   ]
+  ]
+ },
+ "number_theory_test_217": {
+  "solution": [
+   [
+    "there exists a value of $k$ such that $m$ divides $10^{k}-1$ (for example, $k=\\phi(m)$ ).",
+    "there exist arbitrarily large values of $k$ such that $m$ divides $10^{k}-1$ (for example, the multiples of $\\phi(m)$ ); take such a $k$ for which the substring 11235 already appears within the first $k$ decimals of $\\frac{a}{m}$."
+   ]
+  ]
+ },
+ "number_theory_test_226": {
+  "solution": [
+   [
+    "with modulo 4.",
+    "with modulo 4. Together with $7+1=2^{3}$ this gives exactly $11+3=14$ factors of 2, so $n=14$."
+   ]
+  ]
+ },
+ "number_theory_test_231": {
+  "solution": [
+   [
+    "thus $a_{n}=2^{2^{n-1}} .2014=2 \\cdot 19 \\cdot 53$ so we",
+    "thus $a_{n}=2^{2^{n-1}}$. Now $2014=2 \\cdot 19 \\cdot 53$, so we"
+   ],
+   [
+    "The 1 cm of these",
+    "The lcm of these"
+   ]
+  ]
+ },
+ "number_theory_test_259": {
+  "solution": [
+   [
+    "values of \\operatorname{gcd}(n, 91) are 1, 7, 13, 91.",
+    "values of $\\operatorname{gcd}(n, 91)$ are 1, 7, 13, 91."
+   ],
+   [
+    "such that \\operatorname{gcd}(n, 91)=91.",
+    "such that $\\operatorname{gcd}(n, 91)=91$."
+   ],
+   [
+    "for which \\operatorname{gcd}(n, 91)=7 (",
+    "for which $\\operatorname{gcd}(n, 91)=7$ ("
+   ],
+   [
+    "for which \\operatorname{gcd}(n, 91)=13 (",
+    "for which $\\operatorname{gcd}(n, 91)=13$ ("
+   ],
+   [
+    "for which \\operatorname{gcd}(n, 91)=1. Hence",
+    "for which $\\operatorname{gcd}(n, 91)=1$. Hence"
+   ]
+  ]
+ },
+ "number_theory_test_264": {
+  "solution": [
+   [
+    "there will be at least 31 's in",
+    "there will be at least three 1's in"
+   ],
+   [
+    "so 9 is a good number and can divide a good number.",
+    "so 9 is a good number and can divide a good number; but $27=11011_{2}$ has four 1's, so 27 cannot divide a good number."
+   ]
+  ]
+ },
+ "number_theory_test_266": {
+  "answer": [
+   [
+    "n=3",
+    "3"
+   ]
+  ],
+  "solution": [
+   [
+    "and therefore $(a^{2 p}-1, a^{q-1}-1)=a^{(2 p, q-1)}-1$.",
+    "and hence $a^{q-1}-1$. Since $q$ also divides $a^{2 p}-1$, it divides $(a^{2 p}-1, a^{q-1}-1)=a^{(2 p, q-1)}-1$."
+   ],
+   [
+    "be all the prime divisors of $n$",
+    "be all the odd prime divisors of $n$"
+   ],
+   [
+    "not summed in the L.H.S.",
+    "not summed in the R.H.S."
+   ]
+  ]
+ },
+ "number_theory_test_268": {
+  "solution": [
+   [
+    "\\sum_{d \\mid n}",
+    "\\sum_{d \\mid 100}"
+   ]
+  ]
+ },
+ "number_theory_test_271": {
+  "solution": [
+   [
+    "for all primes $p$. Using",
+    "for all primes $p$ dividing $a b$ (otherwise both valuations are 0). Using"
+   ]
+  ]
+ },
+ "number_theory_test_272": {
+  "solution": [
+   [
+    "As a result, $p(n)$ is a square if and only if $n$ is a square or $d$ is a multiple of 4.",
+    "As a result, if $n$ is not a perfect square, then $p(n)$ is a square if and only if $d$ is a multiple of 4."
+   ],
+   [
+    "$p(n)$ is even if and only if",
+    "$p(n)$ is a perfect square if and only if"
+   ],
+   [
+    "27 of them have $p(n)$ even.",
+    "27 of them have $p(n)$ a perfect square."
+   ]
+  ]
+ },
+ "number_theory_test_286": {
+  "solution": [
+   [
+    "does not qualify the property",
+    "does not have the property (its digit sum is 7)"
+   ],
+   [
+    "For each so the first and second set are basically",
+    "So the numbers in the first and second set are"
+   ],
+   [
+    "$x, x$ must be either even or odd, which makes exactly one of $\\{x 4, x 9\\}$ has",
+    "$x$, the digit sum of $x$ is either even or odd, so exactly one of $\\{x 4, x 9\\}$ has an"
+   ]
+  ]
+ },
+ "number_theory_test_290": {
+  "solution": [
+   [
+    "at most 1 element can be in $S$.",
+    "at most 1 element can be in $S$, since a difference of 1 divides every sum, and two numbers with difference 2 have an even sum."
+   ],
+   [
+    "$\\{1,4,7, \\ldots, 2014\\}$.",
+    "$\\{1,4,7, \\ldots, 2014\\}$: there all differences are divisible by 3, while all sums are $\\equiv 2(\\bmod 3)$."
+   ]
+  ]
+ },
+ "number_theory_test_291": {
+  "solution": [
+   [
+    "Our next smallest choice (in terms of $p+q+r+s$ ) is $\\{7,11,17,19\\}$, which works:",
+    "The next smallest choice (in terms of $p+q+r+s$ ) is $\\{7,11,13,19\\}$ with sum 50, which fails because only 11 is $-1(\\bmod 3)$. All other choices have sum at least 54, and $\\{7,11,17,19\\}$ works:"
+   ]
+  ]
+ },
+ "number_theory_test_296": {
+  "solution": [
+   [
+    "$401 \\leq n<100$",
+    "An integer $1 \\leq n<100$"
+   ],
+   [
+    "100 \\frac{1}{2} \\frac{4}{5}",
+    "100 \\cdot \\frac{1}{2} \\cdot \\frac{4}{5}"
+   ]
+  ]
+ },
+ "number_theory_test_297": {
+  "solution": [
+   [
+    "$N=7^{6^{5^{4^{2^{2^{2}}}}}}$",
+    "$N=7^{6^{5^{3^{2^{1}}}}}$"
+   ],
+   [
+    "$6^{5^{4^{3^{2^{1}}}}} \\equiv",
+    "$6^{5^{3^{2^{1}}}} \\equiv"
+   ],
+   [
+    "$6 \\cong 0",
+    "$6 \\equiv 0"
+   ],
+   [
+    "$6 \\cong 1",
+    "$6 \\equiv 1"
+   ]
+  ]
+ },
+ "number_theory_test_308": {
+  "solution": [
+   [
+    "Similar to the above, we need to check that the sum of the first $j$ terms is divisible by 9 if and only if $j=7$. There are 8 cases, but",
+    "Since $n \\geq 3^{k}=3 \\cdot 3^{k-1}$, the number $j$ of these terms that appear satisfies $3 \\leq j \\leq 8$. Similar to the above, we need to check that, for these $j$, the sum of the first $j$ terms is divisible by 9 if and only if $j=7$. There are 6 cases, but"
+   ]
+  ]
+ },
+ "number_theory_test_316": {
+  "solution": [
+   [
+    "such that \\operatorname{gcd}",
+    "such that $\\operatorname{gcd}"
+   ],
+   [
+    "and hence \\operatorname{gcd}",
+    "and hence $\\operatorname{gcd}"
+   ]
+  ]
+ },
+ "number_theory_test_317": {
+  "solution": [
+   [
+    "k^{k} \\equiv 1(\\bmod p)",
+    "k^{k} \\equiv-1(\\bmod p)"
+   ],
+   [
+    "x^{\\frac{p-1}{b}}-1$",
+    "x^{\\frac{p-1}{b}}-1=0$"
+   ],
+   [
+    "and 20103 to get",
+    "and 20203 to get"
+   ]
+  ]
+ },
+ "number_theory_test_322": {
+  "solution": [
+   [
+    "we need to subtract the 57 pairs where \\(a=b\\)",
+    "we note that \\(b=57\\) forces \\(57 \\mid a^{2}\\), hence \\(a=57\\) (57 is squarefree), so \\(b=57\\) adds no pair with \\(a<b\\); we need to subtract the 57 pairs where \\(a=b\\)"
+   ]
+  ]
+ },
+ "number_theory_test_323": {
+  "solution": [
+   [
+    "\\frac{7}{4} \\cdot \\frac{4}{3} \\cdot \\frac{p}{p+1}$, so $\\frac{p+1}{p}>\\frac{9}{7} \\Longrightarrow p<4.5$",
+    "\\frac{7}{4} \\cdot \\frac{4}{3} \\cdot \\frac{p+1}{p}$, so $\\frac{p+1}{p} \\geq \\frac{9}{7} \\Longrightarrow p \\leq 3.5$"
+   ],
+   [
+    "\\frac{5}{2} \\cdot \\frac{p}{p+1}",
+    "\\frac{5}{2} \\cdot \\frac{p+1}{p}"
+   ],
+   [
+    "We now work through the numbers with 3 distinct divisors.",
+    "We now work through the numbers with 3 distinct prime divisors."
+   ],
+   [
+    "Thus, $n$ can't have 2 distinct prime divisors and must",
+    "Thus, $n$ can't have 2 distinct prime divisors (nor can it be 1 or a prime power, since then $s(n)<2 n$) and must"
+   ],
+   [
+    "Then, if 5 is not a prime divisor, then if $n$ is $2 \\cdot 3 \\cdot p$, it has",
+    "Let $p \\geq 5$ be the third prime divisor. If $n$ is $2 \\cdot 3 \\cdot p$, it has"
+   ]
+  ]
+ },
+ "number_theory_test_329": {
+  "solution": [
+   [
+    "$2^{n} \\equiv k \\bmod 25 \\mathrm{We}$ can also show",
+    "$2^{n} \\equiv k \\bmod 25$. We can also show"
+   ]
+  ]
+ },
+ "number_theory_test_375": {
+  "solution_until": "\\n\\n\\textbf{Second solution",
+  "solution": [
+   [
+    "\\n\\n\\textbf{First solution.}",
+    "\n\nFirst solution."
+   ],
+   [
+    "First solution. ",
+    ""
+   ]
+  ]
+ },
+ "number_theory_test_414": {
+  "solution": [
+   [
+    "n = 1000a + 100b + 10c + d",
+    "n = 1000p + 100q + 10r + s"
+   ],
+   [
+    "n' = 1000(a+1) + 100(b+1) + 10(c+1) + (d+1)",
+    "n' = 1000(p+1) + 100(q+1) + 10(r+1) + (s+1)"
+   ],
+   [
+    "\\((1, 1111)\\), \\( (11, 101) \\).",
+    "\\((1, 1111)\\), \\( (11, 101) \\). The pair \\((1, 1111)\\) gives \\( a = 555 \\), which is outside the range above."
+   ]
+  ]
+ },
+ "number_theory_test_470": {
+  "solution": [
+   [
+    "- Modulo 17: Similarly, there exists at least one factor of 17.\n",
+    "- Modulo 17: Similarly, there exists at least one factor of 17.\n\nIndeed, if a prime \\( p \\leq 17 \\) does not divide \\( n \\), then \\( kn \\equiv -1 \\pmod{p} \\) for some \\( 1 \\leq k \\leq p-1 \\leq 16 \\), so \\( p \\) divides the factor \\( kn+1 \\).\n"
+   ],
+   [
+    "### Step 3: Conclude the GCD\n",
+    "### Step 3: Conclude the GCD\n\nSince \\( P(1) = 17! \\), no prime above 17 divides the GCD. For a prime \\( p \\leq 17 \\), in \\( P(p) = p(p+1)(2p+1)\\cdots(16p+1) \\) only the first factor is divisible by \\( p \\), so \\( p^2 \\) does not divide the GCD.\n"
+   ],
+   [
+    "will be divisible by 5 over five consecutive values, thus",
+    "will be divisible by 5 for every \\( n \\), thus"
+   ]
+  ]
+ }
+}

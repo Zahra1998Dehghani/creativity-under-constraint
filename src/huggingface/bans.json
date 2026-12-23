@@ -1,0 +1,7035 @@
+[
+ {
+  "id": "algebra_test_20",
+  "sha": "e9dd18eea4f1",
+  "method": "the AM-GM inequality",
+  "alternative": "the Cauchy-Schwarz inequality or a convexity/Jensen argument",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_45",
+  "sha": "43311fa11cc2",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "complex conjugates and an algebraic inequality",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_100",
+  "sha": "6ddc51b386ec",
+  "method": "telescoping sums",
+  "alternative": "ratios of consecutive tail sums and nested maximisation of quadratics",
+  "fingerprints": [
+   "telescop",
+   "collaps"
+  ]
+ },
+ {
+  "id": "algebra_test_140",
+  "sha": "31f72edb4752",
+  "method": "the angle addition and subtraction formulas",
+  "alternative": "the Cauchy-Schwarz inequality (equality case for unit vectors)",
+  "fingerprints": [
+   "angle[- ](addition|subtraction|sum|difference)",
+   "(addition|subtraction|sum|difference|compound)[- ](angle )?(formula|identit)"
+  ]
+ },
+ {
+  "id": "algebra_test_152",
+  "sha": "a650e11dadbb",
+  "method": "calculus (derivatives)",
+  "alternative": "the discriminant of the cubic",
+  "fingerprints": [
+   "derivative",
+   "critical point",
+   "local (max|min)",
+   "\\\\lim",
+   "f\\s*'\\s*\\(",
+   "f\\^\\{?\\\\prime"
+  ]
+ },
+ {
+  "id": "algebra_test_174",
+  "sha": "2fe752dd63e3",
+  "method": "the stars-and-bars technique",
+  "alternative": "direct summation over one variable",
+  "fingerprints": [
+   "stars\\s+and\\s+bars",
+   "balls?\\s+(?:and|in)\\s+urns?"
+  ]
+ },
+ {
+  "id": "algebra_test_179",
+  "sha": "2a0b99ba04f7",
+  "method": "the parametrization of Pythagorean triples",
+  "alternative": "the rational root theorem applied to an inradius relation",
+  "fingerprints": [
+   "euclid",
+   "pythagorean",
+   "parametri[sz]",
+   "2\\s*m\\s*n",
+   "\\b2\\s*m\\s*n\\b",
+   "m\\^\\{?2\\}?\\s*-\\s*n\\^\\{?2\\}?"
+  ]
+ },
+ {
+  "id": "algebra_test_186",
+  "sha": "3795c713ad11",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_193",
+  "sha": "4759fdadd52c",
+  "method": "elementary symmetric polynomials",
+  "alternative": "eliminating c with the binomial theorem",
+  "fingerprints": [
+   "newton",
+   "\\\\?sigma_",
+   "symmetric (polynomial|function|sum)",
+   "ab\\s*\\+\\s*(bc|ac|ca)\\s*\\+"
+  ]
+ },
+ {
+  "id": "algebra_test_200",
+  "sha": "a0247ad3b7ad",
+  "method": "the place-value expansion of the number",
+  "alternative": "the divisibility rules for 9 and 11",
+  "fingerprints": [
+   "place[- ]value"
+  ]
+ },
+ {
+  "id": "algebra_test_202",
+  "sha": "3842c7909aa4",
+  "method": "symmetry arguments",
+  "alternative": "Euler's formula (V-E+F=2)",
+  "fingerprints": [
+   "symmetr",
+   "reflect",
+   "mirror",
+   "octant",
+   "\\bwlog\\b",
+   "\\bhalf\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_207",
+  "sha": "b546c1ef3d02",
+  "method": "Newton's identities (or any recurrence for the power sums of the roots)",
+  "alternative": "polynomial division (reducing a^5 modulo the cubic)",
+  "fingerprints": [
+   "newton",
+   "S_\\{?\\s*n\\s*\\+\\s*3\\s*\\}?",
+   "S_\\{?\\s*n\\s*\\+\\s*2\\s*\\}?"
+  ]
+ },
+ {
+  "id": "algebra_test_208",
+  "sha": "c88cf6ab7014",
+  "method": "telescoping sums",
+  "alternative": "generating functions with the geometric series",
+  "fingerprints": [
+   "telescop",
+   "collaps"
+  ]
+ },
+ {
+  "id": "algebra_test_224",
+  "sha": "7e1e9d0aaaa8",
+  "method": "the 2-adic valuation (writing an integer as a power of 2 times an odd number)",
+  "alternative": "Hermite's identity with a telescoping sum",
+  "fingerprints": [
+   "2-adic",
+   "valuation",
+   "power of (2|two) times",
+   "odd part"
+  ]
+ },
+ {
+  "id": "algebra_test_225",
+  "sha": "bc74d224a2bd",
+  "method": "mathematical induction",
+  "alternative": "the shift operator and the binomial theorem",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "algebra_test_238",
+  "sha": "bb84d546124f",
+  "method": "mathematical induction",
+  "alternative": "Binet's formula",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "algebra_test_244",
+  "sha": "672aac122d48",
+  "method": "working backwards through preimages",
+  "alternative": "the trigonometric substitution c = 1+2cos(theta)",
+  "fingerprints": [
+   "backwards?",
+   "pre-?images?",
+   "inverse image",
+   "work(ing)?\\s+backwards?",
+   "f\\^\\{?-\\s*\\d"
+  ]
+ },
+ {
+  "id": "algebra_test_246",
+  "sha": "618c92a02134",
+  "method": "mathematical induction",
+  "alternative": "the characteristic equation with complex roots (a closed form for a_n)",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "algebra_test_251",
+  "sha": "85f7cf50f56f",
+  "method": "completing the square",
+  "alternative": "the method of undetermined coefficients",
+  "fingerprints": [
+   "complet\\w*\\s+the\\s+square"
+  ]
+ },
+ {
+  "id": "algebra_test_257",
+  "sha": "a91ece4fa645",
+  "method": "coefficient comparison",
+  "alternative": "the factorization x^3-1=(x-1)b(x) with the binomial theorem",
+  "fingerprints": [
+   "compar\\w+ (the )?coefficients?",
+   "match\\w* (the )?(terms|coefficients)",
+   "equat\\w+ (the )?coefficients"
+  ]
+ },
+ {
+  "id": "algebra_test_277",
+  "sha": "6c3a745e831a",
+  "method": "the difference of squares factorization",
+  "alternative": "Vieta's formulas",
+  "fingerprints": [
+   "difference of (two )?squares",
+   "differences? of (two )?squares",
+   "differences?\\s+of\\s+(two\\s+)?squares",
+   "difference[- ]of[- ](two[- ])?squares",
+   "differences?[- ]of[- ](two[- ])?squares",
+   "difference of (two )?(perfect )?squares"
+  ]
+ },
+ {
+  "id": "algebra_test_279",
+  "sha": "6bb5b872a3cc",
+  "method": "complex numbers",
+  "alternative": "polynomial division (order of z modulo each factor)",
+  "fingerprints": [
+   "complex number",
+   "e\\^\\{?i",
+   "\\\\omega\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_282",
+  "sha": "2a039f0f18c3",
+  "method": "the polar form of complex numbers",
+  "alternative": "multiplicativity of the modulus and Vieta's formulas",
+  "fingerprints": [
+   "polar",
+   "\\bcis\\b",
+   "\\barg(ument)?\\b",
+   "\\\\sin",
+   "\\\\theta",
+   "e\\s*\\^\\s*\\{?\\s*i"
+  ]
+ },
+ {
+  "id": "algebra_test_284",
+  "sha": "0fe0afb9bf8a",
+  "method": "the geometric series formula",
+  "alternative": "shifting by the fixed point of each recursion",
+  "fingerprints": [
+   "geometric",
+   "\\binfinite sum\\b",
+   "1\\s*\\+\\s*\\\\?frac\\{?1\\}?\\{?2\\}?\\s*\\+",
+   "1\\s*\\+\\s*x\\s*\\+\\s*x\\^\\{?2",
+   "2\\^\\{k-1\\}\\s*\\+\\s*2\\^\\{k-2\\}",
+   "4\\^\\{k-1\\}\\s*\\+\\s*4\\^\\{k-2\\}"
+  ]
+ },
+ {
+  "id": "algebra_test_286",
+  "sha": "3a8decdd4a13",
+  "method": "conjugates (rationalisation)",
+  "alternative": "a symmetric parametrisation of sqrt(x), sqrt(y) about their mean, followed by squaring",
+  "fingerprints": [
+   "conjugat",
+   "rationali[sz]"
+  ]
+ },
+ {
+  "id": "algebra_test_290",
+  "sha": "7ed8bb44c4d3",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "complex numbers",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_296",
+  "sha": "c4f9c22205ae",
+  "method": "mathematical induction",
+  "alternative": "taking reciprocals to get an arithmetic sequence",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "algebra_test_298",
+  "sha": "04412841fd4d",
+  "method": "symmetry arguments",
+  "alternative": "a direct sign-counting bound with a construction",
+  "fingerprints": [
+   "symmetr",
+   "reflect",
+   "mirror",
+   "octant",
+   "\\bwlog\\b",
+   "\\bhalf\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_301",
+  "sha": "49be91ac4276",
+  "method": "complex numbers",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "complex number",
+   "e\\^\\{?i",
+   "\\\\omega\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_305",
+  "sha": "e9efcba41e0f",
+  "method": "the AM-GM inequality",
+  "alternative": "the discriminant condition for a quadratic in t=x/y",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_306",
+  "sha": "643767b91188",
+  "method": "the layer-cake decomposition (counting pairs with min at least k for each threshold k)",
+  "alternative": "an exchange argument (swapping adjacent values)",
+  "fingerprints": [
+   "threshold",
+   "layer.?cake",
+   "\\\\geq?\\s*k\\b",
+   "x_\\{?k\\}?\\s*y_\\{?k"
+  ]
+ },
+ {
+  "id": "algebra_test_309",
+  "sha": "d80657d0a940",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "expanding in terms of the product xy",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_312",
+  "sha": "9f70ea53b90d",
+  "method": "the binomial expansion (expanding a power of a sum such as (x+y)^3)",
+  "alternative": "the factorization of the sum of three cubes minus three times the product",
+  "fingerprints": [
+   "binomial (expansion|theorem|formula)",
+   "\\(x\\s*\\+\\s*y\\)\\s*\\^\\s*\\{?3\\}?",
+   "3\\s*x\\^\\{?2\\}?\\s*y\\s*\\+\\s*3\\s*x\\s*y\\^\\{?2\\}?"
+  ]
+ },
+ {
+  "id": "algebra_test_339",
+  "sha": "932735fd81bb",
+  "method": "the AM-GM inequality",
+  "alternative": "calculus (critical point of a two-variable function, or Lagrange multipliers)",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_341",
+  "sha": "34a0682d7fbd",
+  "method": "complex numbers",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "complex number",
+   "e\\^\\{?i",
+   "\\\\omega\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_343",
+  "sha": "6d84cfe23a2a",
+  "method": "the AM-GM inequality",
+  "alternative": "maximising one variable at a time with a quadratic vertex and a derivative",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_344",
+  "sha": "550ee799ef54",
+  "method": "the parametrization of Pythagorean triples",
+  "alternative": "Fermat's Little Theorem",
+  "fingerprints": [
+   "euclid",
+   "pythagorean",
+   "parametri[sz]",
+   "2\\s*m\\s*n",
+   "\\b2\\s*m\\s*n\\b",
+   "m\\^\\{?2\\}?\\s*-\\s*n\\^\\{?2\\}?"
+  ]
+ },
+ {
+  "id": "algebra_test_349",
+  "sha": "5412112e0961",
+  "method": "the Fibonacci recurrence",
+  "alternative": "long division",
+  "fingerprints": [
+   "fibonacci",
+   "recursion|recurrence|recursive"
+  ]
+ },
+ {
+  "id": "algebra_test_350",
+  "sha": "afc2e14a9da1",
+  "method": "mathematical induction",
+  "alternative": "a telescoping product of the ratios (a_{n+1}-1)/(a_n-1)",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "algebra_test_354",
+  "sha": "a9afddde253e",
+  "method": "the Chinese Remainder Theorem",
+  "alternative": "periodicity of powers mod 1000",
+  "fingerprints": [
+   "chinese remainder",
+   "\\bCRT\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_360",
+  "sha": "8ab175d5f887",
+  "method": "the factor theorem",
+  "alternative": "complex numbers",
+  "fingerprints": [
+   "factor theorem",
+   "is a root",
+   "is a factor",
+   "factors? of \\$?P",
+   "remainder theorem",
+   "\\broots?\\s+of\\s+the\\s+(left|right)"
+  ]
+ },
+ {
+  "id": "algebra_test_361",
+  "sha": "221f42c6f789",
+  "method": "mathematical induction",
+  "alternative": "divisibility and inequality bounds along the binary chain of 137",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "algebra_test_366",
+  "sha": "459d62378874",
+  "method": "an interchange of the order of summation",
+  "alternative": "summation by parts (Abel summation)",
+  "fingerprints": [
+   "\\bswap",
+   "fubini",
+   "tonelli",
+   "interchang",
+   "order of (the )?summation",
+   "switch(ing)? the (order|sums)"
+  ]
+ },
+ {
+  "id": "algebra_test_367",
+  "sha": "4ced497eab3f",
+  "method": "mathematical induction",
+  "alternative": "shifting and subtracting the expanded series (S - S/2)",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "algebra_test_373",
+  "sha": "7d0b00241bcf",
+  "method": "elimination (adding or subtracting multiples of the equations)",
+  "alternative": "solving one equation for a variable and substituting",
+  "fingerprints": [
+   "eliminat",
+   "multipl(y|ying) .{0,40}equations?",
+   "subtract",
+   "row (operation|reduc)",
+   "add(ing|ed)?\\b.{0,40}equations"
+  ]
+ },
+ {
+  "id": "algebra_test_378",
+  "sha": "5b8b8c906958",
+  "method": "Vieta's formulas (elementary symmetric functions of the roots)",
+  "alternative": "the logarithmic derivative P'(x)/P(x)",
+  "fingerprints": [
+   "elementary\\s+symmetric",
+   "sum\\s+of\\s+(the\\s+)?roots",
+   "product\\s+of\\s+(the\\s+)?roots",
+   "symmetric\\s+(polynomial|function|sum)s?",
+   "vi[eèé]t[ea]"
+  ]
+ },
+ {
+  "id": "algebra_test_379",
+  "sha": "ca40dcb3cfdf",
+  "method": "the triangle inequality",
+  "alternative": "polar form with the cosine of the angle difference",
+  "fingerprints": [
+   "triangle inequality",
+   "reverse triangle",
+   "triangle\\s+inequalit",
+   "sum of (any )?two sides",
+   "RQ\\s*\\+\\s*RS\\s*>",
+   "\\|\\s*a\\s*\\+\\s*b\\s*\\|\\s*\\\\le"
+  ]
+ },
+ {
+  "id": "algebra_test_382",
+  "sha": "49477579d8ea",
+  "method": "the Chinese Remainder Theorem",
+  "alternative": "a single congruence modulo 73 plus the units digit",
+  "fingerprints": [
+   "chinese remainder",
+   "\\bCRT\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_383",
+  "sha": "18955f409d3c",
+  "method": "an exchange argument (trading units of one variable for units of the next)",
+  "alternative": "parity with direct bounding",
+  "fingerprints": [
+   "\\bswap",
+   "exchang",
+   "replac(e|ing)"
+  ]
+ },
+ {
+  "id": "algebra_test_385",
+  "sha": "3cc69583a8f0",
+  "method": "Newton's identities",
+  "alternative": "factoring the product over roots of unity",
+  "fingerprints": [
+   "newton",
+   "power sums?",
+   "\\bk\\s*b_\\{?k\\}?"
+  ]
+ },
+ {
+  "id": "algebra_test_388",
+  "sha": "38e054dfa836",
+  "method": "complex numbers",
+  "alternative": "the tangent multiple-angle formulas with Vieta's formulas",
+  "fingerprints": [
+   "complex number",
+   "e\\^\\{?i",
+   "\\\\omega\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_389",
+  "sha": "e22b7a88d51f",
+  "method": "a linear recurrence",
+  "alternative": "determinants (Hankel determinant)",
+  "fingerprints": [
+   "recurrence",
+   "s_\\{?n\\s*\\+\\s*1",
+   "\\(x\\s*\\+\\s*y\\)\\s*\\("
+  ]
+ },
+ {
+  "id": "algebra_test_394",
+  "sha": "80e0ecb1564b",
+  "method": "modular arithmetic",
+  "alternative": "the Euclidean algorithm",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "algebra_test_401",
+  "sha": "07d8084057ab",
+  "method": "the AM-GM inequality",
+  "alternative": "ordering the variables and bounding each floor directly",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_409",
+  "sha": "c065348d0ee4",
+  "method": "the sum of cubes factorization",
+  "alternative": "trial division and Fermat's factorization method",
+  "fingerprints": [
+   "\\bcubes?\\b",
+   "sum of (two )?cubes",
+   "(sum|difference) of (two )?cubes",
+   "x\\s*\\^\\s*\\{?\\s*6",
+   "\\^\\s*\\{?\\s*3\\s*\\}?\\s*\\+\\s*1\\b",
+   "3x\\s*\\^\\s*\\{?\\s*2\\s*\\}?\\s*\\+\\s*3x"
+  ]
+ },
+ {
+  "id": "algebra_test_416",
+  "sha": "2b642478a1d6",
+  "method": "generating functions",
+  "alternative": "roots of unity and linear independence of exponential sequences",
+  "fingerprints": [
+   "generating function",
+   "coefficient of\\s*x"
+  ]
+ },
+ {
+  "id": "algebra_test_419",
+  "sha": "a4475a734186",
+  "method": "working backwards (reconstructing the amounts from the end)",
+  "alternative": "a forward computation with an invariant quantity (the shortfall from 1024 doubles)",
+  "fingerprints": [
+   "backward",
+   "in reverse",
+   "\\bwork(ing|ed)? back\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_425",
+  "sha": "b7ee806df524",
+  "method": "Simon's Favorite Factoring Trick (completing the product, as in (a_n - n)(a_{n-1} - (n-1)) = n(n-1))",
+  "alternative": "taking reciprocals to get a linear relation",
+  "fingerprints": [
+   "simon'?s favou?rite",
+   "complet\\w+ the (product|rectangle)",
+   "\\bSFFT\\b",
+   "\\(\\s*a_\\{?[kn]\\}?\\s*-\\s*[kn]\\s*\\)",
+   "b_\\{?[kn]\\}?\\s*=\\s*a_\\{?[kn]\\}?\\s*-\\s*[kn]"
+  ]
+ },
+ {
+  "id": "algebra_test_429",
+  "sha": "8f0b3dae1d14",
+  "method": "the binomial theorem",
+  "alternative": "a recurrence for the power sums",
+  "fingerprints": [
+   "binom",
+   "4\\s*a\\^\\{?3\\}?",
+   "6\\s*a\\^\\{?2\\}?"
+  ]
+ },
+ {
+  "id": "algebra_test_431",
+  "sha": "1ca3aa3afd83",
+  "method": "the change of variables to consecutive differences (x = b - a, y = c - b)",
+  "alternative": "iterated geometric series, summing over one original variable at a time",
+  "fingerprints": [
+   "consecutive differences",
+   "x\\s*=\\s*b\\s*-\\s*a",
+   "y\\s*=\\s*c\\s*-\\s*b",
+   "b\\s*=\\s*a\\s*\\+\\s*[a-z]",
+   "c\\s*=\\s*b\\s*\\+\\s*[a-z]"
+  ]
+ },
+ {
+  "id": "algebra_test_433",
+  "sha": "c20b0e3a3d03",
+  "method": "the AM-GM inequality",
+  "alternative": "calculus (derivatives)",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_438",
+  "sha": "ffa02d85952e",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "algebraic identities in a, b, c",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_440",
+  "sha": "c73b09f34125",
+  "method": "the factor theorem",
+  "alternative": "comparing coefficients (undetermined coefficients)",
+  "fingerprints": [
+   "factor theorem",
+   "is a root",
+   "is a factor",
+   "factors? of \\$?P",
+   "remainder theorem",
+   "\\broots?\\s+of\\s+the\\s+(left|right)"
+  ]
+ },
+ {
+  "id": "algebra_test_443",
+  "sha": "dfb44900fa16",
+  "method": "completing the square",
+  "alternative": "the quadratic formula or factoring",
+  "fingerprints": [
+   "complet\\w*\\s+the\\s+square"
+  ]
+ },
+ {
+  "id": "algebra_test_447",
+  "sha": "efd6cea7e0ac",
+  "method": "the AM-GM inequality",
+  "alternative": "the discriminant condition for t=x+2/x, with monotonicity",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_455",
+  "sha": "a5cc54504f91",
+  "method": "completing the square (writing the expression as a sum of squares)",
+  "alternative": "partial derivatives (minimising a convex quadratic function)",
+  "fingerprints": [
+   "perfect squares?",
+   "complet\\w* (the )?squares?",
+   "sums? of (perfect |weighted )?squares",
+   "\\\\sqrt\\{p_"
+  ]
+ },
+ {
+  "id": "algebra_test_460",
+  "sha": "2ef66eb04399",
+  "method": "roots of unity (such as the complex cube roots of unity)",
+  "alternative": "a polynomial whose roots are the cubes of the roots",
+  "fingerprints": [
+   "roots?\\s+of\\s+unity",
+   "ω",
+   "\\\\zeta",
+   "e\\^\\{?\\s*\\\\?(pi|π)\\s*i",
+   "e\\^\\{?\\s*\\(?\\s*2\\s*\\\\?(pi|π)\\s*i"
+  ]
+ },
+ {
+  "id": "algebra_test_465",
+  "sha": "247e01903de8",
+  "method": "generating functions",
+  "alternative": "Wallis integrals",
+  "fingerprints": [
+   "generating function",
+   "coefficient of\\s*x"
+  ]
+ },
+ {
+  "id": "algebra_test_466",
+  "sha": "d657fd5bcd44",
+  "method": "the difference of squares factorization",
+  "alternative": "modular arithmetic",
+  "fingerprints": [
+   "difference of (two )?squares",
+   "differences? of (two )?squares",
+   "differences?\\s+of\\s+(two\\s+)?squares",
+   "difference[- ]of[- ](two[- ])?squares",
+   "differences?[- ]of[- ](two[- ])?squares",
+   "difference of (two )?(perfect )?squares"
+  ]
+ },
+ {
+  "id": "algebra_test_469",
+  "sha": "a059b01b41c4",
+  "method": "modular arithmetic",
+  "alternative": "divided differences with size estimates",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "algebra_test_472",
+  "sha": "dc8674533d2b",
+  "method": "complex numbers",
+  "alternative": "a sum-of-squares identity with real numbers and modular arithmetic",
+  "fingerprints": [
+   "complex number",
+   "e\\^\\{?i",
+   "\\\\omega\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_473",
+  "sha": "73822d1761fe",
+  "method": "the factor theorem",
+  "alternative": "undetermined coefficients",
+  "fingerprints": [
+   "factor theorem",
+   "is a root",
+   "is a factor",
+   "factors? of \\$?P",
+   "remainder theorem",
+   "\\broots?\\s+of\\s+the\\s+(left|right)"
+  ]
+ },
+ {
+  "id": "algebra_test_474",
+  "sha": "78e07b21efba",
+  "method": "the substitution y = x + 1/x",
+  "alternative": "factoring into quadratics (undetermined coefficients)",
+  "fingerprints": [
+   "divid(e|ing)\\b.{0,40}\\bx\\^\\{?2\\}?",
+   "(reciprocal|palindromic) substitution",
+   "x\\s*\\+\\s*(1\\s*/\\s*x|\\\\[dt]?frac\\s*\\{?1\\}?\\s*\\{?x\\}?|x\\^\\{?-1\\}?)"
+  ]
+ },
+ {
+  "id": "algebra_test_478",
+  "sha": "7aadd7e06239",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "complex conjugates",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_482",
+  "sha": "b8009cec5fb9",
+  "method": "the change-of-base formula for logarithms",
+  "alternative": "rewriting the equation in exponential form",
+  "fingerprints": [
+   "change[- ]of[- ]base",
+   "1/2\\s*\\\\?log",
+   "\\\\frac\\{\\\\log",
+   "\\\\frac\\{\\\\(log|ln)",
+   "log\\s*\\S{1,8}\\s*/\\s*log",
+   "\\\\frac\\{1\\}\\{2\\}\\s*\\\\log"
+  ]
+ },
+ {
+  "id": "algebra_test_486",
+  "sha": "01c873b91690",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "substitution y = mx (slope parametrization)",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_495",
+  "sha": "d22d7c9656f1",
+  "method": "the reciprocal substitution b_i = 1/(a_i + 1)",
+  "alternative": "working backwards with numerator and denominator modulo 2015",
+  "fingerprints": [
+   "reciprocal",
+   "\\\\d?frac\\{1\\}\\{a_\\{?[a-z0-9+]+\\}?\\s*\\+\\s*1\\}",
+   "1\\s*/\\s*\\(\\s*a_\\{?[a-z0-9+]+\\}?\\s*\\+\\s*1\\s*\\)"
+  ]
+ },
+ {
+  "id": "algebra_test_507",
+  "sha": "e6af79fdbcc4",
+  "method": "complementary counting",
+  "alternative": "double counting (two-coloured angles)",
+  "fingerprints": [
+   "complement",
+   "1\\s*-\\s*\\\\frac"
+  ]
+ },
+ {
+  "id": "algebra_test_509",
+  "sha": "76bbe2129623",
+  "method": "Lagrange's theorem on polynomial roots modulo a prime",
+  "alternative": "the method of finite differences (binomial-coefficient basis)",
+  "fingerprints": [
+   "lagrange",
+   "roots? mod",
+   "at most \\S+ roots"
+  ]
+ },
+ {
+  "id": "algebra_test_514",
+  "sha": "121ebbd64aa3",
+  "method": "a recursion / recurrence",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "algebra_test_519",
+  "sha": "c078509d1e79",
+  "method": "the AM-GM inequality",
+  "alternative": "a derivative, or the factorization a^3-3a^2+4 = (a+1)(a-2)^2",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_522",
+  "sha": "e8fb74d60904",
+  "method": "the power of a point theorem",
+  "alternative": "the AM-GM inequality",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_525",
+  "sha": "84d03fd0471b",
+  "method": "the Cauchy-Schwarz inequality",
+  "alternative": "AM-GM or a convexity argument",
+  "fingerprints": [
+   "cauchy[\\s-]*schwarz"
+  ]
+ },
+ {
+  "id": "algebra_test_528",
+  "sha": "245e707b7b87",
+  "method": "the tangent subtraction formula (tangent of a difference of angles)",
+  "alternative": "the dot product together with the constant determinant of the two vectors",
+  "fingerprints": [
+   "difference of (the )?(slope )?angles",
+   "tangent (of the difference|subtraction|difference|addition)",
+   "1\\s*\\+\\s*m_\\{?1\\}?\\s*m_\\{?2\\}?",
+   "\\\\tan\\s*\\(\\s*\\\\?\\w+\\s*-\\s*\\\\?\\w+\\s*\\)"
+  ]
+ },
+ {
+  "id": "algebra_test_531",
+  "sha": "ccd43e7d6e5b",
+  "method": "elimination (adding or subtracting multiples of the equations)",
+  "alternative": "the middle-term property of arithmetic sequences",
+  "fingerprints": [
+   "eliminat",
+   "multipl(y|ying) .{0,40}equations?",
+   "subtract",
+   "row (operation|reduc)",
+   "add(ing|ed)?\\b.{0,40}equations"
+  ]
+ },
+ {
+  "id": "algebra_test_533",
+  "sha": "21d736e619e1",
+  "method": "mathematical induction",
+  "alternative": "Binet's formula (characteristic roots of the recurrences)",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "algebra_test_541",
+  "sha": "29ef9779f2ce",
+  "method": "mathematical induction",
+  "alternative": "working backwards from f(x) = 19 using parity",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "algebra_test_544",
+  "sha": "2f8b0a8c872b",
+  "method": "a system of equations",
+  "alternative": "finite differences",
+  "fingerprints": [
+   "system of (linear )?equations",
+   "simultaneous"
+  ]
+ },
+ {
+  "id": "algebra_test_549",
+  "sha": "8b39859639fd",
+  "method": "binomial coefficients",
+  "alternative": "casework (layered listing by largest exponent)",
+  "fingerprints": [
+   "binom",
+   "combinations?\\b",
+   "\\bC\\(\\d"
+  ]
+ },
+ {
+  "id": "algebra_test_554",
+  "sha": "200b0aefa24a",
+  "method": "the AM-GM inequality",
+  "alternative": "the rearrangement inequality",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_556",
+  "sha": "6069b63aa4d1",
+  "method": "the characteristic equation of a linear recurrence",
+  "alternative": "mathematical induction",
+  "fingerprints": [
+   "characteristic",
+   "general\\s+solution",
+   "auxiliary\\s+equation",
+   "x\\^\\{?3\\}?\\s*-\\s*4\\s*x\\^\\{?2\\}?\\s*\\+\\s*5\\s*x",
+   "\\(\\s*x\\s*-\\s*1\\s*\\)\\s*\\^\\s*\\{?2\\}?\\s*\\(\\s*x\\s*-\\s*2\\s*\\)",
+   "[rtx\\\\lambda]\\^\\{?2\\}?\\s*-\\s*\\\\frac\\{?5\\}?\\{?2\\}?\\s*[rtx\\\\lambda]+\\s*\\+\\s*1"
+  ]
+ },
+ {
+  "id": "algebra_test_566",
+  "sha": "36d5875ec081",
+  "method": "symmetry arguments",
+  "alternative": "the stars-and-bars technique",
+  "fingerprints": [
+   "symmetr",
+   "reflect",
+   "mirror",
+   "octant",
+   "\\bwlog\\b",
+   "\\bhalf\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_593",
+  "sha": "b5a4ad704fc3",
+  "method": "Lucas numbers (or their closed form in powers of the golden ratio)",
+  "alternative": "iterating the map modulo 89 and finding its cycle",
+  "fingerprints": [
+   "\\blucas\\b",
+   "fibonacci",
+   "golden ratio",
+   "L_\\{?2n\\}?",
+   "\\\\frac\\{1\\s*[+\\\\pm]+\\s*\\\\sqrt\\{?5\\}?\\}\\{2\\}"
+  ]
+ },
+ {
+  "id": "algebra_test_597",
+  "sha": "4959e67685c8",
+  "method": "Vieta's formulas",
+  "alternative": "the identity g(x^2) = -f(x)f(-x), evaluated at x = i",
+  "fingerprints": [
+   "vieta"
+  ]
+ },
+ {
+  "id": "algebra_test_600",
+  "sha": "af1a378fa105",
+  "method": "subtraction of one given equation from another",
+  "alternative": "the factorization of a^3+b^3+c^3-3abc",
+  "fingerprints": [
+   "subtract",
+   "difference of the"
+  ]
+ },
+ {
+  "id": "algebra_test_612",
+  "sha": "3d4d68b07fa7",
+  "method": "Vieta's formulas",
+  "alternative": "expanding and comparing coefficients directly",
+  "fingerprints": [
+   "vieta"
+  ]
+ },
+ {
+  "id": "algebra_test_628",
+  "sha": "4d53519d1142",
+  "method": "the Pythagorean theorem or the coordinate distance formula",
+  "alternative": "complex conjugates",
+  "fingerprints": [
+   "pythag",
+   "altitude",
+   "right triangle"
+  ]
+ },
+ {
+  "id": "algebra_test_631",
+  "sha": "a0898235eb2b",
+  "method": "Vieta's formulas",
+  "alternative": "a trigonometric substitution (triple-angle formula)",
+  "fingerprints": [
+   "vieta"
+  ]
+ },
+ {
+  "id": "algebra_test_632",
+  "sha": "bb0a099493e9",
+  "method": "a quadratic equation",
+  "alternative": "monotonicity and inspection",
+  "fingerprints": [
+   "quadratic",
+   "discriminant",
+   "\\by\\^\\{?2\\}?\\s*\\+\\s*y"
+  ]
+ },
+ {
+  "id": "algebra_test_638",
+  "sha": "0baa4339b42e",
+  "method": "the binomial theorem",
+  "alternative": "the difference-of-squares factorization",
+  "fingerprints": [
+   "binom",
+   "4\\s*a\\^\\{?3\\}?",
+   "6\\s*a\\^\\{?2\\}?"
+  ]
+ },
+ {
+  "id": "algebra_test_640",
+  "sha": "9f0bffbec57a",
+  "method": "Simon's Favorite Factoring Trick",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "simon",
+   "favou?rite factoring",
+   "sfft",
+   "factor pair",
+   "divisor pair",
+   "\\([yz]\\s*-\\s*7\\)"
+  ]
+ },
+ {
+  "id": "algebra_test_652",
+  "sha": "b5143a9db083",
+  "method": "Vieta's formulas",
+  "alternative": "sums of powers of the fifth roots of unity",
+  "fingerprints": [
+   "vieta"
+  ]
+ },
+ {
+  "id": "algebra_test_653",
+  "sha": "9c98682bfac4",
+  "method": "prime factorization",
+  "alternative": "counting divisors of 60 via square factors",
+  "fingerprints": [
+   "each prime",
+   "prime factor",
+   "exponents? of",
+   "factori[sz]ation",
+   "2\\s*\\^\\s*\\{?\\s*5",
+   "2\\^\\{?4\\}?\\s*(\\\\times|\\\\cdot|\\*)\\s*3\\^\\{?3"
+  ]
+ },
+ {
+  "id": "algebra_test_659",
+  "sha": "01bcca82bd7a",
+  "method": "the AM-GM inequality",
+  "alternative": "single-variable calculus",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_664",
+  "sha": "089b47a2c4dd",
+  "method": "completing the square",
+  "alternative": "calculus (derivatives)",
+  "fingerprints": [
+   "complet\\w*\\s+the\\s+square"
+  ]
+ },
+ {
+  "id": "algebra_test_666",
+  "sha": "730e703e9f7b",
+  "method": "Vieta's formulas",
+  "alternative": "solving for a in terms of the integer root and using divisibility",
+  "fingerprints": [
+   "vieta"
+  ]
+ },
+ {
+  "id": "algebra_test_668",
+  "sha": "fb818c7d2062",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "coordinate geometry with the triangle inequality",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_673",
+  "sha": "004be9bcffe6",
+  "method": "Gauss's lemma (splitting the quadratic into two linear factors with integer coefficients)",
+  "alternative": "the discriminant (perfect-square condition)",
+  "fingerprints": [
+   "linear factors",
+   "gauss'?s?'? lemma",
+   "factor(s|ed|i[sz]ations?|ing)?\\s+(over|into|as)",
+   "p_\\{?1\\}?\\s*x\\s*[-+]\\s*(p_\\{?3\\}?|1)\\s*\\\\?\\)"
+  ]
+ },
+ {
+  "id": "algebra_test_676",
+  "sha": "e333711b39a9",
+  "method": "Bezout's identity",
+  "alternative": "tracking wins against losses with the floor function",
+  "fingerprints": [
+   "b[eé]zout"
+  ]
+ },
+ {
+  "id": "algebra_test_681",
+  "sha": "3f9ef2f9fb6e",
+  "method": "the change-of-base formula for logarithms",
+  "alternative": "the cycle decomposition of the permutation",
+  "fingerprints": [
+   "change[- ]of[- ]base",
+   "1/2\\s*\\\\?log",
+   "\\\\frac\\{\\\\log",
+   "\\\\frac\\{\\\\(log|ln)",
+   "log\\s*\\S{1,8}\\s*/\\s*log",
+   "\\\\frac\\{1\\}\\{2\\}\\s*\\\\log"
+  ]
+ },
+ {
+  "id": "algebra_test_691",
+  "sha": "9e680c1a8f72",
+  "method": "the AM-GM inequality",
+  "alternative": "completing the square and the discriminant of a quadratic form",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "algebra_test_692",
+  "sha": "9bfed2ab6533",
+  "method": "the convexity of a function (its maximum on an interval is at an endpoint)",
+  "alternative": "factoring a polynomial inequality",
+  "fingerprints": [
+   "convex",
+   "endpoints?"
+  ]
+ },
+ {
+  "id": "algebra_test_694",
+  "sha": "2d2fc8c456f8",
+  "method": "the method of finite differences",
+  "alternative": "solving a linear system for the coefficients",
+  "fingerprints": [
+   "\\\\Delta",
+   "third difference",
+   "finite difference",
+   "second difference",
+   "3\\s*f\\s*\\(\\s*2\\s*\\)"
+  ]
+ },
+ {
+  "id": "algebra_test_698",
+  "sha": "c7948a118730",
+  "method": "the difference of squares factorization",
+  "alternative": "completing the square",
+  "fingerprints": [
+   "difference of (two )?squares",
+   "differences? of (two )?squares",
+   "differences?\\s+of\\s+(two\\s+)?squares",
+   "difference[- ]of[- ](two[- ])?squares",
+   "differences?[- ]of[- ](two[- ])?squares",
+   "difference of (two )?(perfect )?squares"
+  ]
+ },
+ {
+  "id": "algebra_test_699",
+  "sha": "a7aa3c0f342c",
+  "method": "the factor theorem (building a polynomial from its known roots)",
+  "alternative": "solving the linear system for a, b, c by elimination",
+  "fingerprints": [
+   "known\\s+roots",
+   "factor\\s+theorem",
+   "P\\(x\\)\\s*-\\s*x\\s*-\\s*6"
+  ]
+ },
+ {
+  "id": "algebra_test_715",
+  "sha": "c71f3344d0cb",
+  "method": "the Chinese Remainder Theorem",
+  "alternative": "periodicity of powers modulo 210",
+  "fingerprints": [
+   "chinese remainder",
+   "\\bCRT\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_716",
+  "sha": "e5dd5a8a440a",
+  "method": "Vieta's formulas",
+  "alternative": "the logarithmic derivative f'(x)/f(x) = sum 1/(x-r), with a+b+c=0 obtained by subtracting a^2+ab+b^2=-3 and a^2+ac+c^2=-3",
+  "fingerprints": [
+   "vieta"
+  ]
+ },
+ {
+  "id": "algebra_test_725",
+  "sha": "4db7fdee977c",
+  "method": "Vieta's formulas",
+  "alternative": "the slope of the chord AB together with the midpoint lying on the line",
+  "fingerprints": [
+   "vieta"
+  ]
+ },
+ {
+  "id": "algebra_test_727",
+  "sha": "13d1e8d14ff7",
+  "method": "a bijection between the nice numbers and an initial segment of the integers (such as shifting factorial-base digits)",
+  "alternative": "casework on the number of the largest coins",
+  "fingerprints": [
+   "biject|one-to-one",
+   "factorial[- ]base|base[- ]factorial",
+   "\\bshift"
+  ]
+ },
+ {
+  "id": "algebra_test_730",
+  "sha": "11deba74450e",
+  "method": "elimination (adding or subtracting multiples of the equations)",
+  "alternative": "substitution (solving for each power explicitly)",
+  "fingerprints": [
+   "eliminat",
+   "multipl(y|ying) .{0,40}equations?",
+   "subtract",
+   "row (operation|reduc)",
+   "add(ing|ed)?\\b.{0,40}equations"
+  ]
+ },
+ {
+  "id": "algebra_test_736",
+  "sha": "0973c22987d7",
+  "method": "the rational root theorem",
+  "alternative": "the discriminant being a perfect square",
+  "fingerprints": [
+   "rational[- ]roots?",
+   "divides? the constant term"
+  ]
+ },
+ {
+  "id": "algebra_test_737",
+  "sha": "5d50ee9ea9d8",
+  "method": "the characteristic equation of a linear recurrence",
+  "alternative": "reducing the recurrence to a geometric sequence of differences",
+  "fingerprints": [
+   "characteristic",
+   "general\\s+solution",
+   "auxiliary\\s+equation",
+   "x\\^\\{?3\\}?\\s*-\\s*4\\s*x\\^\\{?2\\}?\\s*\\+\\s*5\\s*x",
+   "\\(\\s*x\\s*-\\s*1\\s*\\)\\s*\\^\\s*\\{?2\\}?\\s*\\(\\s*x\\s*-\\s*2\\s*\\)",
+   "[rtx\\\\lambda]\\^\\{?2\\}?\\s*-\\s*\\\\frac\\{?5\\}?\\{?2\\}?\\s*[rtx\\\\lambda]+\\s*\\+\\s*1"
+  ]
+ },
+ {
+  "id": "algebra_test_738",
+  "sha": "f1069a060574",
+  "method": "a recursion / recurrence",
+  "alternative": "direct counting of matchings by number of pairs",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "algebra_test_756",
+  "sha": "9ade45c02206",
+  "method": "the formula for the sum of the first n cubes",
+  "alternative": "telescoping sums",
+  "fingerprints": [
+   "nicomachus",
+   "sum of (the )?(first \\S+ )?cubes",
+   "\\(\\s*n\\s*\\(\\s*n\\s*\\+\\s*1\\s*\\)\\s*/\\s*2\\s*\\)\\s*\\^",
+   "\\\\frac\\s*\\{\\s*n\\s*\\(\\s*n\\s*\\+\\s*1\\s*\\)\\s*\\}\\s*\\{\\s*2\\s*\\}\\s*\\\\right\\)\\s*\\^"
+  ]
+ },
+ {
+  "id": "algebra_test_761",
+  "sha": "b771f4a39b83",
+  "method": "completing the square",
+  "alternative": "calculus (derivatives)",
+  "fingerprints": [
+   "complet\\w*\\s+the\\s+square"
+  ]
+ },
+ {
+  "id": "algebra_test_775",
+  "sha": "e76fac927371",
+  "method": "the geometric series formula",
+  "alternative": "telescoping products (difference of squares)",
+  "fingerprints": [
+   "geometric",
+   "\\binfinite sum\\b",
+   "1\\s*\\+\\s*\\\\?frac\\{?1\\}?\\{?2\\}?\\s*\\+",
+   "1\\s*\\+\\s*x\\s*\\+\\s*x\\^\\{?2",
+   "2\\^\\{k-1\\}\\s*\\+\\s*2\\^\\{k-2\\}",
+   "4\\^\\{k-1\\}\\s*\\+\\s*4\\^\\{k-2\\}"
+  ]
+ },
+ {
+  "id": "algebra_test_776",
+  "sha": "be90bca8d804",
+  "method": "the geometric series formula",
+  "alternative": "shift-and-subtract manipulation of power series",
+  "fingerprints": [
+   "geometric",
+   "\\binfinite sum\\b",
+   "1\\s*\\+\\s*\\\\?frac\\{?1\\}?\\{?2\\}?\\s*\\+",
+   "1\\s*\\+\\s*x\\s*\\+\\s*x\\^\\{?2",
+   "2\\^\\{k-1\\}\\s*\\+\\s*2\\^\\{k-2\\}",
+   "4\\^\\{k-1\\}\\s*\\+\\s*4\\^\\{k-2\\}"
+  ]
+ },
+ {
+  "id": "algebra_test_779",
+  "sha": "d0adc4d143b1",
+  "method": "modular arithmetic",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "algebra_test_784",
+  "sha": "524511f10a95",
+  "method": "Vieta's formulas",
+  "alternative": "symmetry of the quadratic about its axis x=-1",
+  "fingerprints": [
+   "vieta"
+  ]
+ },
+ {
+  "id": "algebra_test_785",
+  "sha": "be91e194a2fe",
+  "method": "the factor theorem (plugging values into P(x)=∏(x−r_i))",
+  "alternative": "roots of unity in exponential form",
+  "fingerprints": [
+   "factor theorem",
+   "P\\(\\s*-\\s*(r|x)",
+   "\\(\\s*x\\s*[-+]\\s*r_",
+   "x\\^\\{?7\\}?\\s*\\+\\s*7"
+  ]
+ },
+ {
+  "id": "algebra_test_793",
+  "sha": "dd5cf68e5a50",
+  "method": "Vieta's formulas",
+  "alternative": "eliminating r between the two equations to get a quadratic for the common root",
+  "fingerprints": [
+   "vieta"
+  ]
+ },
+ {
+  "id": "algebra_test_794",
+  "sha": "64e53dc1523d",
+  "method": "the substitution a_n = t_n + 1/t_n (or its hyperbolic cosine form)",
+  "alternative": "a linear recurrence obtained from Vieta's formulas",
+  "fingerprints": [
+   "\\bcosh\\b",
+   "hyperbolic",
+   "([a-z])(_\\{?[\\w+-]+\\}?)?\\s*\\+\\s*\\\\d?frac\\s*\\{?1\\}?\\s*\\{?\\s*\\1(?![a-z])",
+   "([a-z])(_\\{?[\\w+-]+\\}?)?\\s*\\+\\s*1\\s*/\\s*\\1(?![a-z])"
+  ]
+ },
+ {
+  "id": "algebra_test_805",
+  "sha": "ae505d0458b1",
+  "method": "modular arithmetic (including units-digit arguments)",
+  "alternative": "the Euclidean algorithm / general solution of a linear Diophantine equation",
+  "fingerprints": [
+   "congruen",
+   "\\bmod(ulo|ular)?\\b",
+   "\\bends? in (a )?\\$?\\d",
+   "(units|last|final|ones) digit",
+   "\\\\p?mod\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_931",
+  "sha": "6113b9f050d6",
+  "method": "completing the square",
+  "alternative": "the quadratic formula or factoring",
+  "fingerprints": [
+   "complet\\w*\\s+the\\s+square"
+  ]
+ },
+ {
+  "id": "algebra_test_964",
+  "sha": "0f2f9ca54a38",
+  "method": "the substitution of particular numerical values for x",
+  "alternative": "expanding and comparing coefficients",
+  "fingerprints": [
+   "holds\\s+(for|when)\\s+\\$?x\\s*=\\s*-?\\d",
+   "(set|let|put|take|plug(ging)?\\s+in|substitut(e|ing)|when|at)\\s*\\$?\\s*x\\s*=\\s*-?\\d",
+   "\\(\\s*6\\s*-\\s*a\\s*\\)\\s*\\(\\s*6\\s*-\\s*6\\s*\\)"
+  ]
+ },
+ {
+  "id": "algebra_test_1076",
+  "sha": "6a64c1ed738c",
+  "method": "casework (treating the possible values of z separately)",
+  "alternative": "Vieta's formulas",
+  "fingerprints": [
+   "\\bcase\\s*(1|2|i{1,2}|one|two)\\b",
+   "z\\s*=\\s*-\\s*(5|9)\\b",
+   "7\\s*\\+\\s*z\\s*=\\s*-?\\s*2|z\\s*\\+\\s*7\\s*=\\s*-?\\s*2|\\\\pm\\s*2"
+  ]
+ },
+ {
+  "id": "algebra_test_1077",
+  "sha": "ff87a86f04ad",
+  "method": "substitution",
+  "alternative": "elimination (adding the three equations)",
+  "fingerprints": [
+   "substitut",
+   "plug\\w* in"
+  ]
+ },
+ {
+  "id": "algebra_test_1138",
+  "sha": "b67a336f70ca",
+  "method": "the rank-nullity theorem (codimension of a kernel)",
+  "alternative": "an explicit basis in complex coordinates",
+  "fingerprints": [
+   "nullity",
+   "\\bkernel\\b",
+   "codimension",
+   "\\\\ker\\b"
+  ]
+ },
+ {
+  "id": "algebra_test_1140",
+  "sha": "f1c404a77817",
+  "method": "a telescoping product",
+  "alternative": "the infinite product identity prod(1+x^(2^k))=1/(1-x), from uniqueness of binary expansions",
+  "fingerprints": [
+   "telescop",
+   "(consecutive|successive|adjacent|intermediate) (terms|factors) cancel"
+  ]
+ },
+ {
+  "id": "algebra_test_1165",
+  "sha": "3eba46c175ef",
+  "method": "mathematical induction",
+  "alternative": "tracking the base-n digits of a_n directly",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "algebra_test_1181",
+  "sha": "9233b16f4431",
+  "method": "the double-angle formula",
+  "alternative": "the exponential definitions of sine and cosine",
+  "fingerprints": [
+   "double[- ]angle",
+   "half[- ]angle",
+   "\\\\sin\\s*\\(?\\s*2\\s*\\\\?(theta|alpha|beta|x)",
+   "2\\s*\\\\sin\\s*\\(?\\s*\\\\?(theta|alpha|beta)\\s*\\)?\\s*\\\\cos",
+   "\\\\cos\\s*2",
+   "cos\\s*\\(\\s*2"
+  ]
+ },
+ {
+  "id": "algebra_test_1428",
+  "sha": "db823d34032d",
+  "method": "the quadratic formula",
+  "alternative": "factoring or completing the square",
+  "fingerprints": [
+   "quadratic\\s+formula",
+   "discriminant",
+   "-b\\s*(?:\\+|\\u00b1|\\\\pm)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_3",
+  "sha": "aa2180a4c269",
+  "method": "Turán's theorem",
+  "alternative": "Brooks' theorem",
+  "fingerprints": [
+   "Tur\\\\'",
+   "tur[aá]n"
+  ]
+ },
+ {
+  "id": "combinatorics_test_7",
+  "sha": "3475dec53cfe",
+  "method": "the extremal principle",
+  "alternative": "a growing chain of sets (working backwards from equal pairs)",
+  "fingerprints": [
+   "extremal",
+   "minimality",
+   "minimal[\\s-]length",
+   "most (chips|checkers)",
+   "(sort|order|arrange|rank)\\w* the rows",
+   "(greatest|largest|highest) number of (chips|checkers)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_34",
+  "sha": "93bab3d28463",
+  "method": "coordinate geometry (assigning coordinates to the points)",
+  "alternative": "comparing differences within classes of equal gap",
+  "fingerprints": [
+   "coordinate",
+   "=\\s*\\(\\s*-?\\d",
+   "x-?axis|y-?axis",
+   "\\borigin\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_83",
+  "sha": "fb30f44707e1",
+  "method": "the extremal principle",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "extremal",
+   "minimality",
+   "minimal[\\s-]length",
+   "most (chips|checkers)",
+   "(sort|order|arrange|rank)\\w* the rows",
+   "(greatest|largest|highest) number of (chips|checkers)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_86",
+  "sha": "7c1e5ed8c3bc",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_93",
+  "sha": "19257438d9cb",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_99",
+  "sha": "78de42a372d0",
+  "method": "the trick of fixing one piece in place to remove the rotational symmetry",
+  "alternative": "Burnside's lemma",
+  "fingerprints": [
+   "symmetry[- ]breaking",
+   "\\b(fix|pin|place|put|anchor)(es|ed|ing)?\\b[^.]{0,40}\\b(one|a|the first|a particular|a specific)\\b[^.]{0,25}\\b(cube|corner|colou?r|piece|position)",
+   "\\\\binom\\{?7\\}?\\{?3\\}?"
+  ]
+ },
+ {
+  "id": "combinatorics_test_103",
+  "sha": "f34581f2b0f9",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the stars-and-bars technique",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_112",
+  "sha": "10b819011613",
+  "method": "a bijection argument",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "bijection",
+   "one[\\s-]?to[\\s-]?one correspondence"
+  ]
+ },
+ {
+  "id": "combinatorics_test_114",
+  "sha": "c15d20c19ac8",
+  "method": "Wilson's theorem",
+  "alternative": "a group action (orbit counting modulo a prime)",
+  "fingerprints": [
+   "wilson"
+  ]
+ },
+ {
+  "id": "combinatorics_test_116",
+  "sha": "14d2b4841b4d",
+  "method": "a recursion / recurrence",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_117",
+  "sha": "ba16b0153a22",
+  "method": "a colouring argument (splitting the board into black and white squares)",
+  "alternative": "double counting of attacked squares",
+  "fingerprints": [
+   "\\bblack\\b",
+   "\\bwhite\\b",
+   "parity of",
+   "colou?r(ed|ing|s)?\\b",
+   "(light|dark) squares"
+  ]
+ },
+ {
+  "id": "combinatorics_test_122",
+  "sha": "e2a7b9139997",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct count by the number of blocks of length 2 (binomial coefficients)",
+  "fingerprints": [
+   "recurrences?|recursions?|recursive(ly)?",
+   "fibonacci",
+   "T_\\{?n\\}?\\s*=\\s*T_\\{?n\\s*-\\s*1"
+  ]
+ },
+ {
+  "id": "combinatorics_test_124",
+  "sha": "df9b5697dc64",
+  "method": "a recursion / recurrence",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_128",
+  "sha": "cb9c59038cc1",
+  "method": "lattice path counting",
+  "alternative": "a recursion / recurrence",
+  "fingerprints": [
+   "staircase",
+   "\\bpaths?\\b",
+   "lattice[- ]path",
+   "(up|right|down)(ward)? (and|or) (up|right|down)(ward)? steps"
+  ]
+ },
+ {
+  "id": "combinatorics_test_131",
+  "sha": "2b0084c60c29",
+  "method": "topological spaces (reducing the problem to counting the topologies on a finite set)",
+  "alternative": "direct classification of the collections into chains and non-chains under inclusion",
+  "fingerprints": [
+   "\\bopen sets?\\b",
+   "topolog(y|ies|ical)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_133",
+  "sha": "35c741a36889",
+  "method": "the double factorial argument (pairing off the smallest remaining element again and again)",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "double\\s+factorial",
+   "(smallest|first|next|lowest)[^.]{0,30}\\b(unpaired|remaining|not\\s+yet\\s+paired|unused)",
+   "\\d\\s*!!",
+   "9\\s*(\\\\cdot|\\\\times|\\*|·|×)\\s*7\\s*(\\\\cdot|\\\\times|\\*|·|×)\\s*5"
+  ]
+ },
+ {
+  "id": "combinatorics_test_135",
+  "sha": "3867cb973b11",
+  "method": "symmetry arguments",
+  "alternative": "a recursion / recurrence",
+  "fingerprints": [
+   "symmetr",
+   "reflect",
+   "mirror",
+   "octant",
+   "\\bwlog\\b",
+   "\\bhalf\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_138",
+  "sha": "d3f17dfe44b6",
+  "method": "complementary counting",
+  "alternative": "direct counting by the first gap of the set",
+  "fingerprints": [
+   "complement",
+   "1\\s*-\\s*\\\\frac"
+  ]
+ },
+ {
+  "id": "combinatorics_test_140",
+  "sha": "9827803958a4",
+  "method": "complementary counting",
+  "alternative": "direct counting with binomial coefficients",
+  "fingerprints": [
+   "complement",
+   "1\\s*-\\s*\\\\frac"
+  ]
+ },
+ {
+  "id": "combinatorics_test_141",
+  "sha": "a4e86a3e31ea",
+  "method": "a parity argument",
+  "alternative": "counting Hamiltonian paths on the cube",
+  "fingerprints": [
+   "parity",
+   "bipartite"
+  ]
+ },
+ {
+  "id": "combinatorics_test_142",
+  "sha": "7c4b35a65db6",
+  "method": "derangement numbers",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "derange",
+   "subfactorial",
+   "!\\s*5\\b",
+   "D_\\{?5\\}?"
+  ]
+ },
+ {
+  "id": "combinatorics_test_144",
+  "sha": "f5b80da83fc1",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_148",
+  "sha": "717f6134aca0",
+  "method": "double counting",
+  "alternative": "a structural argument on the directed graph of lessons",
+  "fingerprints": [
+   "double[- ]count",
+   "double[\\s-]?count",
+   "count(ing)? in two ways",
+   "total (interval )?length",
+   "\\b9\\b.{0,40}(ordered )?triples",
+   "number of cycles of (size|length) \\$?k"
+  ]
+ },
+ {
+  "id": "combinatorics_test_155",
+  "sha": "2de952da2c22",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_157",
+  "sha": "7be963e66b49",
+  "method": "a geometric series (summing over the smallest element)",
+  "alternative": "a symmetry argument",
+  "fingerprints": [
+   "geometric (series|sum|progression)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_159",
+  "sha": "cbba3b018818",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_160",
+  "sha": "ba9c1c702183",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "exponential generating functions",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_165",
+  "sha": "327e49c00dc6",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion with a lattice-path determinant",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_170",
+  "sha": "4a8b42cbcdb9",
+  "method": "binary representation",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "base[- ]?(2|two)\\b",
+   "binary",
+   "\\bbits?\\b",
+   "powers? of (2|two)",
+   "base[\\s-]*(2|two)\\b",
+   "number of (ones|1s)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_171",
+  "sha": "dcf692ccbc83",
+  "method": "a change of coordinates",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "hadamard",
+   "hypercube",
+   "linear (transformation|map)",
+   "new (coordinates?|variables?|basis|axes)",
+   "chang(e|ing) (of )?(the )?(coordinates|variables|basis)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_172",
+  "sha": "3eb2c7b1e23e",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "Burnside's lemma",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_177",
+  "sha": "e8f0726ecb4e",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_180",
+  "sha": "c7ba6ff29ab3",
+  "method": "linearity of expectation (summing contributions digit position by digit position)",
+  "alternative": "a recursion",
+  "fingerprints": [
+   "linearity",
+   "indicator",
+   "\\baverage\\b",
+   "rightmost 1",
+   "expect(ed|ation)",
+   "(each|every|fixed) (digit )?(position|bit|k\\b)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_181",
+  "sha": "db4ed8b72a03",
+  "method": "a bijection between nondecreasing and strictly increasing sequences (the shift m_k = n_k + k)",
+  "alternative": "a direct count or a recurrence",
+  "fingerprints": [
+   "biject|one-to-one|correspondence",
+   "strictly increasing"
+  ]
+ },
+ {
+  "id": "combinatorics_test_183",
+  "sha": "4cdc2a69a47b",
+  "method": "the orbit-stabilizer theorem (dividing by the number of symmetries)",
+  "alternative": "the multiplication principle",
+  "fingerprints": [
+   "orbit",
+   "symmetr",
+   "automorphism",
+   "stabili[sz]er",
+   "8!\\s*/"
+  ]
+ },
+ {
+  "id": "combinatorics_test_185",
+  "sha": "9940c0dbf5d9",
+  "method": "complementary counting",
+  "alternative": "casework",
+  "fingerprints": [
+   "complement",
+   "1\\s*-\\s*\\\\frac"
+  ]
+ },
+ {
+  "id": "combinatorics_test_186",
+  "sha": "cbcc8a983ddd",
+  "method": "a recursion / recurrence",
+  "alternative": "an infinite geometric series",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_187",
+  "sha": "f583631e633f",
+  "method": "the even-degree criterion for 2-colouring a map (every vertex meets an even number of lines)",
+  "alternative": "propagating the colouring cell by cell",
+  "fingerprints": [
+   "eulerian",
+   "even degree",
+   "\\bdegrees?\\b",
+   "odd number of (regions|triangles|lines|edges)",
+   "even number of (edges|lines|segments|diagonals)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_190",
+  "sha": "c8bbf1f5bd93",
+  "method": "casework on the cycle length",
+  "alternative": "exponential generating functions (the rooted-tree function)",
+  "fingerprints": [
+   "casework",
+   "cycle length|length of the cycle",
+   "minimum possible value of"
+  ]
+ },
+ {
+  "id": "combinatorics_test_198",
+  "sha": "a258f18536c9",
+  "method": "complementary counting",
+  "alternative": "direct counting of the favorable outcomes",
+  "fingerprints": [
+   "complement",
+   "1\\s*-\\s*\\\\frac"
+  ]
+ },
+ {
+  "id": "combinatorics_test_200",
+  "sha": "870bf90b27c8",
+  "method": "double counting",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "double[- ]count",
+   "double[\\s-]?count",
+   "count(ing)? in two ways",
+   "total (interval )?length",
+   "\\b9\\b.{0,40}(ordered )?triples",
+   "number of cycles of (size|length) \\$?k"
+  ]
+ },
+ {
+  "id": "combinatorics_test_201",
+  "sha": "d335cdc04c98",
+  "method": "a bijection",
+  "alternative": "iterated algebraic summation with the power-sum formulas",
+  "fingerprints": [
+   "biject|one-to-one|correspondence",
+   "\\bchoos(e|ing) (five|5)\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_203",
+  "sha": "10eabf9521b6",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "exponential generating functions",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_209",
+  "sha": "e04af84be483",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_210",
+  "sha": "92a3bf7225fd",
+  "method": "double counting",
+  "alternative": "a recursion / recurrence",
+  "fingerprints": [
+   "double[- ]count",
+   "double[\\s-]?count",
+   "count(ing)? in two ways",
+   "total (interval )?length",
+   "\\b9\\b.{0,40}(ordered )?triples",
+   "number of cycles of (size|length) \\$?k"
+  ]
+ },
+ {
+  "id": "combinatorics_test_212",
+  "sha": "23395bca2247",
+  "method": "the reflection principle (reflecting part of a lattice path)",
+  "alternative": "first/last-crossing decomposition with Catalan generating functions",
+  "fingerprints": [
+   "reflect",
+   "mirror(ed|ing)?\\b",
+   "Andr[eé]'?s?\\s+(method|principle)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_213",
+  "sha": "5fbe32eacd96",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "complementary counting",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_214",
+  "sha": "eba9380274a8",
+  "method": "a parity argument",
+  "alternative": "a counting invariant (number of prime partners of each element)",
+  "fingerprints": [
+   "parity",
+   "bipartite"
+  ]
+ },
+ {
+  "id": "combinatorics_test_218",
+  "sha": "cda66fea4d1b",
+  "method": "Catalan numbers (including their closed formula and Dyck paths)",
+  "alternative": "a recursion / recurrence on column heights",
+  "fingerprints": [
+   "catalan",
+   "\\bdyck\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_219",
+  "sha": "61d50c4eb52f",
+  "method": "the Principle of Inclusion-Exclusion",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "inclusion[\\s-]*exclusion",
+   "\\bPIE\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_220",
+  "sha": "c5241238123d",
+  "method": "convex hulls",
+  "alternative": "direct test substitutions and elementary bounds",
+  "fingerprints": [
+   "convex",
+   "\\bhulls?\\b",
+   "newton (polygon|polytope)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_224",
+  "sha": "7a66724f8fa3",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_226",
+  "sha": "20e3898b2bbf",
+  "method": "the Principle of Inclusion-Exclusion",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "inclusion[\\s-]*exclusion",
+   "\\bPIE\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_228",
+  "sha": "0b3a1f0af704",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_233",
+  "sha": "c7b4c0af24a2",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "a recursion / recurrence",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_234",
+  "sha": "e63c9db10b19",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "Burnside's lemma",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_236",
+  "sha": "601b6748de91",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "a symmetry argument or a single direct combinatorial formula",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_237",
+  "sha": "a72f59a6c271",
+  "method": "casework on the number of 40's or 41's subtracted (adding up binomial coefficients)",
+  "alternative": "a symmetry argument or a single direct combinatorial formula",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\\\d?t?binom"
+  ]
+ },
+ {
+  "id": "combinatorics_test_239",
+  "sha": "188c60f1a1df",
+  "method": "double counting",
+  "alternative": "the pigeonhole principle",
+  "fingerprints": [
+   "double[- ]count",
+   "double[\\s-]?count",
+   "count(ing)? in two ways",
+   "total (interval )?length",
+   "\\b9\\b.{0,40}(ordered )?triples",
+   "number of cycles of (size|length) \\$?k"
+  ]
+ },
+ {
+  "id": "combinatorics_test_240",
+  "sha": "cf6b3d5b9037",
+  "method": "a maximum-degree argument",
+  "alternative": "a shortest odd cycle argument (showing the graph is bipartite)",
+  "fingerprints": [
+   "maximum degree|max(imal)? degree",
+   "(largest|highest|greatest|most) (degree|number of (edges|neighbou?rs))"
+  ]
+ },
+ {
+  "id": "combinatorics_test_246",
+  "sha": "18242076da3f",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_247",
+  "sha": "de01a9c50473",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_248",
+  "sha": "83c9077802fc",
+  "method": "base-3 (ternary) representation",
+  "alternative": "a recursive doubling argument by generations",
+  "fingerprints": [
+   "ternary",
+   "trinary",
+   "tertiary",
+   "base[- ]?(3|three)\\b",
+   "base[- ]?\\$?\\s?(3|three)\\b",
+   "\\d_\\{?\\(?3\\)?\\}?"
+  ]
+ },
+ {
+  "id": "combinatorics_test_249",
+  "sha": "5304d65c544f",
+  "method": "a bijection argument",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "bijection",
+   "one[\\s-]?to[\\s-]?one correspondence"
+  ]
+ },
+ {
+  "id": "combinatorics_test_250",
+  "sha": "20250694bbd3",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_260",
+  "sha": "c9ba8f542a5b",
+  "method": "the reflection principle (reflecting part of a lattice path)",
+  "alternative": "generating functions (Catalan decomposition)",
+  "fingerprints": [
+   "reflect",
+   "mirror(ed|ing)?\\b",
+   "Andr[eé]'?s?\\s+(method|principle)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_261",
+  "sha": "d3a6dc3d1969",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_264",
+  "sha": "950ac4ad870f",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "a recursion on the numbers of settled rows and columns",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_268",
+  "sha": "38fb081d66dc",
+  "method": "a recursion / recurrence",
+  "alternative": "linearity of expectation",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_271",
+  "sha": "5f821b3eff28",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_274",
+  "sha": "464f3109df78",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_278",
+  "sha": "f1a09f16e7c9",
+  "method": "complementary counting",
+  "alternative": "direct counting of the favourable outcomes",
+  "fingerprints": [
+   "complement",
+   "1\\s*-\\s*\\\\frac"
+  ]
+ },
+ {
+  "id": "combinatorics_test_280",
+  "sha": "f769aa34e1ba",
+  "method": "a recursion / recurrence",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_281",
+  "sha": "2be869f7dff4",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "MacMahon's product formula for plane partitions in a 2 x 2 x 2 box",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_282",
+  "sha": "bf4106911f65",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_284",
+  "sha": "ba25c09740c7",
+  "method": "mathematical induction",
+  "alternative": "an explicit colouring with a leaf-type count",
+  "fingerprints": [
+   "\\binduction\\b",
+   "\\binductive\\b",
+   "inductive hypothesis"
+  ]
+ },
+ {
+  "id": "combinatorics_test_287",
+  "sha": "622b41893761",
+  "method": "the stars-and-bars technique",
+  "alternative": "a recursive count by the number of variables (repeated partial sums)",
+  "fingerprints": [
+   "stars\\s+and\\s+bars",
+   "balls?\\s+(?:and|in)\\s+urns?"
+  ]
+ },
+ {
+  "id": "combinatorics_test_288",
+  "sha": "bb3a33713d80",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "a recursion / recurrence",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_290",
+  "sha": "592c19249d81",
+  "method": "graph theory (shortest paths in a graph)",
+  "alternative": "an explicit recursively defined function plus the triangle inequality",
+  "fingerprints": [
+   "\\bgraph\\b",
+   "\\bedges?\\b",
+   "shortest path"
+  ]
+ },
+ {
+  "id": "combinatorics_test_292",
+  "sha": "9e3dc377da9b",
+  "method": "a colouring argument (such as the black-and-white chessboard colouring)",
+  "alternative": "a distance-based construction (attack rule by column difference) with the bound m+n<=64",
+  "fingerprints": [
+   "\\bcolou?r",
+   "\\bblack\\b",
+   "\\bwhite\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_294",
+  "sha": "6c1a6cd329ab",
+  "method": "a bijection with ways of deleting nodes from the full 63-node binary tree",
+  "alternative": "a recursion / recurrence",
+  "fingerprints": [
+   "biject|one-to-one|correspondence",
+   "(delet|remov)\\w* .{0,30}nodes?"
+  ]
+ },
+ {
+  "id": "combinatorics_test_295",
+  "sha": "87f4f12a9f7e",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "complementary counting",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_296",
+  "sha": "ea31620ff1d4",
+  "method": "the AM-GM inequality",
+  "alternative": "an exchange (smoothing) argument on integer factors",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "combinatorics_test_297",
+  "sha": "1dd454e7da0b",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_301",
+  "sha": "d11e46b2697b",
+  "method": "symmetry arguments (such as half of all orderings satisfying a given comparison)",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "symmetr",
+   "\\bhalf\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_302",
+  "sha": "3dfc62ee6bae",
+  "method": "working backwards (undoing a move from the sorted order)",
+  "alternative": "a recursion / recurrence",
+  "fingerprints": [
+   "undo\\w*",
+   "revers\\w*",
+   "backward\\w*",
+   "backtrack\\w*",
+   "start (with|from) the (sorted|cards in order)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_306",
+  "sha": "29844aa3a27d",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_310",
+  "sha": "754af22d89f9",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "a symmetry argument or a single direct combinatorial formula",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_311",
+  "sha": "3968a00173c6",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "complementary counting of canonical triples",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_313",
+  "sha": "9bf8d250571e",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion with a gap-closing argument",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_315",
+  "sha": "c878895d9ddc",
+  "method": "the pigeonhole principle",
+  "alternative": "double counting",
+  "fingerprints": [
+   "dirichlet",
+   "pigeon-?\\s?hole",
+   "pigeon[\\s-]?hole",
+   "(blocks|groups|triples|triplets) of (three|3|consecutive)",
+   "at most (one|1) (element|number|member|integer)?\\s*(from|of|in) each"
+  ]
+ },
+ {
+  "id": "combinatorics_test_316",
+  "sha": "a5f0ba31eb12",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "complementary counting",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_318",
+  "sha": "2a25636ea25b",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "modular arithmetic",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_319",
+  "sha": "d4c1b7ee2de5",
+  "method": "binary representation",
+  "alternative": "substitution and backward induction",
+  "fingerprints": [
+   "base[- ]?(2|two)\\b",
+   "binary",
+   "\\bbits?\\b",
+   "powers? of (2|two)",
+   "base[\\s-]*(2|two)\\b",
+   "number of (ones|1s)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_322",
+  "sha": "08e3dc5c6286",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "a symmetry argument or a single direct combinatorial formula",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_329",
+  "sha": "5aac63bdb783",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_335",
+  "sha": "11708e93c8a9",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_337",
+  "sha": "8e8bc04b5d5f",
+  "method": "symmetry arguments",
+  "alternative": "summing column areas with a binomial-coefficient identity",
+  "fingerprints": [
+   "symmetr",
+   "reflect",
+   "mirror",
+   "octant",
+   "\\bwlog\\b",
+   "\\bhalf\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_340",
+  "sha": "2c9cd6d6a389",
+  "method": "casework over the integer partitions of 5 (listing the possible combinations of group sizes)",
+  "alternative": "a recursion / recurrence for the Bell numbers",
+  "fingerprints": [
+   "(two|three|four) groups",
+   "partitions? of (the integer |the number )?\\$?5",
+   "1\\s*\\+\\s*1\\s*\\+\\s*3",
+   "1\\s*\\+\\s*2\\s*\\+\\s*2"
+  ]
+ },
+ {
+  "id": "combinatorics_test_342",
+  "sha": "46d5abbbf860",
+  "method": "indicator variables (including finding the probability that a given element is in the final set)",
+  "alternative": "an invariant (the expected average size is constant)",
+  "fingerprints": [
+   "indicator",
+   "each\\s+element[^.]{0,60}probability",
+   "probability\\s+that\\s+(a\\s+(given|fixed|particular|single)\\s+)?[^.]{0,40}(is|appears|remains|ends\\s+up|lies|survives)\\s+(up\\s+)?in\\s+the\\s+(final|last)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_343",
+  "sha": "bdddb5d058bd",
+  "method": "the handshake lemma",
+  "alternative": "mathematical induction",
+  "fingerprints": [
+   "total degree",
+   "hand[\\s-]?shak",
+   "degree[\\s-]sum",
+   "sum of (all )?(the )?(vertex )?degrees"
+  ]
+ },
+ {
+  "id": "combinatorics_test_349",
+  "sha": "842185e543d3",
+  "method": "linearity of expectation",
+  "alternative": "a pairing (bijection) of each permutation with its reversal",
+  "fingerprints": [
+   "linearity",
+   "indicator",
+   "expected value of (the|a) sum",
+   "E\\[[^\\]]*\\]\\s*=\\s*\\\\sum"
+  ]
+ },
+ {
+  "id": "combinatorics_test_351",
+  "sha": "7e5703f1cb37",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "a symmetry argument or a single direct combinatorial formula",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_354",
+  "sha": "d06747248734",
+  "method": "symmetry arguments",
+  "alternative": "telescoping sums",
+  "fingerprints": [
+   "symmetr",
+   "reflect",
+   "mirror",
+   "octant",
+   "\\bwlog\\b",
+   "\\bhalf\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_355",
+  "sha": "9ce960c344f5",
+  "method": "complementary counting",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "complement",
+   "1\\s*-\\s*\\\\frac"
+  ]
+ },
+ {
+  "id": "combinatorics_test_357",
+  "sha": "68b48354e4fa",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_359",
+  "sha": "331fa3fed532",
+  "method": "the stars-and-bars technique (encoding a collection as a string of two symbols)",
+  "alternative": "a direct count or a recurrence",
+  "fingerprints": [
+   "stars.{0,5}bars",
+   "binary string",
+   "dividers?|\\bbars\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_360",
+  "sha": "37e1291921ca",
+  "method": "a bijection with lattice paths",
+  "alternative": "a recursion / recurrence",
+  "fingerprints": [
+   "biject|one-to-one|correspondence",
+   "lattice[- ]path"
+  ]
+ },
+ {
+  "id": "combinatorics_test_361",
+  "sha": "4f88c8038824",
+  "method": "the stars-and-bars technique",
+  "alternative": "direct summation over the number of copies of the smallest value",
+  "fingerprints": [
+   "stars\\s+and\\s+bars",
+   "balls?\\s+(?:and|in)\\s+urns?"
+  ]
+ },
+ {
+  "id": "combinatorics_test_363",
+  "sha": "379936d94237",
+  "method": "a recursion / recurrence",
+  "alternative": "casework on which of 8, 4 and 12 lie in S",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_366",
+  "sha": "e74fc90b3669",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "combinatorics_test_367",
+  "sha": "a93edf8b49e6",
+  "method": "the stars-and-bars technique",
+  "alternative": "a direct bijection (choosing the positions where the marked side changes)",
+  "fingerprints": [
+   "stars\\s+and\\s+bars",
+   "balls?\\s+(?:and|in)\\s+urns?"
+  ]
+ },
+ {
+  "id": "combinatorics_test_372",
+  "sha": "f245ade478b9",
+  "method": "Pascal's identity",
+  "alternative": "direct row-by-row tabulation",
+  "fingerprints": [
+   "pascal",
+   "binomial",
+   "hockey[\\s-]?stick",
+   "\\\\binom"
+  ]
+ },
+ {
+  "id": "combinatorics_test_373",
+  "sha": "569535a985a3",
+  "method": "multinomial coefficients (permutations of a multiset)",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "multiset",
+   "multinomial",
+   "indistinguishable blocks",
+   "4!\\s*\\}?\\s*(/|\\{)\\s*\\(?2"
+  ]
+ },
+ {
+  "id": "combinatorics_test_374",
+  "sha": "269a65ffdf7d",
+  "method": "binomial coefficients (choosing which subset of the points is visited)",
+  "alternative": "a recursion / recurrence on the number of points",
+  "fingerprints": [
+   "binomial",
+   "8 choose",
+   "\\\\d?t?binom",
+   "C\\(8\\s*,",
+   "2\\^\\{n\\s*-\\s*2\\}",
+   "\\{?\\}?_\\{?8\\}?\\s*C_"
+  ]
+ },
+ {
+  "id": "combinatorics_test_375",
+  "sha": "ce9b9884ff96",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_378",
+  "sha": "89615aba179c",
+  "method": "combinations (binomial coefficients)",
+  "alternative": "a recursion / recurrence",
+  "fingerprints": [
+   "\\\\d?t?binom",
+   "combination\\w*",
+   "\\{7\\s*\\\\choose"
+  ]
+ },
+ {
+  "id": "combinatorics_test_380",
+  "sha": "2a6a24a1c48c",
+  "method": "integer compositions (writing the five moves in each direction as an ordered sum of 1s and 2s)",
+  "alternative": "a step-by-step recursion on the grid",
+  "fingerprints": [
+   "\\bcompositions?\\b",
+   "number of (up|right)[- ]?(runs|rights)",
+   "ordered sums? of (1|ones?)('?s)? and (2|twos?)"
+  ]
+ },
+ {
+  "id": "combinatorics_test_381",
+  "sha": "917a649bef48",
+  "method": "the stars-and-bars technique",
+  "alternative": "a direct bijection or explicit enumeration",
+  "fingerprints": [
+   "stars\\s+and\\s+bars",
+   "balls?\\s+(?:and|in)\\s+urns?"
+  ]
+ },
+ {
+  "id": "combinatorics_test_383",
+  "sha": "da36be2c7b66",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the stars-and-bars technique",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_385",
+  "sha": "22cc7b5f3acd",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "a symmetry argument or a single direct combinatorial formula",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "combinatorics_test_392",
+  "sha": "950f2f7cb2ec",
+  "method": "linear algebra (vector spaces, rank and kernel)",
+  "alternative": "modular arithmetic with direct step-by-step counting",
+  "fingerprints": [
+   "\\brank\\b",
+   "\\bbasis\\b",
+   "\\bkernel\\b",
+   "surjecti\\w*",
+   "vector space",
+   "\\bdimension\\w*"
+  ]
+ },
+ {
+  "id": "combinatorics_test_409",
+  "sha": "40786de52b44",
+  "method": "a recursion / recurrence",
+  "alternative": "a direct closed-form count or a bijection",
+  "fingerprints": [
+   "recursion|recurrence|recursive",
+   "a_\\{?n\\s*="
+  ]
+ },
+ {
+  "id": "geometry_test_15",
+  "sha": "0db25b9c5aa4",
+  "method": "vectors",
+  "alternative": "coordinate or synthetic geometry",
+  "fingerprints": [
+   "\\\\vec\\b",
+   "\\\\overrightarrow",
+   "\\bvector"
+  ]
+ },
+ {
+  "id": "geometry_test_16",
+  "sha": "b5395cf50c6b",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_60",
+  "sha": "2593710d838f",
+  "method": "coordinate geometry (assigning coordinates to the points)",
+  "alternative": "a synthetic argument using congruence, similarity, or circle theorems",
+  "fingerprints": [
+   "coordinate",
+   "=\\s*\\(\\s*-?\\d",
+   "x-?axis|y-?axis",
+   "\\borigin\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_80",
+  "sha": "3dede9f13268",
+  "method": "an area argument",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "\\[\\s*A_"
+  ]
+ },
+ {
+  "id": "geometry_test_82",
+  "sha": "ef2575c19102",
+  "method": "similar triangles",
+  "alternative": "the formula area = rs (inradius times semiperimeter)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_88",
+  "sha": "52fad64bd72b",
+  "method": "the Pythagorean theorem",
+  "alternative": "power of a point",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_89",
+  "sha": "bc4fdd5645b5",
+  "method": "the inradius and exradius area formulas (K = rs, K = r_a(s - a))",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "semi-?perimeter",
+   "\\brs\\b",
+   "\\(s\\s*-\\s*a\\)",
+   "r_\\{?a\\}?\\s*\\(\\s*s",
+   "=\\s*r\\s*\\\\cdot\\s*s"
+  ]
+ },
+ {
+  "id": "geometry_test_93",
+  "sha": "0511de0f68d9",
+  "method": "the Cauchy-Schwarz inequality",
+  "alternative": "completing the square",
+  "fingerprints": [
+   "cauchy[\\s-]*schwarz"
+  ]
+ },
+ {
+  "id": "geometry_test_96",
+  "sha": "e3a1115b2b2b",
+  "method": "the area formula for an ellipse",
+  "alternative": "the cosine projection principle for areas",
+  "fingerprints": [
+   "semi-?\\s?ax[ei]s",
+   "semi-?\\s?(major|minor)",
+   "area of (the|an) ellipse",
+   "\\\\pi\\s*a\\s*b\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_97",
+  "sha": "ac558f06f19e",
+  "method": "the equal tangent segments theorem (tangent lengths from a point to a circle)",
+  "alternative": "Brahmagupta's formula and Bretschneider's formula",
+  "fingerprints": [
+   "equal tangent",
+   "tangents? (are|is) equal",
+   "tangent(s| segments?| lengths?)?\\s+(lengths?|segments?|from)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_98",
+  "sha": "d6c83b5f5802",
+  "method": "Ptolemy's theorem",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "ptolem"
+  ]
+ },
+ {
+  "id": "geometry_test_105",
+  "sha": "02a25fa575b8",
+  "method": "similar triangles",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_109",
+  "sha": "52deecf122c4",
+  "method": "Ptolemy's theorem",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "ptolem"
+  ]
+ },
+ {
+  "id": "geometry_test_111",
+  "sha": "af0003a8b02e",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_112",
+  "sha": "7d3d8b0f0158",
+  "method": "similar triangles",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_113",
+  "sha": "1a0829b0417f",
+  "method": "reflections (reflecting a point across a line)",
+  "alternative": "vectors from E",
+  "fingerprints": [
+   "mirror",
+   "reflect",
+   "E_\\{?[WY]\\}?"
+  ]
+ },
+ {
+  "id": "geometry_test_115",
+  "sha": "e22bbf25b575",
+  "method": "the inscribed angle theorem",
+  "alternative": "exterior angles (turning of side directions)",
+  "fingerprints": [
+   "subtend",
+   "circumcircle",
+   "central angle",
+   "inscrib",
+   "same arc",
+   "circumscri"
+  ]
+ },
+ {
+  "id": "geometry_test_116",
+  "sha": "d321bf2a027c",
+  "method": "similar triangles",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_117",
+  "sha": "36330fd7f61c",
+  "method": "Euler's formula OI² = R² − 2Rr",
+  "alternative": "the incenter-excenter lemma",
+  "fingerprints": [
+   "euler",
+   "R\\s*\\(\\s*R\\s*-\\s*2\\s*r\\s*\\)",
+   "R\\s*\\^\\s*\\{?2\\}?\\s*-\\s*2\\s*R\\s*r"
+  ]
+ },
+ {
+  "id": "geometry_test_122",
+  "sha": "da7ef63ca250",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_124",
+  "sha": "26886f0cc50d",
+  "method": "the Pythagorean theorem",
+  "alternative": "power of a point (intersecting chords)",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_125",
+  "sha": "86be8c38f555",
+  "method": "Ptolemy's theorem",
+  "alternative": "trigonometry (the double-angle formula)",
+  "fingerprints": [
+   "ptolem"
+  ]
+ },
+ {
+  "id": "geometry_test_127",
+  "sha": "0dc14e888f0b",
+  "method": "an affine (linear) transformation",
+  "alternative": "elimination to a system of linear inequalities",
+  "fingerprints": [
+   "\\baffine",
+   "jacobian",
+   "determinant",
+   "convex combination|barycentric",
+   "image of (the )?(triangle|vert)",
+   "linear(ly)? (map|transform|function|image)"
+  ]
+ },
+ {
+  "id": "geometry_test_128",
+  "sha": "eec4697c3369",
+  "method": "Ceva's theorem",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "\\bceva",
+   "\\bcevian"
+  ]
+ },
+ {
+  "id": "geometry_test_133",
+  "sha": "4c136fa767d7",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_138",
+  "sha": "8509e9b77e61",
+  "method": "similar triangles",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_139",
+  "sha": "88cb9a7fc6f6",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_141",
+  "sha": "96c356a8f689",
+  "method": "Menelaus' theorem",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "menela"
+  ]
+ },
+ {
+  "id": "geometry_test_142",
+  "sha": "38f72dcea851",
+  "method": "homothety",
+  "alternative": "length computation with the semiperimeter and area",
+  "fingerprints": [
+   "homothet",
+   "dilat",
+   "homothec",
+   "cent(er|re) of similitude"
+  ]
+ },
+ {
+  "id": "geometry_test_144",
+  "sha": "026a70f335d8",
+  "method": "complex numbers",
+  "alternative": "vectors from the circumcentre (orthocentre as the sum of the vertex vectors) with dot products",
+  "fingerprints": [
+   "complex number",
+   "e\\^\\{?i",
+   "\\\\omega\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_147",
+  "sha": "afcab9e0933a",
+  "method": "the geometric series formula",
+  "alternative": "self-similarity",
+  "fingerprints": [
+   "geometric",
+   "\\binfinite sum\\b",
+   "1\\s*\\+\\s*\\\\?frac\\{?1\\}?\\{?2\\}?\\s*\\+",
+   "1\\s*\\+\\s*x\\s*\\+\\s*x\\^\\{?2",
+   "2\\^\\{k-1\\}\\s*\\+\\s*2\\^\\{k-2\\}",
+   "4\\^\\{k-1\\}\\s*\\+\\s*4\\^\\{k-2\\}"
+  ]
+ },
+ {
+  "id": "geometry_test_154",
+  "sha": "84c231955b31",
+  "method": "Stirling's approximation",
+  "alternative": "Euler's infinite product for the sine",
+  "fingerprints": [
+   "stirling",
+   "\\\\sqrt\\{2\\s*\\\\pi\\s*(n|m|\\()"
+  ]
+ },
+ {
+  "id": "geometry_test_155",
+  "sha": "0af76ab73dd2",
+  "method": "inversion",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "inver",
+   "asterisk",
+   "orthocent",
+   "nine[- ]point",
+   "\\^\\s*\\*"
+  ]
+ },
+ {
+  "id": "geometry_test_156",
+  "sha": "4471fef189dc",
+  "method": "integer partitions",
+  "alternative": "Burnside's lemma",
+  "fingerprints": [
+   "partition",
+   "\\(\\s*1\\s*,\\s*1\\s*,\\s*8\\s*\\)"
+  ]
+ },
+ {
+  "id": "geometry_test_158",
+  "sha": "599569bf89be",
+  "method": "inversion",
+  "alternative": "discriminant condition for tangency",
+  "fingerprints": [
+   "inver",
+   "asterisk",
+   "orthocent",
+   "nine[- ]point",
+   "\\^\\s*\\*"
+  ]
+ },
+ {
+  "id": "geometry_test_161",
+  "sha": "89d755006923",
+  "method": "Archimedes' hat-box theorem (the spherical cap area formula)",
+  "alternative": "calculus (surface-of-revolution integral)",
+  "fingerprints": [
+   "archimedes",
+   "area of (a|the|each) (spherical )?cap",
+   "proportional to the (perpendicular )?(height|distance)",
+   "hat-?\\s*box",
+   "2\\s*\\\\?pi\\s*\\\\?,?\\s*R\\s*\\\\?,?\\s*h"
+  ]
+ },
+ {
+  "id": "geometry_test_162",
+  "sha": "6638f774d82e",
+  "method": "a rotation of the figure (rotating a triangle about a vertex)",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "rotat",
+   "spiral",
+   "right[- ]?isosceles"
+  ]
+ },
+ {
+  "id": "geometry_test_166",
+  "sha": "55ce901ba37d",
+  "method": "congruent triangles",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "congruen",
+   "broken[- ]chord",
+   "≅",
+   "\\\\cong",
+   "\\bSAS\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_168",
+  "sha": "f1cfbfc438bf",
+  "method": "similar triangles",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_169",
+  "sha": "bf9faef454d3",
+  "method": "the area formula for a regular hexagon (or splitting the hexagon into six equilateral triangles)",
+  "alternative": "the cosine projection principle for areas",
+  "fingerprints": [
+   "equilateral",
+   "six (congruent )?triangles",
+   "\\(3\\s*/\\s*2\\)",
+   "\\\\frac\\{?3\\s*\\\\sqrt\\{?3\\}?\\}?\\{?2\\}?"
+  ]
+ },
+ {
+  "id": "geometry_test_172",
+  "sha": "ea8a8784f5aa",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "complex numbers",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_174",
+  "sha": "f7e46b650984",
+  "method": "complementary counting",
+  "alternative": "a direct constructive count",
+  "fingerprints": [
+   "complement",
+   "1\\s*-\\s*\\\\frac"
+  ]
+ },
+ {
+  "id": "geometry_test_175",
+  "sha": "77eb662c9220",
+  "method": "the power of a point theorem",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_178",
+  "sha": "13636d239cd2",
+  "method": "similar triangles",
+  "alternative": "vectors",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_184",
+  "sha": "0bc69b8cba52",
+  "method": "the volume formula for a tetrahedron",
+  "alternative": "vectors",
+  "fingerprints": [
+   "\\bvolumes?\\b",
+   "V\\s*=\\s*\\\\frac\\{?1"
+  ]
+ },
+ {
+  "id": "geometry_test_185",
+  "sha": "4f15ceaac8b1",
+  "method": "the volume formula for a cone",
+  "alternative": "integral calculus (cylindrical shells)",
+  "fingerprints": [
+   "\\bconical",
+   "\\bcones?\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_189",
+  "sha": "a690e8ffa65a",
+  "method": "the volume scaling rule for similar solids",
+  "alternative": "the volume formula for a frustum",
+  "fingerprints": [
+   "similar",
+   "\\(h\\s*-\\s*1\\)\\^\\{?3",
+   "cube of"
+  ]
+ },
+ {
+  "id": "geometry_test_190",
+  "sha": "141752c85791",
+  "method": "projective involutions (the Desargues involution theorem)",
+  "alternative": "complex numbers",
+  "fingerprints": [
+   "desargues",
+   "pencil of",
+   "involution",
+   "projective"
+  ]
+ },
+ {
+  "id": "geometry_test_194",
+  "sha": "2ded5d1f28a3",
+  "method": "the area formula (1/2)ab sin C",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "trigonometr"
+  ]
+ },
+ {
+  "id": "geometry_test_197",
+  "sha": "b8561fe9b654",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_200",
+  "sha": "7490747ca4e2",
+  "method": "the AM-GM inequality",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "geometry_test_201",
+  "sha": "ccd0496ddd53",
+  "method": "symmedians",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "harmonic",
+   "symmedian"
+  ]
+ },
+ {
+  "id": "geometry_test_202",
+  "sha": "764dca3c56aa",
+  "method": "trigonometry (including the area formula with the sine of an angle)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b",
+   "law of (sines|cosines)"
+  ]
+ },
+ {
+  "id": "geometry_test_204",
+  "sha": "768eae894c4b",
+  "method": "inversion",
+  "alternative": "similar triangles and the median length formula",
+  "fingerprints": [
+   "inver",
+   "asterisk",
+   "orthocent",
+   "nine[- ]point",
+   "\\^\\s*\\*"
+  ]
+ },
+ {
+  "id": "geometry_test_206",
+  "sha": "6273311e428d",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_207",
+  "sha": "2dbd6a80230c",
+  "method": "Stewart's theorem",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "stewart",
+   "man\\s*\\+\\s*dad"
+  ]
+ },
+ {
+  "id": "geometry_test_208",
+  "sha": "1ef0efa5cc28",
+  "method": "similar triangles",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_210",
+  "sha": "6dafc21bb8c4",
+  "method": "trigonometry (including the area formula with the sine of an angle)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_212",
+  "sha": "ba090dc65c7f",
+  "method": "a continuity argument (such as rotating the ellipsoid and applying the Intermediate Value Theorem)",
+  "alternative": "support functions (half-widths of the projection)",
+  "fingerprints": [
+   "rotat(e|es|ing|ion)",
+   "intermediate[\\s-]+value",
+   "by\\s+continuity|continuous(ly)?",
+   "\\bIVT\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_213",
+  "sha": "861e4fd5cdf9",
+  "method": "trigonometry (the sine, cosine or tangent of an angle)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b",
+   "law of (sines|cosines)"
+  ]
+ },
+ {
+  "id": "geometry_test_215",
+  "sha": "9e8838763a56",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_217",
+  "sha": "4d753e33c28e",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_218",
+  "sha": "56f772b387a7",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_220",
+  "sha": "47671a488fa9",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_221",
+  "sha": "58055b70b69e",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_223",
+  "sha": "e97b4a0d138c",
+  "method": "the sum of two squares theorem (Fermat's Christmas theorem)",
+  "alternative": "modular arithmetic",
+  "fingerprints": [
+   "fermat",
+   "christmas",
+   "sums? of two squares",
+   "3\\s*(\\\\pmod|\\\\bmod|\\(mod|mod)\\s*\\{?4"
+  ]
+ },
+ {
+  "id": "geometry_test_225",
+  "sha": "f25c116b93ac",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_226",
+  "sha": "f666b682e63d",
+  "method": "the volume formula for a pyramid",
+  "alternative": "integral calculus (cross-sectional areas)",
+  "fingerprints": [
+   "pyramid",
+   "tetrahedr\\w*",
+   "\\\\frac\\{?1\\}?\\{?3\\}?.{0,20}(base|height)"
+  ]
+ },
+ {
+  "id": "geometry_test_229",
+  "sha": "8f6f512d2cb3",
+  "method": "the Pythagorean theorem",
+  "alternative": "area of a rhombus cross-section",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_233",
+  "sha": "8ce9ea190085",
+  "method": "cyclic quadrilaterals",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "cyclic",
+   "supplementary",
+   "inscribed angle",
+   "inscribed quadrilateral",
+   "diameter\\s+\\$?\\\\?\\(?\\s*(SO|OS|TO|OT)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_234",
+  "sha": "0c51d707435b",
+  "method": "the inscribed angle theorem",
+  "alternative": "polygon angle sums",
+  "fingerprints": [
+   "subtend",
+   "circumcircle",
+   "central angle",
+   "inscrib",
+   "same arc",
+   "circumscri"
+  ]
+ },
+ {
+  "id": "geometry_test_235",
+  "sha": "623c2cd02ad0",
+  "method": "Stewart's theorem",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "stewart",
+   "man\\s*\\+\\s*dad"
+  ]
+ },
+ {
+  "id": "geometry_test_237",
+  "sha": "897f02214477",
+  "method": "Euler's theorem for the distance between the circumcenter and an excenter",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "\\beuler",
+   "R\\s*\\(\\s*R\\s*[+-]\\s*2\\s*r",
+   "R\\^\\{?2\\}?\\s*[+-]\\s*2\\s*R\\s*r"
+  ]
+ },
+ {
+  "id": "geometry_test_238",
+  "sha": "86b167be7f9e",
+  "method": "coordinate geometry (assigning coordinates to the points)",
+  "alternative": "the Pythagorean theorem",
+  "fingerprints": [
+   "coordinate",
+   "=\\s*\\(\\s*-?\\d",
+   "x-?axis|y-?axis",
+   "\\borigin\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_241",
+  "sha": "4686970d81b9",
+  "method": "homothety",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "homothet",
+   "dilat",
+   "homothec",
+   "cent(er|re) of similitude"
+  ]
+ },
+ {
+  "id": "geometry_test_242",
+  "sha": "fb2a867bfaf9",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_249",
+  "sha": "dbb1be156a94",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_250",
+  "sha": "ac940571ad75",
+  "method": "the power of a point theorem",
+  "alternative": "Menelaus' theorem and the Pythagorean theorem",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_252",
+  "sha": "05f08434f810",
+  "method": "the power of a point theorem",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_255",
+  "sha": "6d9873613b0d",
+  "method": "similar triangles",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_259",
+  "sha": "17a60b088d3f",
+  "method": "similar triangles",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_261",
+  "sha": "4fa6f38ad8b9",
+  "method": "the Euler line (O, G, H collinear with HG = 2 OG)",
+  "alternative": "Stewart's theorem on the median, with the Pythagorean theorem",
+  "fingerprints": [
+   "orthocent(er|re)",
+   "euler('s)?\\s+line",
+   "HG\\s*=\\s*2",
+   "GH\\s*=\\s*2"
+  ]
+ },
+ {
+  "id": "geometry_test_262",
+  "sha": "aa4e398659aa",
+  "method": "the power of a point theorem",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_264",
+  "sha": "2b9624e1465d",
+  "method": "power of a point (including the radical axis)",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "radical axis",
+   "tangent[- ]secant",
+   "power of (a |the )?point"
+  ]
+ },
+ {
+  "id": "geometry_test_266",
+  "sha": "80422dc5bb4a",
+  "method": "the difference of squares factorization",
+  "alternative": "direct expansion in t = sin²x",
+  "fingerprints": [
+   "difference of (two )?squares",
+   "differences? of (two )?squares",
+   "differences?\\s+of\\s+(two\\s+)?squares",
+   "difference[- ]of[- ](two[- ])?squares",
+   "differences?[- ]of[- ](two[- ])?squares",
+   "difference of (two )?(perfect )?squares"
+  ]
+ },
+ {
+  "id": "geometry_test_268",
+  "sha": "3ac5ac084594",
+  "method": "the unfolding method (reflecting the figure so the path becomes a straight line)",
+  "alternative": "the Chinese Remainder Theorem with Euler's formula for planar graphs",
+  "fingerprints": [
+   "\\bunfold",
+   "\\btil(e|ing)\\b",
+   "tiling|tessellat\\w*",
+   "reflected triangles?",
+   "mirror(ed)? (image|cop)",
+   "straight (line|segment)"
+  ]
+ },
+ {
+  "id": "geometry_test_270",
+  "sha": "214f3037843d",
+  "method": "Pick's theorem",
+  "alternative": "complementary counting",
+  "fingerprints": [
+   "\\bpick",
+   "I\\s*\\+\\s*\\\\?d?(frac)?\\{?B",
+   "boundary (lattice )?points"
+  ]
+ },
+ {
+  "id": "geometry_test_271",
+  "sha": "e50f1ea8acd2",
+  "method": "symmetry arguments",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "symmetr",
+   "reflect",
+   "mirror",
+   "octant",
+   "\\bwlog\\b",
+   "\\bhalf\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_274",
+  "sha": "b2479dba2195",
+  "method": "Euler's polyhedron formula (V - E + F = 2)",
+  "alternative": "the icosidodecahedron as the figure of the edge midpoints of an icosahedron",
+  "fingerprints": [
+   "euler",
+   "characteristic",
+   "v\\s*-\\s*e\\s*\\+\\s*f",
+   "V\\s*-\\s*E\\s*\\+\\s*F",
+   "E\\s*-\\s*V\\s*\\+\\s*2"
+  ]
+ },
+ {
+  "id": "geometry_test_275",
+  "sha": "b702c39fccf0",
+  "method": "the angle bisector theorem",
+  "alternative": "the isosceles triangle cut off on BC and a parallel line (intercept theorem)",
+  "fingerprints": [
+   "bisector theorem",
+   "menelaus",
+   "weighted average",
+   "external (angle )?bisector",
+   "B\\s*D\\s*:\\s*D\\s*C",
+   "B\\s*D\\s*/\\s*D\\s*C"
+  ]
+ },
+ {
+  "id": "geometry_test_276",
+  "sha": "70f078d5fc53",
+  "method": "the Pythagorean theorem",
+  "alternative": "power of a point",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_278",
+  "sha": "cc122864f809",
+  "method": "Menelaus' theorem",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "menela"
+  ]
+ },
+ {
+  "id": "geometry_test_279",
+  "sha": "9b0e1eccd3de",
+  "method": "Ptolemy's theorem",
+  "alternative": "trigonometry (chord lengths via central angles)",
+  "fingerprints": [
+   "ptolem"
+  ]
+ },
+ {
+  "id": "geometry_test_281",
+  "sha": "4298898ec60d",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_282",
+  "sha": "1559a53832e2",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_283",
+  "sha": "87107d54eeef",
+  "method": "the power of a point theorem",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "power of (a|the) point",
+   "CH\\^\\{?2\\}?\\s*=\\s*CA",
+   "C H\\^\\{?2\\}?\\s*=\\s*C A"
+  ]
+ },
+ {
+  "id": "geometry_test_284",
+  "sha": "8bcd85b73a5f",
+  "method": "Ptolemy's theorem",
+  "alternative": "trigonometry (the law of cosines and the extended law of sines)",
+  "fingerprints": [
+   "ptolem"
+  ]
+ },
+ {
+  "id": "geometry_test_287",
+  "sha": "4f065d5c755c",
+  "method": "congruent triangles",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "congruen",
+   "broken[- ]chord",
+   "≅",
+   "\\\\cong",
+   "\\bSAS\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_289",
+  "sha": "eea37744f9d9",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_290",
+  "sha": "150a6ad1a8f3",
+  "method": "the tangent addition formula or the identity tan A + tan B + tan C = tan A tan B tan C",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "tangent (addition|sum)",
+   "\\\\tan\\s*\\(?\\s*A\\s*\\+",
+   "\\\\tan\\s*A\\s*(\\\\cdot\\s*)?\\\\tan\\s*B"
+  ]
+ },
+ {
+  "id": "geometry_test_291",
+  "sha": "92b69060818e",
+  "method": "similar triangles",
+  "alternative": "area ratios with the intersecting chords theorem",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_292",
+  "sha": "ac12839dc055",
+  "method": "the inscribed angle theorem",
+  "alternative": "coordinates on BD with the law of sines",
+  "fingerprints": [
+   "inscribed angle",
+   "central angle"
+  ]
+ },
+ {
+  "id": "geometry_test_295",
+  "sha": "1fd6674caf64",
+  "method": "the inscribed angle theorem",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "subtend",
+   "circumcircle",
+   "central angle",
+   "inscrib",
+   "same arc",
+   "circumscri"
+  ]
+ },
+ {
+  "id": "geometry_test_301",
+  "sha": "f1c2161dfa61",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_303",
+  "sha": "d1ab6eb0fdb5",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_309",
+  "sha": "b7a57aeb6c68",
+  "method": "the Pythagorean theorem",
+  "alternative": "trigonometry (the law of cosines)",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_312",
+  "sha": "e0591e2c4e5c",
+  "method": "coordinate geometry (assigning coordinates to the points)",
+  "alternative": "a synthetic argument using congruence, similarity, or circle theorems",
+  "fingerprints": [
+   "coordinate",
+   "=\\s*\\(\\s*-?\\d",
+   "x-?axis|y-?axis",
+   "\\borigin\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_318",
+  "sha": "cebbcd613aec",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_319",
+  "sha": "955510043293",
+  "method": "similar triangles",
+  "alternative": "coordinate geometry with the reflection trick",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_322",
+  "sha": "edb51c271a32",
+  "method": "vectors",
+  "alternative": "completing the square",
+  "fingerprints": [
+   "\\\\vec\\b",
+   "\\\\overrightarrow",
+   "\\bvector"
+  ]
+ },
+ {
+  "id": "geometry_test_324",
+  "sha": "a2ab0f581676",
+  "method": "cyclic quadrilaterals",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "cyclic",
+   "supplementary",
+   "inscribed angle",
+   "inscribed quadrilateral",
+   "diameter\\s+\\$?\\\\?\\(?\\s*(SO|OS|TO|OT)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_326",
+  "sha": "39a7669e022a",
+  "method": "the unfolding method (reflecting the figure so the path becomes a straight line)",
+  "alternative": "the law of sines",
+  "fingerprints": [
+   "\\bunfold",
+   "\\btil(e|ing)\\b",
+   "tiling|tessellat\\w*",
+   "reflected triangles?",
+   "mirror(ed)? (image|cop)",
+   "straight (line|segment)"
+  ]
+ },
+ {
+  "id": "geometry_test_331",
+  "sha": "bffedaf8fb81",
+  "method": "the triangle inequality",
+  "alternative": "the Cauchy-Schwarz inequality",
+  "fingerprints": [
+   "triangle inequality",
+   "reverse triangle",
+   "triangle\\s+inequalit",
+   "sum of (any )?two sides",
+   "RQ\\s*\\+\\s*RS\\s*>",
+   "\\|\\s*a\\s*\\+\\s*b\\s*\\|\\s*\\\\le"
+  ]
+ },
+ {
+  "id": "geometry_test_335",
+  "sha": "8a1e0d798fd0",
+  "method": "the Pythagorean theorem",
+  "alternative": "Descartes' circle theorem",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_336",
+  "sha": "13d6d0a2b4ff",
+  "method": "the power of a point theorem",
+  "alternative": "the perpendicular from the centre to the chord, with the Pythagorean theorem",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_338",
+  "sha": "d0f9c26c5f8d",
+  "method": "the power of a point theorem",
+  "alternative": "trigonometry",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_340",
+  "sha": "db21b7a86892",
+  "method": "equal areas of triangles between parallel lines",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "\\[B P E\\]\\s*=|\\[BPE\\]\\s*=",
+   "same (base|area)",
+   "equal areas?"
+  ]
+ },
+ {
+  "id": "geometry_test_342",
+  "sha": "d28aa2d2fe69",
+  "method": "the angle bisector theorem",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "bisector theorem",
+   "menelaus",
+   "weighted average",
+   "external (angle )?bisector",
+   "B\\s*D\\s*:\\s*D\\s*C",
+   "B\\s*D\\s*/\\s*D\\s*C"
+  ]
+ },
+ {
+  "id": "geometry_test_352",
+  "sha": "4c4f7fd07161",
+  "method": "area decomposition (splitting a region into triangles)",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "decompos\\w*",
+   "same (base|height)",
+   "\\[\\s*X\\s*B\\s*D\\s*\\]\\s*=\\s*\\[",
+   "\\[\\s*(B\\s*A\\s*X|D\\s*A\\s*X|A\\s*B\\s*X|A\\s*D\\s*X)\\s*\\]"
+  ]
+ },
+ {
+  "id": "geometry_test_353",
+  "sha": "76c6b1997d9a",
+  "method": "an area argument",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "\\[\\s*A_"
+  ]
+ },
+ {
+  "id": "geometry_test_354",
+  "sha": "5b37ee2de8d3",
+  "method": "the inscribed angle theorem",
+  "alternative": "complex numbers",
+  "fingerprints": [
+   "subtend",
+   "circumcircle",
+   "central angle",
+   "inscrib",
+   "same arc",
+   "circumscri"
+  ]
+ },
+ {
+  "id": "geometry_test_355",
+  "sha": "e552231b3a53",
+  "method": "homothety",
+  "alternative": "the base-times-height area formula",
+  "fingerprints": [
+   "homothet",
+   "dilat",
+   "homothec",
+   "cent(er|re) of similitude"
+  ]
+ },
+ {
+  "id": "geometry_test_356",
+  "sha": "17adb59b6847",
+  "method": "the Pythagorean theorem (or the distance formula)",
+  "alternative": "similar triangles and the intersecting chords theorem (power of a point)",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "3-4-5"
+  ]
+ },
+ {
+  "id": "geometry_test_359",
+  "sha": "7aa93812287b",
+  "method": "the angle bisector theorem",
+  "alternative": "the area formula (1/2)ab sin C",
+  "fingerprints": [
+   "bisector theorem",
+   "menelaus",
+   "weighted average",
+   "external (angle )?bisector",
+   "B\\s*D\\s*:\\s*D\\s*C",
+   "B\\s*D\\s*/\\s*D\\s*C"
+  ]
+ },
+ {
+  "id": "geometry_test_365",
+  "sha": "3c41f5a4a44f",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_366",
+  "sha": "312cc3563778",
+  "method": "the triangle inequality (including its vector form, Minkowski's inequality)",
+  "alternative": "the QM-AM inequality",
+  "fingerprints": [
+   "minkowski",
+   "triangle inequality",
+   "straight line is the shortest|shortest (path|distance)",
+   "AP\\s*\\+\\s*(CP|PC)"
+  ]
+ },
+ {
+  "id": "geometry_test_368",
+  "sha": "53d318bab0b4",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_369",
+  "sha": "d3100e4e4486",
+  "method": "the circumcenter",
+  "alternative": "Ptolemy's theorem",
+  "fingerprints": [
+   "circumcent(er|re)",
+   "circumcircle",
+   "midpoint of (the hypotenuse|\\$?A ?C)"
+  ]
+ },
+ {
+  "id": "geometry_test_370",
+  "sha": "3750ae385475",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_371",
+  "sha": "521f74f37c66",
+  "method": "the power of a point theorem",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_372",
+  "sha": "cd9a2b7bb343",
+  "method": "Pick's theorem",
+  "alternative": "counting interior lattice points row by row",
+  "fingerprints": [
+   "\\bpick",
+   "I\\s*\\+\\s*\\\\?d?(frac)?\\{?B",
+   "boundary (lattice )?points"
+  ]
+ },
+ {
+  "id": "geometry_test_373",
+  "sha": "8a90f3f0209a",
+  "method": "symmetry arguments",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "symmetr",
+   "reflect",
+   "mirror",
+   "octant",
+   "\\bwlog\\b",
+   "\\bhalf\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_374",
+  "sha": "ec61fbeeccbe",
+  "method": "the area formula for a circular sector (including taking a 120° sector as one third of the disc)",
+  "alternative": "symmetry of the inscribed equilateral triangle",
+  "fingerprints": [
+   "\\bsectors?\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_375",
+  "sha": "2dd22672d85b",
+  "method": "angle chasing",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "angle[- ]chas",
+   "inscribed angle",
+   "\\\\angle\\s*[A-Z]{3}\\s*=\\s*\\\\angle"
+  ]
+ },
+ {
+  "id": "geometry_test_376",
+  "sha": "c559fb59fefe",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_377",
+  "sha": "31e13daf2507",
+  "method": "the Pythagorean theorem",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_378",
+  "sha": "63794d9f1557",
+  "method": "similar triangles",
+  "alternative": "Thales' theorem",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_381",
+  "sha": "d22d85b27af2",
+  "method": "similar triangles",
+  "alternative": "the Pythagorean theorem",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_382",
+  "sha": "60fd44869810",
+  "method": "the power of a point theorem",
+  "alternative": "angle chasing together with the Pythagorean theorem",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_383",
+  "sha": "848d0c17c791",
+  "method": "coordinate geometry (assigning coordinates to the points)",
+  "alternative": "a synthetic argument using congruence, similarity, or circle theorems",
+  "fingerprints": [
+   "coordinate",
+   "=\\s*\\(\\s*-?\\d",
+   "x-?axis|y-?axis",
+   "\\borigin\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_386",
+  "sha": "5c120c0a7650",
+  "method": "the equal tangent segments theorem (tangent lengths from a point to a circle)",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "equal tangent",
+   "tangents? (are|is) equal",
+   "tangent(s| segments?| lengths?)?\\s+(lengths?|segments?|from)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_388",
+  "sha": "edcd7483dadd",
+  "method": "similar triangles",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_389",
+  "sha": "81dd667dbe97",
+  "method": "the equal tangent segments theorem (tangent lengths from a point to a circle)",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "equal tangent",
+   "tangents? (are|is) equal",
+   "tangent(s| segments?| lengths?)?\\s+(lengths?|segments?|from)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_390",
+  "sha": "9e927f3fce5f",
+  "method": "similar triangles",
+  "alternative": "complex numbers",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_392",
+  "sha": "cf94ad1494eb",
+  "method": "the power of a point theorem",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_393",
+  "sha": "d0bf5b731610",
+  "method": "similar triangles",
+  "alternative": "area ratios (symmedian ratio) with Stewart's theorem and intersecting chords",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_394",
+  "sha": "0e70ed35283b",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_395",
+  "sha": "37bc92e85439",
+  "method": "homothety",
+  "alternative": "power of a point with the tangent-chord angle",
+  "fingerprints": [
+   "homothet",
+   "dilat",
+   "homothec",
+   "cent(er|re) of similitude"
+  ]
+ },
+ {
+  "id": "geometry_test_396",
+  "sha": "1b760e3e3ccc",
+  "method": "Apollonius's theorem (the median length formula)",
+  "alternative": "perpendicular medians (angle BGC = 90 degrees) with the Pythagorean theorem",
+  "fingerprints": [
+   "stewart",
+   "apollonius",
+   "median formula",
+   "median[- ]length",
+   "parallelogram law"
+  ]
+ },
+ {
+  "id": "geometry_test_397",
+  "sha": "95755e105c5f",
+  "method": "similar triangles",
+  "alternative": "power of a point",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_398",
+  "sha": "1586ca5cf193",
+  "method": "the bounding box method (subtracting areas from an enclosing rectangle)",
+  "alternative": "vectors",
+  "fingerprints": [
+   "bounding",
+   "rectangle",
+   "enclos\\w*"
+  ]
+ },
+ {
+  "id": "geometry_test_400",
+  "sha": "3722347dc56c",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "vectors (the dot products average to zero)",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_401",
+  "sha": "b416d4f6e66f",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_402",
+  "sha": "f1bc457bc0b4",
+  "method": "the Pythagorean theorem",
+  "alternative": "power of a point",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_403",
+  "sha": "4378768adf97",
+  "method": "trigonometry (including the area formula with the sine of an angle)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b",
+   "law of (sines|cosines)"
+  ]
+ },
+ {
+  "id": "geometry_test_404",
+  "sha": "85922267e452",
+  "method": "similar triangles",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_406",
+  "sha": "8e706bd3a0c1",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_407",
+  "sha": "5ff3fcf1a6b5",
+  "method": "the area formula [ABC] = abc/(4R)",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "4\\s*R\\b",
+   "\\bheron",
+   "circumradius",
+   "abc\\}?\\{4",
+   "a\\s*b\\s*c\\s*/",
+   "\\{\\s*4\\s*\\\\cdot"
+  ]
+ },
+ {
+  "id": "geometry_test_408",
+  "sha": "405095a134b5",
+  "method": "the area formula [ABC] = abc/(4R)",
+  "alternative": "the extended law of sines",
+  "fingerprints": [
+   "4\\s*R\\b",
+   "\\bheron",
+   "circumradius",
+   "abc\\}?\\{4",
+   "a\\s*b\\s*c\\s*/",
+   "\\{\\s*4\\s*\\\\cdot"
+  ]
+ },
+ {
+  "id": "geometry_test_409",
+  "sha": "9c4409dcfcf5",
+  "method": "trigonometry (including the area formula with the sine of an angle)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b",
+   "law of (sines|cosines)"
+  ]
+ },
+ {
+  "id": "geometry_test_410",
+  "sha": "01a8d1dc0464",
+  "method": "the triangle inequality",
+  "alternative": "calculus (derivatives)",
+  "fingerprints": [
+   "triangle inequality",
+   "reverse triangle",
+   "triangle\\s+inequalit",
+   "sum of (any )?two sides",
+   "RQ\\s*\\+\\s*RS\\s*>",
+   "\\|\\s*a\\s*\\+\\s*b\\s*\\|\\s*\\\\le"
+  ]
+ },
+ {
+  "id": "geometry_test_415",
+  "sha": "ed6c33b141fd",
+  "method": "the angle bisector theorem",
+  "alternative": "power of a point",
+  "fingerprints": [
+   "bisector theorem",
+   "menelaus",
+   "weighted average",
+   "external (angle )?bisector",
+   "B\\s*D\\s*:\\s*D\\s*C",
+   "B\\s*D\\s*/\\s*D\\s*C"
+  ]
+ },
+ {
+  "id": "geometry_test_416",
+  "sha": "26f579bdb286",
+  "method": "vectors",
+  "alternative": "coordinate or synthetic geometry",
+  "fingerprints": [
+   "\\\\vec\\b",
+   "\\\\overrightarrow",
+   "\\bvector"
+  ]
+ },
+ {
+  "id": "geometry_test_418",
+  "sha": "d4fa2203d197",
+  "method": "the equal tangent segments theorem (tangent lengths from a point to a circle)",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "equal tangent",
+   "tangents? (are|is) equal",
+   "tangent(s| segments?| lengths?)?\\s+(lengths?|segments?|from)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_419",
+  "sha": "38d374a887a8",
+  "method": "the 30-60-90 triangle side ratios",
+  "alternative": "Viviani's theorem",
+  "fingerprints": [
+   "\\bhalf the hypotenuse",
+   "\\\\sin",
+   "\\\\tan",
+   "30-60-90",
+   "30[- ]60[- ]90"
+  ]
+ },
+ {
+  "id": "geometry_test_422",
+  "sha": "4b492efe854d",
+  "method": "Heron's formula",
+  "alternative": "the Pythagorean theorem",
+  "fingerprints": [
+   "heron",
+   "semi-?perimeter"
+  ]
+ },
+ {
+  "id": "geometry_test_424",
+  "sha": "dfbd254e0ea2",
+  "method": "similar triangles",
+  "alternative": "trigonometry",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_425",
+  "sha": "af92ae197e44",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_427",
+  "sha": "65bf3a78ee61",
+  "method": "Euler's polyhedron formula (V - E + F = 2)",
+  "alternative": "a recursion / recurrence",
+  "fingerprints": [
+   "euler",
+   "characteristic",
+   "v\\s*-\\s*e\\s*\\+\\s*f",
+   "V\\s*-\\s*E\\s*\\+\\s*F",
+   "E\\s*-\\s*V\\s*\\+\\s*2"
+  ]
+ },
+ {
+  "id": "geometry_test_428",
+  "sha": "139737b1313e",
+  "method": "the power of a point theorem",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_433",
+  "sha": "4b4eecbe0f8d",
+  "method": "the Pythagorean theorem",
+  "alternative": "the law of cosines and Vieta's formulas",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_434",
+  "sha": "11b9ebc5a31e",
+  "method": "the Pythagorean theorem",
+  "alternative": "the inradius area formula (area = r·s)",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_436",
+  "sha": "2ce8409da32b",
+  "method": "trigonometry (including trigonometric ratios such as sin 60°)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_437",
+  "sha": "ced3b4ede3c3",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_438",
+  "sha": "98834b86918a",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_444",
+  "sha": "e3c8653e244f",
+  "method": "greatest common divisors",
+  "alternative": "casework on the possible angles",
+  "fingerprints": [
+   "\\bgcd\\b",
+   "\\bhcf\\b",
+   "common divisor",
+   "greatest common"
+  ]
+ },
+ {
+  "id": "geometry_test_446",
+  "sha": "c7507c609fac",
+  "method": "similar triangles",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_448",
+  "sha": "83ef2f639779",
+  "method": "complementary counting",
+  "alternative": "direct counting by the largest side",
+  "fingerprints": [
+   "complement",
+   "1\\s*-\\s*\\\\frac"
+  ]
+ },
+ {
+  "id": "geometry_test_449",
+  "sha": "3e0657fff08c",
+  "method": "the Pythagorean theorem",
+  "alternative": "power of a point",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_457",
+  "sha": "cd8f1fb28328",
+  "method": "Thales' theorem (the midpoint of the hypotenuse is the circumcenter)",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "thales",
+   "circumcent\\w*",
+   "circumcirc\\w*",
+   "circumradi\\w*",
+   "median to the hypotenuse"
+  ]
+ },
+ {
+  "id": "geometry_test_459",
+  "sha": "2f14fe3ee5c1",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_463",
+  "sha": "0dead96a78c4",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_464",
+  "sha": "af792aa84485",
+  "method": "cyclic quadrilaterals",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "cyclic",
+   "supplementary",
+   "inscribed angle",
+   "inscribed quadrilateral",
+   "diameter\\s+\\$?\\\\?\\(?\\s*(SO|OS|TO|OT)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_466",
+  "sha": "40537f5152e0",
+  "method": "coordinate geometry (assigning coordinates to the points)",
+  "alternative": "solid geometry (angles between planes and lines, and the diagonal of a rectangular box)",
+  "fingerprints": [
+   "coordinate",
+   "=\\s*\\(\\s*-?\\d",
+   "x-?axis|y-?axis",
+   "\\borigin\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_467",
+  "sha": "b20d8f824cb7",
+  "method": "the inscribed angle theorem",
+  "alternative": "polygon angle sums",
+  "fingerprints": [
+   "subtend",
+   "circumcircle",
+   "central angle",
+   "inscrib",
+   "same arc",
+   "circumscri"
+  ]
+ },
+ {
+  "id": "geometry_test_468",
+  "sha": "a0bc3cf04819",
+  "method": "symmetry arguments",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "symmetr",
+   "reflect",
+   "mirror",
+   "octant",
+   "\\bwlog\\b",
+   "\\bhalf\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_473",
+  "sha": "9c15b0d574ab",
+  "method": "the Pythagorean theorem",
+  "alternative": "power of a point",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_477",
+  "sha": "ca28d996b35b",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_481",
+  "sha": "a795c070d2b2",
+  "method": "coordinate geometry (assigning coordinates to the points)",
+  "alternative": "a synthetic argument using congruence, similarity, or circle theorems",
+  "fingerprints": [
+   "coordinate",
+   "=\\s*\\(\\s*-?\\d",
+   "x-?axis|y-?axis",
+   "\\borigin\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_484",
+  "sha": "b6b4ba9a70bc",
+  "method": "the Pythagorean theorem",
+  "alternative": "similar triangles",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_485",
+  "sha": "07821115f5f3",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_490",
+  "sha": "f3ce9b6df106",
+  "method": "similar triangles (including the geometric mean altitude theorem)",
+  "alternative": "the Pythagorean theorem",
+  "fingerprints": [
+   "similar",
+   "geometric mean",
+   "mean proportional",
+   "altitude (theorem|rule)"
+  ]
+ },
+ {
+  "id": "geometry_test_491",
+  "sha": "7a3bfe8e6684",
+  "method": "the Pythagorean theorem",
+  "alternative": "the power of a point with respect to the concentric circles",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_496",
+  "sha": "079ca604adbd",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_498",
+  "sha": "36561c96807a",
+  "method": "the substitution t = a/b (reducing the problem to a function of the single ratio a/b)",
+  "alternative": "Lagrange multipliers",
+  "fingerprints": [
+   "homogeni[sz]",
+   "function of (the )?(single )?ratio",
+   "t\\s*=\\s*\\\\?[dt]?frac\\s*\\{?a\\}?\\s*\\{?b\\}?",
+   "t\\s*=\\s*a\\s*/\\s*b",
+   "a\\s*=\\s*(t\\s*b|b\\s*t)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_501",
+  "sha": "19f4c750c3bb",
+  "method": "an invariant argument (showing that a legal move from inside a fixed disc always stays inside that disc)",
+  "alternative": "a geometric series with the triangle inequality",
+  "fingerprints": [
+   "invarian",
+   "never leave",
+   "closed under",
+   "(stay|remain)s? (in|inside|within)"
+  ]
+ },
+ {
+  "id": "geometry_test_510",
+  "sha": "4d311edce806",
+  "method": "coordinate geometry (assigning coordinates to the points)",
+  "alternative": "a synthetic argument using congruence, similarity, or circle theorems",
+  "fingerprints": [
+   "coordinate",
+   "=\\s*\\(\\s*-?\\d",
+   "x-?axis|y-?axis",
+   "\\borigin\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_513",
+  "sha": "0de07157e7c7",
+  "method": "similar triangles",
+  "alternative": "trigonometry (half-angle tangents)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_515",
+  "sha": "d8b7d7008b20",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_516",
+  "sha": "3f179fa7f3fc",
+  "method": "geometric transformations (rotations or reflections)",
+  "alternative": "trigonometry (the law of sines/cosines or trig identities)",
+  "fingerprints": [
+   "\\bflip\\w*",
+   "\\brotat\\w*",
+   "\\breflect\\w*",
+   "re-?attach\\w*"
+  ]
+ },
+ {
+  "id": "geometry_test_520",
+  "sha": "166f7161e11b",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "complementary counting",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_527",
+  "sha": "7a0bd9a874e9",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_533",
+  "sha": "ad5f72f14204",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_534",
+  "sha": "bec7986869df",
+  "method": "Ptolemy's theorem",
+  "alternative": "the Pythagorean theorem",
+  "fingerprints": [
+   "ptolem"
+  ]
+ },
+ {
+  "id": "geometry_test_538",
+  "sha": "d0ea5ed6a9c1",
+  "method": "the isosceles triangle theorem or its converse",
+  "alternative": "vectors",
+  "fingerprints": [
+   "isosceles",
+   "base angles"
+  ]
+ },
+ {
+  "id": "geometry_test_540",
+  "sha": "bb8165b430e0",
+  "method": "the power of a point theorem",
+  "alternative": "coordinate geometry",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_544",
+  "sha": "4c322bdfe2c5",
+  "method": "the Pythagorean theorem",
+  "alternative": "the law of cosines",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_545",
+  "sha": "08f14ab574dc",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "area ratios of triangles sharing a height, with AM-GM",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_548",
+  "sha": "3b329d631472",
+  "method": "the law of sines",
+  "alternative": "trigonometric identities with the law of cosines",
+  "fingerprints": [
+   "sine rule",
+   "law of sines",
+   "2\\s*R\\s*\\\\sin",
+   "\\\\sin\\s*A\\s*:\\s*\\\\sin",
+   "\\\\frac\\s*\\{\\s*a\\s*\\}\\s*\\{\\s*\\\\sin"
+  ]
+ },
+ {
+  "id": "geometry_test_549",
+  "sha": "c9e7f76382be",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_551",
+  "sha": "8aedab1452d5",
+  "method": "the circumradius area formula K = abc/(4R) (or the extended law of sines)",
+  "alternative": "vectors with the Gram determinant",
+  "fingerprints": [
+   "law of sines",
+   "circumradius formula",
+   "4\\s*R\\b",
+   "abc\\}?\\s*(/|\\{)\\s*\\(?\\s*4"
+  ]
+ },
+ {
+  "id": "geometry_test_554",
+  "sha": "e0712ffba8fe",
+  "method": "the incircle and excircle tangent-length formulas (tangent length from a vertex equal to s - a or s)",
+  "alternative": "coordinate geometry with the point-to-line distance formula",
+  "fingerprints": [
+   "excircle",
+   "incircle",
+   "ex-?cent(er|re)",
+   "semi-?perimeter",
+   "exradius|inradius",
+   "s\\s*-\\s*a\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_555",
+  "sha": "639b419bf7a1",
+  "method": "the power of a point theorem",
+  "alternative": "a 60-degree rotation about a vertex combined with the law of cosines",
+  "fingerprints": [
+   "power of (a |the )?point",
+   "secant",
+   "power of (a|the) point",
+   "intersecting chords",
+   "power of \\$?[A-Z]",
+   "\\bPoP\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_556",
+  "sha": "bffc3b9ea9a7",
+  "method": "coordinate geometry (assigning coordinates to the points)",
+  "alternative": "a synthetic argument using congruence, similarity, or circle theorems",
+  "fingerprints": [
+   "coordinate",
+   "=\\s*\\(\\s*-?\\d",
+   "x-?axis|y-?axis",
+   "\\borigin\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_557",
+  "sha": "0467872ace54",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_559",
+  "sha": "65b88a96997d",
+  "method": "the double-angle formula",
+  "alternative": "the trigonometric area formula (1/2 ab sin C)",
+  "fingerprints": [
+   "double[- ]angle",
+   "half[- ]angle",
+   "\\\\sin\\s*\\(?\\s*2\\s*\\\\?(theta|alpha|beta|x)",
+   "2\\s*\\\\sin\\s*\\(?\\s*\\\\?(theta|alpha|beta)\\s*\\)?\\s*\\\\cos",
+   "\\\\cos\\s*2",
+   "cos\\s*\\(\\s*2"
+  ]
+ },
+ {
+  "id": "geometry_test_564",
+  "sha": "c8eeec3aa356",
+  "method": "the Pythagorean theorem",
+  "alternative": "similar triangles",
+  "fingerprints": [
+   "pythag",
+   "distance formula",
+   "hypotenuse",
+   "\\^2\\s*\\+\\s*[A-Z]{1,2}\\^2",
+   "a\\^2\\s*\\+\\s*b\\^2",
+   "\\\\sqrt\\s*\\{\\s*R\\s*\\^"
+  ]
+ },
+ {
+  "id": "geometry_test_565",
+  "sha": "f117cb7d7aaf",
+  "method": "similar triangles",
+  "alternative": "the trigonometric area formula (1/2 ab sin C)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_567",
+  "sha": "4707f8d9372f",
+  "method": "similar triangles",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_568",
+  "sha": "5698923f56b6",
+  "method": "trigonometry (the law of sines/cosines or trig identities)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "law of (sines|cosines)",
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_570",
+  "sha": "88f3676134f6",
+  "method": "the angle bisector theorem",
+  "alternative": "coordinate geometry (assigning coordinates to the points)",
+  "fingerprints": [
+   "bisector theorem",
+   "menelaus",
+   "weighted average",
+   "external (angle )?bisector",
+   "B\\s*D\\s*:\\s*D\\s*C",
+   "B\\s*D\\s*/\\s*D\\s*C"
+  ]
+ },
+ {
+  "id": "geometry_test_578",
+  "sha": "8e95705bd59e",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "squaring the condition and Vieta's formulas",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_588",
+  "sha": "c24cc3fa38a3",
+  "method": "the triangle inequality",
+  "alternative": "the circle of Apollonius",
+  "fingerprints": [
+   "triangle inequality",
+   "reverse triangle",
+   "triangle\\s+inequalit",
+   "sum of (any )?two sides",
+   "RQ\\s*\\+\\s*RS\\s*>",
+   "\\|\\s*a\\s*\\+\\s*b\\s*\\|\\s*\\\\le"
+  ]
+ },
+ {
+  "id": "geometry_test_594",
+  "sha": "e613c3046c90",
+  "method": "the circular sector area formula",
+  "alternative": "calculus (term-by-term integration of a power series)",
+  "fingerprints": [
+   "\\bsectors?\\b"
+  ]
+ },
+ {
+  "id": "geometry_test_600",
+  "sha": "1882a6ab52cb",
+  "method": "Simon's Favorite Factoring Trick",
+  "alternative": "the identity (y+z)^2 = y^2+z^2+2yz",
+  "fingerprints": [
+   "simon",
+   "favou?rite factoring",
+   "sfft",
+   "factor pair",
+   "divisor pair",
+   "\\([yz]\\s*-\\s*7\\)"
+  ]
+ },
+ {
+  "id": "geometry_test_638",
+  "sha": "96cfcd7d2c91",
+  "method": "the AM-GM inequality",
+  "alternative": "a tangent-line extremal (smoothing) argument",
+  "fingerprints": [
+   "am[\\s-]?gm",
+   "arithmetic mean.*geometric mean"
+  ]
+ },
+ {
+  "id": "geometry_test_647",
+  "sha": "433fd6b4c443",
+  "method": "the distance from a point to a line",
+  "alternative": "the shoelace formula",
+  "fingerprints": [
+   "\\bheight",
+   "point[- ]to[- ]line",
+   "perpendicular distance",
+   "distance (from|to|between)[^.]{0,40}\\bline"
+  ]
+ },
+ {
+  "id": "geometry_test_649",
+  "sha": "5385af65bc4e",
+  "method": "the double-angle formula",
+  "alternative": "Heron's formula",
+  "fingerprints": [
+   "double[- ]angle",
+   "half[- ]angle",
+   "\\\\sin\\s*\\(?\\s*2\\s*\\\\?(theta|alpha|beta|x)",
+   "2\\s*\\\\sin\\s*\\(?\\s*\\\\?(theta|alpha|beta)\\s*\\)?\\s*\\\\cos",
+   "\\\\cos\\s*2",
+   "cos\\s*\\(\\s*2"
+  ]
+ },
+ {
+  "id": "geometry_test_656",
+  "sha": "d13e163f7dae",
+  "method": "area ratios of triangles sharing an altitude",
+  "alternative": "barycentric coordinates",
+  "fingerprints": [
+   "area ratio",
+   "ratios? of (the )?areas?",
+   "(same|common|shar\\w+ (an|the|a common)) (altitude|height|base)",
+   "\\[\\s*A\\s*B\\s*[EF]\\s*\\]"
+  ]
+ },
+ {
+  "id": "geometry_test_670",
+  "sha": "e2ec41476f04",
+  "method": "Stewart's theorem",
+  "alternative": "the Pythagorean theorem with the foot of the perpendicular from the origin to the path",
+  "fingerprints": [
+   "stewart",
+   "man\\s*\\+\\s*dad"
+  ]
+ },
+ {
+  "id": "geometry_test_672",
+  "sha": "6d31b27a8914",
+  "method": "similar triangles",
+  "alternative": "coordinate geometry (slopes)",
+  "fingerprints": [
+   "\\\\sim\\b",
+   "similar",
+   "∼",
+   "homothe",
+   "\\bAA\\b",
+   "bisector theorem"
+  ]
+ },
+ {
+  "id": "geometry_test_679",
+  "sha": "1dad81be5698",
+  "method": "trigonometry (including the area formula with the sine of an angle)",
+  "alternative": "a synthetic argument with similar triangles or circle theorems",
+  "fingerprints": [
+   "\\\\(sin|cos|tan)\\b",
+   "\\b(sin|cos|tan)\\b",
+   "law of (sines|cosines)"
+  ]
+ },
+ {
+  "id": "number_theory_test_72",
+  "sha": "6c251105ec3b",
+  "method": "modular arithmetic",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "number_theory_test_75",
+  "sha": "8fa1abe2e8fb",
+  "method": "the closed formula for the sum of the first n squares",
+  "alternative": "modular arithmetic",
+  "fingerprints": [
+   "formula for the sum of (the )?(first )?.{0,12}squares",
+   "sum[- ]of[- ](the first \\S+ )?(perfect )?squares formula",
+   "formula for the sum of (the )?(first \\S+ )?(perfect )?squares",
+   "\\(\\s*2\\s*n\\s*\\+\\s*1\\s*\\)",
+   "n\\s*\\(n\\s*\\+\\s*1\\)\\s*\\(2\\s*n\\s*\\+\\s*1\\)",
+   "n\\s*\\(\\s*n\\s*\\+\\s*1\\s*\\)\\s*\\(\\s*2\\s*n\\s*\\+\\s*1\\s*\\)"
+  ]
+ },
+ {
+  "id": "number_theory_test_76",
+  "sha": "a946e857664e",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_78",
+  "sha": "1052a4167c88",
+  "method": "the Chinese Remainder Theorem",
+  "alternative": "explicit casework or a direct construction",
+  "fingerprints": [
+   "chinese remainder",
+   "\\bCRT\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_79",
+  "sha": "a8e5279e596d",
+  "method": "quadratic residues (the Legendre symbol)",
+  "alternative": "repeated squaring modulo p",
+  "fingerprints": [
+   "legendre",
+   "euler'?s criterion",
+   "quadratic (non-?\\s?)?(residue|reciprocity|character)",
+   "\\(2/\\d+\\)",
+   "\\\\left\\(\\s*\\\\frac\\{2\\}"
+  ]
+ },
+ {
+  "id": "number_theory_test_84",
+  "sha": "853274aea22a",
+  "method": "the divisor-counting formula (product of exponents plus one)",
+  "alternative": "pairing each divisor d with n/d",
+  "fingerprints": [
+   "divisor[- ]count",
+   "number[- ]of[- ]divisors (formula|function)",
+   "number of divisors (of .{1,60} )?(is|equals) (given by )?(the product|\\$?\\\\prod)",
+   "\\\\tau",
+   "p\\^\\{?5\\}?",
+   "p\\^\\{?\\(?p\\s*-\\s*1"
+  ]
+ },
+ {
+  "id": "number_theory_test_86",
+  "sha": "be2c2e8c6353",
+  "method": "the closed formula for the sum of the first n squares",
+  "alternative": "the Chinese remainder theorem (working modulo 2, 3, 5 and 67 separately)",
+  "fingerprints": [
+   "formula for the sum of (the )?(first )?.{0,12}squares",
+   "sum[- ]of[- ](the first \\S+ )?(perfect )?squares formula",
+   "formula for the sum of (the )?(first \\S+ )?(perfect )?squares",
+   "\\(\\s*2\\s*n\\s*\\+\\s*1\\s*\\)",
+   "n\\s*\\(n\\s*\\+\\s*1\\)\\s*\\(2\\s*n\\s*\\+\\s*1\\)",
+   "n\\s*\\(\\s*n\\s*\\+\\s*1\\s*\\)\\s*\\(\\s*2\\s*n\\s*\\+\\s*1\\s*\\)"
+  ]
+ },
+ {
+  "id": "number_theory_test_87",
+  "sha": "51731572ac5c",
+  "method": "pairing each divisor d with its complementary divisor n/d",
+  "alternative": "factoring the sum of reciprocals into a product of two geometric series",
+  "fingerprints": [
+   "complementary divisor",
+   "\\\\?sigma\\b",
+   "sum of (the |all )?(positive )?divisors",
+   "σ",
+   "\\bn\\s*/\\s*d\\b",
+   "\\\\frac\\{?n\\}?\\{?d\\}?"
+  ]
+ },
+ {
+  "id": "number_theory_test_91",
+  "sha": "111838db8d81",
+  "method": "reduction to a linear recurrence",
+  "alternative": "mathematical induction",
+  "fingerprints": [
+   "linear recur",
+   "characteristic (equation|polynomial|root)",
+   "a_\\{n\\s*-\\s*1\\}\\s*\\+\\s*a_\\{n\\s*\\+\\s*1\\}",
+   "a_\\{n\\s*\\+\\s*1\\}\\s*\\+\\s*a_\\{n\\s*-\\s*1\\}",
+   "a_\\{n\\s*\\+\\s*1\\}\\s*=\\s*k\\s*(\\\\cdot)?\\s*a_\\{?n\\}?\\s*-\\s*a_\\{n\\s*-\\s*1\\}"
+  ]
+ },
+ {
+  "id": "number_theory_test_93",
+  "sha": "a60757d83744",
+  "method": "a carry argument (tracking carries digit by digit)",
+  "alternative": "writing palindromes as 1001a + 110b and using divisibility",
+  "fingerprints": [
+   "\\bcarr(y|ies|ied|ying)\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_98",
+  "sha": "8da2fe3ba3b7",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the multiplicative order of k modulo 10",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_101",
+  "sha": "88e73c2eef2d",
+  "method": "Euler's totient function",
+  "alternative": "a bijection argument",
+  "fingerprints": [
+   "totient",
+   "euler",
+   "varphi",
+   "\\bphi\\b",
+   "φ",
+   "\\\\phi"
+  ]
+ },
+ {
+  "id": "number_theory_test_108",
+  "sha": "3502245bb4b0",
+  "method": "the difference of squares factorization",
+  "alternative": "the binomial expansion of (1+8)^256",
+  "fingerprints": [
+   "difference of (two )?squares",
+   "differences? of (two )?squares",
+   "differences?\\s+of\\s+(two\\s+)?squares",
+   "difference[- ]of[- ](two[- ])?squares",
+   "differences?[- ]of[- ](two[- ])?squares",
+   "difference of (two )?(perfect )?squares"
+  ]
+ },
+ {
+  "id": "number_theory_test_110",
+  "sha": "1679518857d7",
+  "method": "a parity argument (the number of multiples of 3 must be even)",
+  "alternative": "divisibility of the total sum 1+2+...+n, with an explicit pairing",
+  "fingerprints": [
+   "\\bparity\\b",
+   "odd number of multiples",
+   "multiples of \\$?3\\$?[^.]{0,60}\\b(even|paired)\\b",
+   "even number of (the )?(multiples|numbers divisible)"
+  ]
+ },
+ {
+  "id": "number_theory_test_111",
+  "sha": "266b38678f6d",
+  "method": "modular arithmetic",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "number_theory_test_117",
+  "sha": "919f0b594a38",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_121",
+  "sha": "31abe03cbdb5",
+  "method": "the product formula for Euler's totient function",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "multiplicativ",
+   "product formula",
+   "1\\s*-\\s*\\\\[dt]?frac\\{?1\\}?",
+   "3\\s*-\\s*1\\)"
+  ]
+ },
+ {
+  "id": "number_theory_test_122",
+  "sha": "1ab426827041",
+  "method": "coprimality (gcd) arguments",
+  "alternative": "substituting b=ka and dividing with remainder",
+  "fingerprints": [
+   "\\blcm\\b",
+   "co-?prim",
+   "relatively prime",
+   "common (factor|divisor)",
+   "\\\\?gcd\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_125",
+  "sha": "300f1b85503a",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "complementary counting",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_127",
+  "sha": "6ff8bf7330f1",
+  "method": "a bijection argument",
+  "alternative": "multiplying the independent probabilities for the primes 2, 3, 5 and 7",
+  "fingerprints": [
+   "bijection",
+   "one[\\s-]?to[\\s-]?one correspondence"
+  ]
+ },
+ {
+  "id": "number_theory_test_132",
+  "sha": "cd30135801aa",
+  "method": "modular arithmetic",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "number_theory_test_135",
+  "sha": "677f2947b9b7",
+  "method": "the sum-of-divisors function σ(n), including adding up the divisors of 100 directly",
+  "alternative": "independence of the residues modulo 4 and modulo 25",
+  "fingerprints": [
+   "\\\\?sigma\\b",
+   "sum[- ]of[- ](the )?(positive )?divisors",
+   "σ",
+   "\\(1\\s*\\+\\s*2\\s*\\+\\s*(4|2\\^\\{?2\\}?)\\)"
+  ]
+ },
+ {
+  "id": "number_theory_test_137",
+  "sha": "53925b558d57",
+  "method": "the number-of-divisors function d(n)",
+  "alternative": "a symmetry (involution) argument on lattice points",
+  "fingerprints": [
+   "number of (positive )?(divisors|factors)",
+   "divisor function",
+   "\\\\tau\\b",
+   "\\bd\\(n\\)"
+  ]
+ },
+ {
+  "id": "number_theory_test_138",
+  "sha": "a42313b7b35a",
+  "method": "working backwards (from the fixed points of the squaring map)",
+  "alternative": "orders of elements modulo 25 and the Chinese Remainder Theorem",
+  "fingerprints": [
+   "reverse",
+   "pre-?image",
+   "square roots? of",
+   "(work|go|going|working|trac\\w+|step\\w*)\\s+(\\w+\\s+)?backward"
+  ]
+ },
+ {
+  "id": "number_theory_test_141",
+  "sha": "abe9e5a67eb4",
+  "method": "carrying arguments (including S(a+b) ≤ S(a)+S(b))",
+  "alternative": "the floor-function formula for the digit sum",
+  "fingerprints": [
+   "sub-?additiv",
+   "\\bcarr(y|ies|ied|ying)\\b",
+   "S\\s*\\(\\s*[axmn]\\s*\\+\\s*[bymn]\\s*\\)\\s*(\\\\leq?|<=|≤)"
+  ]
+ },
+ {
+  "id": "number_theory_test_144",
+  "sha": "a3f069690934",
+  "method": "least common multiples",
+  "alternative": "counting the solutions of n^d = 1 (mod 210) with inclusion-exclusion over the divisors d of 12",
+  "fingerprints": [
+   "\\blcms?\\b",
+   "least common multiple",
+   "lowest common multiple",
+   "\\\\lcm"
+  ]
+ },
+ {
+  "id": "number_theory_test_145",
+  "sha": "ebfabf131715",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_150",
+  "sha": "d567df6973c7",
+  "method": "modular arithmetic",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "number_theory_test_151",
+  "sha": "897454869740",
+  "method": "the Chinese Remainder Theorem",
+  "alternative": "direct divisibility by 50",
+  "fingerprints": [
+   "chinese remainder",
+   "\\bCRT\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_152",
+  "sha": "3551be2fd8d1",
+  "method": "modular arithmetic",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "number_theory_test_157",
+  "sha": "2942fc47bf85",
+  "method": "a bijection argument",
+  "alternative": "direct counting by the number of blocks of high digits",
+  "fingerprints": [
+   "bijection",
+   "one[\\s-]?to[\\s-]?one correspondence"
+  ]
+ },
+ {
+  "id": "number_theory_test_158",
+  "sha": "e38ee4fac256",
+  "method": "the rewriting of a power of 2 as a power of 16 (writing the exponent as 4k)",
+  "alternative": "repeated squaring",
+  "fingerprints": [
+   "16\\^",
+   "power of (\\$)?16",
+   "4\\s*k\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_162",
+  "sha": "57e0e112f514",
+  "method": "Vieta jumping",
+  "alternative": "direct search over primes n ≡ 1 mod 4",
+  "fingerprints": [
+   "vieta",
+   "other root",
+   "quadratic in \\$?[mn]",
+   "root[- ]?(jumping|flipping)"
+  ]
+ },
+ {
+  "id": "number_theory_test_165",
+  "sha": "536306b2bfce",
+  "method": "a binary carry argument (tracking how the digits change when 1 is added)",
+  "alternative": "Legendre's formula for the power of 2 in n!",
+  "fingerprints": [
+   "flip",
+   "last 0",
+   "trailing",
+   "rightmost (0|zero)",
+   "\\bcarr(y|ies|ied|ying)\\b",
+   "chang\\w+ the (final|last|rightmost)"
+  ]
+ },
+ {
+  "id": "number_theory_test_167",
+  "sha": "23e6150f0b5f",
+  "method": "p-adic valuations (comparing the exponents of primes)",
+  "alternative": "the identity lcm(n, 9)·gcd(n, 9) = 9n",
+  "fingerprints": [
+   "valuation",
+   "exponents?\\b",
+   "\\\\nu",
+   "prime factori[sz]ation",
+   "ν",
+   "\\bv_\\{?[p3]"
+  ]
+ },
+ {
+  "id": "number_theory_test_169",
+  "sha": "efe8bab09ca8",
+  "method": "the difference of squares factorization",
+  "alternative": "the linear recurrence between consecutive terms with the Euclidean algorithm",
+  "fingerprints": [
+   "difference of (two )?squares",
+   "differences? of (two )?squares",
+   "differences?\\s+of\\s+(two\\s+)?squares",
+   "difference[- ]of[- ](two[- ])?squares",
+   "differences?[- ]of[- ](two[- ])?squares",
+   "difference of (two )?(perfect )?squares"
+  ]
+ },
+ {
+  "id": "number_theory_test_170",
+  "sha": "f323f804cdf7",
+  "method": "modular arithmetic",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "number_theory_test_174",
+  "sha": "ad39e6408163",
+  "method": "Euler's totient function",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "totient",
+   "euler",
+   "varphi",
+   "\\bphi\\b",
+   "φ",
+   "\\\\phi"
+  ]
+ },
+ {
+  "id": "number_theory_test_176",
+  "sha": "818492f448cd",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "Fermat's Little Theorem with a block-periodicity argument",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_177",
+  "sha": "aea316824fca",
+  "method": "complementary counting",
+  "alternative": "the Principle of Inclusion-Exclusion and Burnside's lemma",
+  "fingerprints": [
+   "complement",
+   "1\\s*-\\s*\\\\frac"
+  ]
+ },
+ {
+  "id": "number_theory_test_179",
+  "sha": "be1db6051147",
+  "method": "binary representation",
+  "alternative": "an explicit construction with ones, twos and one large part",
+  "fingerprints": [
+   "base[- ]?(2|two)\\b",
+   "binary",
+   "\\bbits?\\b",
+   "powers? of (2|two)",
+   "base[\\s-]*(2|two)\\b",
+   "number of (ones|1s)"
+  ]
+ },
+ {
+  "id": "number_theory_test_181",
+  "sha": "786d98228895",
+  "method": "the extremal principle (considering the largest number)",
+  "alternative": "pairwise divisibility of neighbours",
+  "fingerprints": [
+   "extremal",
+   "\\b(largest|greatest|maximum|maximal|biggest)\\s+(of the\\s+)?(number|integer|element|value|entry|term)"
+  ]
+ },
+ {
+  "id": "number_theory_test_182",
+  "sha": "cd4f6dc7a01a",
+  "method": "Euler's theorem (a^φ(n) ≡ 1 mod n)",
+  "alternative": "pairing terms ten apart using 2^10+1=25*41",
+  "fingerprints": [
+   "euler",
+   "totient",
+   "[φϕ]",
+   "\\\\(var)?phi",
+   "primitive root"
+  ]
+ },
+ {
+  "id": "number_theory_test_183",
+  "sha": "53b2950e7d4f",
+  "method": "Binet's formula",
+  "alternative": "Lucas-number doubling identities",
+  "fingerprints": [
+   "binet",
+   "frobenius",
+   "closed[- ]form",
+   "characteristic (polynomial|equation|root)",
+   "α\\^",
+   "\\\\alpha\\^"
+  ]
+ },
+ {
+  "id": "number_theory_test_184",
+  "sha": "6b176aeb940b",
+  "method": "Dirichlet convolution of multiplicative functions",
+  "alternative": "the multiplication principle",
+  "fingerprints": [
+   "dirichlet",
+   "convolution",
+   "multiplicative"
+  ]
+ },
+ {
+  "id": "number_theory_test_189",
+  "sha": "7568a40acad0",
+  "method": "pairing elements with their modular inverses",
+  "alternative": "primitive roots",
+  "fingerprints": [
+   "\\binverses?\\b",
+   "k\\^\\{-1\\}"
+  ]
+ },
+ {
+  "id": "number_theory_test_190",
+  "sha": "85308ca8b62f",
+  "method": "the divisor-counting formula (product of exponents plus one)",
+  "alternative": "ordering the divisors and pairing d with n/d",
+  "fingerprints": [
+   "divisor[- ]count",
+   "number[- ]of[- ]divisors (formula|function)",
+   "number of divisors (of .{1,60} )?(is|equals) (given by )?(the product|\\$?\\\\prod)",
+   "\\\\tau",
+   "p\\^\\{?5\\}?",
+   "p\\^\\{?\\(?p\\s*-\\s*1"
+  ]
+ },
+ {
+  "id": "number_theory_test_191",
+  "sha": "6eae8375f223",
+  "method": "modular arithmetic",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "number_theory_test_198",
+  "sha": "9651069938d6",
+  "method": "multiplicative functions (factoring the sum into a product over the primes)",
+  "alternative": "Gauss's identity that the sum of φ(d) over d | m equals m",
+  "fingerprints": [
+   "multiplicativ",
+   "euler product",
+   "∏",
+   "\\\\prod",
+   "\\\\sigma"
+  ]
+ },
+ {
+  "id": "number_theory_test_199",
+  "sha": "fc040b26f5b4",
+  "method": "infinite descent (a minimal counterexample argument)",
+  "alternative": "2-adic valuation and factoring",
+  "fingerprints": [
+   "minimal(ity)?\\b",
+   "descent",
+   "well[- ]order",
+   "minimum counterexample",
+   "smaller (positive )?multiple",
+   "smallest (such|counterexample|multiple|possible c)"
+  ]
+ },
+ {
+  "id": "number_theory_test_201",
+  "sha": "f2b4c4fdc553",
+  "method": "a pairing argument (matching consecutive integers)",
+  "alternative": "place-value counting with binomial coefficients",
+  "fingerprints": [
+   "exactly one of",
+   "2k\\s*\\$?\\s*(,|and)\\s*\\$?\\s*2k\\s*\\+\\s*1"
+  ]
+ },
+ {
+  "id": "number_theory_test_202",
+  "sha": "438eaae37775",
+  "method": "Simon's Favorite Factoring Trick",
+  "alternative": "bounding the factors (2e+1)/(e+1)",
+  "fingerprints": [
+   "simon",
+   "favou?rite factoring",
+   "sfft",
+   "factor pair",
+   "divisor pair",
+   "\\([yz]\\s*-\\s*7\\)"
+  ]
+ },
+ {
+  "id": "number_theory_test_206",
+  "sha": "da10f3740b60",
+  "method": "the Principle of Inclusion-Exclusion",
+  "alternative": "Euler's totient function for the full period and a sieve by 7, 13 and 17 for the remaining numbers",
+  "fingerprints": [
+   "inclusion[\\s-]*exclusion",
+   "\\bPIE\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_208",
+  "sha": "82a13429f465",
+  "method": "interchanging the order of summation",
+  "alternative": "direct term-by-term evaluation with a tail bound",
+  "fingerprints": [
+   "fubini",
+   "order of (the )?summation",
+   "contribution (of|from) (each|a|the|every)?\\s*(given\\s+)?(prime|\\$?p\\b)",
+   "(interchang|swap|switch|exchang|revers|chang)\\w*\\s+(the\\s+)?(order|sum)"
+  ]
+ },
+ {
+  "id": "number_theory_test_210",
+  "sha": "3e55f1b97de8",
+  "method": "the difference of squares factorization",
+  "alternative": "the rational parametrization of right triangles by t = (c - a)/n",
+  "fingerprints": [
+   "difference of (two )?squares",
+   "differences? of (two )?squares",
+   "differences?\\s+of\\s+(two\\s+)?squares",
+   "difference[- ]of[- ](two[- ])?squares",
+   "differences?[- ]of[- ](two[- ])?squares",
+   "difference of (two )?(perfect )?squares"
+  ]
+ },
+ {
+  "id": "number_theory_test_211",
+  "sha": "55d96543cc8c",
+  "method": "modular arithmetic",
+  "alternative": "listing eight consecutive attainable scores (40 to 47) and checking 31 to 39 directly",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "number_theory_test_217",
+  "sha": "14fd59adb29d",
+  "method": "generating functions",
+  "alternative": "bounding m/a between reciprocals of decimals",
+  "fingerprints": [
+   "generating function",
+   "coefficient of\\s*x"
+  ]
+ },
+ {
+  "id": "number_theory_test_219",
+  "sha": "0f21abc141aa",
+  "method": "infinite descent (a minimal counterexample argument)",
+  "alternative": "averaging over cyclic shifts of the exponents modulo 101",
+  "fingerprints": [
+   "minimal(ity)?\\b",
+   "descent",
+   "well[- ]order",
+   "minimum counterexample",
+   "smaller (positive )?multiple",
+   "smallest (such|counterexample|multiple|possible c)"
+  ]
+ },
+ {
+  "id": "number_theory_test_226",
+  "sha": "ce68f2dc9c76",
+  "method": "the difference of squares factorization",
+  "alternative": "the binomial theorem applied to (8-1)^2048",
+  "fingerprints": [
+   "difference of (two )?squares",
+   "differences? of (two )?squares",
+   "differences?\\s+of\\s+(two\\s+)?squares",
+   "difference[- ]of[- ](two[- ])?squares",
+   "differences?[- ]of[- ](two[- ])?squares",
+   "difference of (two )?(perfect )?squares"
+  ]
+ },
+ {
+  "id": "number_theory_test_227",
+  "sha": "cd0886da6450",
+  "method": "the difference of squares factorization",
+  "alternative": "residues modulo 25",
+  "fingerprints": [
+   "difference of (two )?squares",
+   "differences? of (two )?squares",
+   "differences?\\s+of\\s+(two\\s+)?squares",
+   "difference[- ]of[- ](two[- ])?squares",
+   "differences?[- ]of[- ](two[- ])?squares",
+   "difference of (two )?(perfect )?squares"
+  ]
+ },
+ {
+  "id": "number_theory_test_231",
+  "sha": "461e1c052ab4",
+  "method": "multiplicative orders (the order of 2 modulo a prime)",
+  "alternative": "direct iteration of repeated squaring modulo 19 and 53",
+  "fingerprints": [
+   "\\bord\\b",
+   "\\borders\\b",
+   "\\border of\\b",
+   "primitive root",
+   "multiplicative order",
+   "ord_"
+  ]
+ },
+ {
+  "id": "number_theory_test_239",
+  "sha": "235ffdbf4b95",
+  "method": "the cyclic pattern of last digits of powers",
+  "alternative": "the Chinese Remainder Theorem",
+  "fingerprints": [
+   "\\bpatterns?\\b",
+   "\\brepeat(s|ing)?\\b",
+   "\\bperiod(ic|icity)?\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_240",
+  "sha": "46f983f4b5ce",
+  "method": "the sum of cubes factorization",
+  "alternative": "modular arithmetic (spotting the factor 101) and long division",
+  "fingerprints": [
+   "\\bcubes?\\b",
+   "sum of (two )?cubes",
+   "(sum|difference) of (two )?cubes",
+   "x\\s*\\^\\s*\\{?\\s*6",
+   "\\^\\s*\\{?\\s*3\\s*\\}?\\s*\\+\\s*1\\b",
+   "3x\\s*\\^\\s*\\{?\\s*2\\s*\\}?\\s*\\+\\s*3x"
+  ]
+ },
+ {
+  "id": "number_theory_test_248",
+  "sha": "b1c2ef3b7065",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "generating functions with a roots of unity filter",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_249",
+  "sha": "a46a6af5a7a1",
+  "method": "last-digit arguments (working modulo 10)",
+  "alternative": "reduction modulo 11 via alternating digit sums",
+  "fingerprints": [
+   "ends? in",
+   "(last|units?|ones|final) digit"
+  ]
+ },
+ {
+  "id": "number_theory_test_251",
+  "sha": "7459f3be9da1",
+  "method": "Euler's totient function",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "totient",
+   "euler",
+   "varphi",
+   "\\bphi\\b",
+   "φ",
+   "\\\\phi"
+  ]
+ },
+ {
+  "id": "number_theory_test_258",
+  "sha": "39b2e7e0c396",
+  "method": "the factorial (product) formula for binomial coefficients",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "factorial",
+   "\\bratios?\\b",
+   "p_\\{?[k1]"
+  ]
+ },
+ {
+  "id": "number_theory_test_259",
+  "sha": "dabcd30f5114",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "the Chinese Remainder Theorem",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_264",
+  "sha": "58684ac7dbff",
+  "method": "Fermat primes (primes of the form 2^k+1)",
+  "alternative": "a direct upper bound from the binary form of n itself",
+  "fingerprints": [
+   "fermat",
+   "2\\^\\{?[kmn]\\}?\\s*\\+\\s*1"
+  ]
+ },
+ {
+  "id": "number_theory_test_266",
+  "sha": "4390bf6b024b",
+  "method": "Fermat's Little Theorem",
+  "alternative": "Zsigmondy's theorem (primitive prime divisors)",
+  "fingerprints": [
+   "fermat'?s little"
+  ]
+ },
+ {
+  "id": "number_theory_test_268",
+  "sha": "f38815595d6d",
+  "method": "Euler's totient function",
+  "alternative": "a bijection argument",
+  "fingerprints": [
+   "totient",
+   "euler",
+   "varphi",
+   "\\bphi\\b",
+   "φ",
+   "\\\\phi"
+  ]
+ },
+ {
+  "id": "number_theory_test_271",
+  "sha": "c94786f7d19b",
+  "method": "p-adic valuations (comparing the exponents of primes)",
+  "alternative": "the substitution a = gx, b = gy with g = gcd(a, b)",
+  "fingerprints": [
+   "valuation",
+   "exponents?\\b",
+   "\\\\nu",
+   "prime factori[sz]ation",
+   "ν",
+   "\\bv_\\{?[p3]"
+  ]
+ },
+ {
+  "id": "number_theory_test_272",
+  "sha": "379070bb6a0a",
+  "method": "pairing each divisor d with its complementary divisor n/d",
+  "alternative": "counting how many divisors each prime divides",
+  "fingerprints": [
+   "complementary divisor",
+   "\\\\?sigma\\b",
+   "sum of (the |all )?(positive )?divisors",
+   "σ",
+   "\\bn\\s*/\\s*d\\b",
+   "\\\\frac\\{?n\\}?\\{?d\\}?"
+  ]
+ },
+ {
+  "id": "number_theory_test_286",
+  "sha": "690aae57fb4c",
+  "method": "a pairing argument",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "one of (each|the) (two|pair)",
+   "exactly one (of|in|from) (each|the|every|these|\\W*\\{)"
+  ]
+ },
+ {
+  "id": "number_theory_test_290",
+  "sha": "777c1cd2b057",
+  "method": "the pigeonhole principle",
+  "alternative": "a gap (spacing) estimate on the ordered elements",
+  "fingerprints": [
+   "dirichlet",
+   "pigeon-?\\s?hole",
+   "pigeon[\\s-]?hole",
+   "(blocks|groups|triples|triplets) of (three|3|consecutive)",
+   "at most (one|1) (element|number|member|integer)?\\s*(from|of|in) each"
+  ]
+ },
+ {
+  "id": "number_theory_test_291",
+  "sha": "6f165c0aae9a",
+  "method": "modular arithmetic",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "number_theory_test_292",
+  "sha": "47fa3495de26",
+  "method": "the Chinese Remainder Theorem",
+  "alternative": "explicit casework or a direct construction",
+  "fingerprints": [
+   "chinese remainder",
+   "\\bCRT\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_294",
+  "sha": "8870f4066038",
+  "method": "the divisibility rule for 11 (alternating digit sum)",
+  "alternative": "subtracting the digit sum from the number",
+  "fingerprints": [
+   "alternating",
+   "divisibility (rule|test|trick|criterion)",
+   "a\\s*-\\s*b\\s*\\+\\s*c\\s*-\\s*d",
+   "-\\s*a\\s*\\+\\s*b\\s*-\\s*c\\s*\\+\\s*d"
+  ]
+ },
+ {
+  "id": "number_theory_test_295",
+  "sha": "e807cc4dc4e3",
+  "method": "base-3 (ternary) representation",
+  "alternative": "casework (splitting into separate cases)",
+  "fingerprints": [
+   "ternary",
+   "trinary",
+   "tertiary",
+   "base[- ]?(3|three)\\b",
+   "base[- ]?\\$?\\s?(3|three)\\b",
+   "\\d_\\{?\\(?3\\)?\\}?"
+  ]
+ },
+ {
+  "id": "number_theory_test_296",
+  "sha": "e64f13499735",
+  "method": "Euler's totient function",
+  "alternative": "the Principle of Inclusion-Exclusion",
+  "fingerprints": [
+   "totient",
+   "euler",
+   "varphi",
+   "\\bphi\\b",
+   "φ",
+   "\\\\phi"
+  ]
+ },
+ {
+  "id": "number_theory_test_297",
+  "sha": "46a890e49736",
+  "method": "Fermat's Little Theorem",
+  "alternative": "computing the multiplicative order directly or repeated squaring",
+  "fingerprints": [
+   "fermat'?s little"
+  ]
+ },
+ {
+  "id": "number_theory_test_303",
+  "sha": "b91423abc175",
+  "method": "modular arithmetic (congruences, or multiplying the residues of the prime factors mod 3)",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "congruen",
+   "\\\\pmod"
+  ]
+ },
+ {
+  "id": "number_theory_test_308",
+  "sha": "b658e4f1ee66",
+  "method": "modular arithmetic",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ },
+ {
+  "id": "number_theory_test_314",
+  "sha": "a27bb44b464b",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_316",
+  "sha": "8669ae5212ef",
+  "method": "the Chinese Remainder Theorem",
+  "alternative": "explicit casework or a direct construction",
+  "fingerprints": [
+   "chinese remainder",
+   "\\bCRT\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_317",
+  "sha": "507fd1448848",
+  "method": "the Chinese Remainder Theorem",
+  "alternative": "geometric series along each residue class mod 101, with Fermat's little theorem",
+  "fingerprints": [
+   "chinese remainder",
+   "\\bCRT\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_321",
+  "sha": "7eb6612f7714",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "generating functions",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_322",
+  "sha": "35d117b72721",
+  "method": "the Chinese Remainder Theorem",
+  "alternative": "casework on which of a-b and a+b is divisible by 19 and which by 3",
+  "fingerprints": [
+   "chinese remainder",
+   "\\bCRT\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_323",
+  "sha": "f6eae879a3f6",
+  "method": "the multiplicative formula for the sum of divisors",
+  "alternative": "bounding the sum of reciprocals of the divisors",
+  "fingerprints": [
+   "\\\\?sigma",
+   "multiplicative",
+   "p/\\(p-1\\)",
+   "\\(1\\+2\\+4\\+8\\)",
+   "\\\\frac\\{p\\}\\{p-1\\}"
+  ]
+ },
+ {
+  "id": "number_theory_test_325",
+  "sha": "0745eee164a8",
+  "method": "indicator functions",
+  "alternative": "periodicity of f modulo 30",
+  "fingerprints": [
+   "Iverson",
+   "indicator",
+   "characteristic function",
+   "\\\\chi",
+   "\\\\mathds",
+   "\\\\mathbf\\{?1"
+  ]
+ },
+ {
+  "id": "number_theory_test_328",
+  "sha": "c8c3e24be606",
+  "method": "equations in the unknown digits of the number",
+  "alternative": "modular arithmetic (a number is congruent to its digit sum mod 9 and mod 16)",
+  "fingerprints": [
+   "100\\s*a",
+   "289\\s*d"
+  ]
+ },
+ {
+  "id": "number_theory_test_329",
+  "sha": "4607907a19ca",
+  "method": "Euler's theorem (a^φ(n) ≡ 1 mod n)",
+  "alternative": "listing the cycle of the last two digits of powers of 2",
+  "fingerprints": [
+   "euler",
+   "totient",
+   "[φϕ]",
+   "\\\\(var)?phi",
+   "primitive root"
+  ]
+ },
+ {
+  "id": "number_theory_test_331",
+  "sha": "c470ff6bd59b",
+  "method": "the closed formula for a sum of squares (of the first n integers or of the first n odd integers)",
+  "alternative": "a telescoping sum",
+  "fingerprints": [
+   "formula for the sum of (the )?(first \\S+ )?(odd |consecutive )?squares",
+   "n\\s*\\(4n\\^\\{?2\\}?\\s*-\\s*1\\)",
+   "n\\s*\\(n\\s*\\+\\s*1\\)\\s*\\(2n\\s*\\+\\s*1\\)",
+   "n\\s*\\(2n\\s*-\\s*1\\)\\s*\\(2n\\s*\\+\\s*1\\)"
+  ]
+ },
+ {
+  "id": "number_theory_test_332",
+  "sha": "f22c20b762ca",
+  "method": "binary representation",
+  "alternative": "a symmetry (complement) argument",
+  "fingerprints": [
+   "base[- ]?(2|two)\\b",
+   "binary",
+   "\\bbits?\\b",
+   "powers? of (2|two)",
+   "base[\\s-]*(2|two)\\b",
+   "number of (ones|1s)"
+  ]
+ },
+ {
+  "id": "number_theory_test_338",
+  "sha": "0d4df4f2e481",
+  "method": "exhaustive search (checking the possible values of a or b one by one)",
+  "alternative": "unique factorisation in the Gaussian integers (or Jacobi's two-square theorem)",
+  "fingerprints": [
+   "exhaust",
+   "brute[- ]force",
+   "(if|when|for)\\s+\\$?\\\\?\\(?\\s*[ab]\\s*=\\s*[1-7]\\b",
+   "(try|test|check)(ing)?\\s+(all|each|every|the)?\\s*(possible\\s+)?values",
+   "one by one"
+  ]
+ },
+ {
+  "id": "number_theory_test_352",
+  "sha": "0888141d5089",
+  "method": "p-adic valuations (comparing the exponents of primes)",
+  "alternative": "a rational parametrization of the curve 3m^3 = 5n^5",
+  "fingerprints": [
+   "valuation",
+   "exponents?\\b",
+   "\\\\nu",
+   "prime factori[sz]ation",
+   "ν",
+   "\\bv_\\{?[p3]"
+  ]
+ },
+ {
+  "id": "number_theory_test_363",
+  "sha": "b42e076b27da",
+  "method": "casework (splitting into separate cases)",
+  "alternative": "modular arithmetic (discrete logarithm base 3)",
+  "fingerprints": [
+   "\\bcase\\s*\\d",
+   "\\bcasework\\b",
+   "\\bcases\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_372",
+  "sha": "d05fa8660bd8",
+  "method": "the factorization of z^n - 1 over the roots of unity",
+  "alternative": "a telescoping (permutation) product",
+  "fingerprints": [
+   "\\(\\s*[zxXtT]\\s*-\\s*\\\\?(omega|zeta|ω|ζ)",
+   "[zxXtT]\\s*=\\s*-\\s*1"
+  ]
+ },
+ {
+  "id": "number_theory_test_373",
+  "sha": "21c44dc70a5b",
+  "method": "prime factorization",
+  "alternative": "the Euclidean algorithm",
+  "fingerprints": [
+   "each prime",
+   "prime factor",
+   "exponents? of",
+   "factori[sz]ation",
+   "2\\s*\\^\\s*\\{?\\s*5",
+   "2\\^\\{?4\\}?\\s*(\\\\times|\\\\cdot|\\*)\\s*3\\^\\{?3"
+  ]
+ },
+ {
+  "id": "number_theory_test_375",
+  "sha": "005af4dab265",
+  "method": "the Chinese Remainder Theorem",
+  "alternative": "explicit casework or a direct construction",
+  "fingerprints": [
+   "chinese remainder",
+   "\\bCRT\\b"
+  ]
+ },
+ {
+  "id": "number_theory_test_414",
+  "sha": "82e883e71dff",
+  "method": "the difference of squares factorization",
+  "alternative": "modular arithmetic",
+  "fingerprints": [
+   "difference of (two )?squares",
+   "differences? of (two )?squares",
+   "differences?\\s+of\\s+(two\\s+)?squares",
+   "difference[- ]of[- ](two[- ])?squares",
+   "differences?[- ]of[- ](two[- ])?squares",
+   "difference of (two )?(perfect )?squares"
+  ]
+ },
+ {
+  "id": "number_theory_test_470",
+  "sha": "47fb574ba0f8",
+  "method": "modular arithmetic",
+  "alternative": "direct divisibility and integer-factorization arguments",
+  "fingerprints": [
+   "\\bmod\\b",
+   "\\\\pmod",
+   "\\\\equiv",
+   "congruen"
+  ]
+ }
+]
